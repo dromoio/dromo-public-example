@@ -1,0 +1,60 @@
+{
+  "industry": "Maintenance and field service",
+  "file": "work-orders-dec.xlsx",
+  "importIdentifier": "Work orders",
+  "fields": [
+    {
+      "label": "Work order ID",
+      "key": "work_order_id",
+      "validators": [
+        {
+          "validate": "required"
+        },
+        {
+          "validate": "unique"
+        }
+      ]
+    },
+    {
+      "label": "Parts cost",
+      "key": "parts_cost",
+      "type": [
+        "number",
+        "usd"
+      ]
+    },
+    {
+      "label": "Due date",
+      "key": "due_date",
+      "type": "date"
+    },
+    {
+      "label": "Status",
+      "key": "status",
+      "type": "select",
+      "selectOptions": [
+        {
+          "label": "Open",
+          "value": "open"
+        },
+        {
+          "label": "In progress",
+          "value": "in_progress"
+        },
+        {
+          "label": "On hold",
+          "value": "on_hold"
+        },
+        {
+          "label": "Done",
+          "value": "done"
+        }
+      ]
+    },
+    {
+      "label": "Assignee email",
+      "key": "assignee_email",
+      "type": "email"
+    }
+  ]
+}

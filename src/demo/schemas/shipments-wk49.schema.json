@@ -1,0 +1,56 @@
+{
+  "industry": "Logistics and trade",
+  "file": "shipments-wk49.csv",
+  "importIdentifier": "Shipments",
+  "fields": [
+    {
+      "label": "Order number",
+      "key": "order_number",
+      "validators": [
+        {
+          "validate": "required"
+        },
+        {
+          "validate": "unique"
+        }
+      ]
+    },
+    {
+      "label": "Freight cost",
+      "key": "freight_cost",
+      "type": [
+        "number",
+        "usd"
+      ]
+    },
+    {
+      "label": "Ship date",
+      "key": "ship_date",
+      "type": "date"
+    },
+    {
+      "label": "Status",
+      "key": "status",
+      "type": "select",
+      "selectOptions": [
+        {
+          "label": "In transit",
+          "value": "in_transit"
+        },
+        {
+          "label": "Delivered",
+          "value": "delivered"
+        },
+        {
+          "label": "Delayed",
+          "value": "delayed"
+        }
+      ]
+    },
+    {
+      "label": "Contact email",
+      "key": "contact_email",
+      "type": "email"
+    }
+  ]
+}

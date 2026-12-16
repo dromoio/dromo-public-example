@@ -1,0 +1,56 @@
+{
+  "industry": "HR, payroll and benefits",
+  "file": "employees-hris.xlsx",
+  "importIdentifier": "Employees",
+  "fields": [
+    {
+      "label": "Employee ID",
+      "key": "employee_id",
+      "validators": [
+        {
+          "validate": "required"
+        },
+        {
+          "validate": "unique"
+        }
+      ]
+    },
+    {
+      "label": "Annual salary",
+      "key": "annual_salary",
+      "type": [
+        "number",
+        "usd"
+      ]
+    },
+    {
+      "label": "Start date",
+      "key": "start_date",
+      "type": "date"
+    },
+    {
+      "label": "Employment type",
+      "key": "employment_type",
+      "type": "select",
+      "selectOptions": [
+        {
+          "label": "Full-time",
+          "value": "full_time"
+        },
+        {
+          "label": "Part-time",
+          "value": "part_time"
+        },
+        {
+          "label": "Contractor",
+          "value": "contractor"
+        }
+      ]
+    },
+    {
+      "label": "Work email",
+      "key": "work_email",
+      "type": "email"
+    }
+  ]
+}

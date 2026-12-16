@@ -1,0 +1,103 @@
+"Purchase orders, December (ERP export)",,,,
+,,,,
+PO #,Total,Need By,Status,E-mail
+PO-7001,"$5,150.00",12/15/26,draft,maya@northwind.io
+PO-7002,840,3 Dec 2026,APPROVED,"jon@harborfreight,com"
+PO-7003,TBD,2026-12-20,received,priya@northwind.io
+PO-7002,840,3 Dec 2026,APPROVED,"jon@harborfreight,com"
+PO-7004,"2,075",1/9/27,Approved,ana@fieldstone.com
+PO-7005,9653.58,01/22/27,received,amara.wagner@altura.mx
+PO-7006,"15,301",2027-05-04,approved,obrooks@harborfreight.com
+PO-7007,"$15,576.57",4/9/27,draft,mlopez@harborfreight.com
+PO-7008,"$15,429.26",5/11/27,Draft,jon.silva@kestrel.io
+PO-7009,"$19,127.73",12/17/26,APPROVED,ana@northwind.io
+PO-7010,$3151,2026-12-23,approved,elena@lumenyoga.co
+PO-7011,13773.07,3/24/27,Draft,priya.chen@altura.mx
+PO-7012,21467.81,02/02/27,Approved,oscar@fieldstone.com
+PO-7013,"21,840",2027-01-17,DRAFT,eshah@harborfreight.com
+PO-7014,"$9,964.05",1/31/27,APPROVED,rpetrov@northwind.io
+PO-7015,"$5,891.58",2 Jan 2027,received,lucas at lumenyoga.co
+PO-7016,"5,320",06/26/27,Received,marco.mensah@altura.mx
+PO-7017,"$20,931.32",2027-05-29,received,tara.amini@lumenyoga.co
+PO-7018,"17,083",2027-03-13,approved,tara@oakridge.com
+PO-7019,14954.43,02/07/27,draft,zara.lund@oakridge.com
+PO-7020,20700.85,03/01/27,approved,mei.lund@fieldstone.com
+PO-7021,14584.93,4/12/27,draft,samir@oakridge.com
+PO-7022,$15775,6 Mar 2027,received,ravi@fieldstone.com
+PO-7023,"16,442",20 Dec 2026,approved,omar@fieldstone.com
+PO-7024,"$10,036.52",16 Jun 2027,draft,ipopescu@harborfreight.com
+PO-7025,"7,017",2027-05-16,draft,rosa@kestrel.io
+PO-7026,$3419,4/14/27,DRAFT,cwalsh@harborfreight.com
+PO-7027,4940.15,01/09/27,DRAFT,lpetrov@oakridge.com
+PO-7028,6760.68,12/14/26,received,max.ortiz@fieldstone.com
+PO-7029,"18,092",4/17/27,approved,tara@altura.mx
+PO-7030,4216.85,2027-06-20,Approved,npetrov@harborfreight.com
+PO-7031,13915.82,11 May 2027,received,ikim@brightpath.co
+PO-7032,"$21,985.23",12/22/26,Draft,maya@oakridge.com
+PO-7033,6496.41,2026-12-13,RECEIVED,leo.nguyen@brightpath.co
+PO-7034,$1303,2027-04-19,Draft,lsilva@fieldstone.com
+PO-7035,$1576,2027-06-06,DRAFT,max.farah@kestrel.io
+PO-7036,"$16,912.32",12/10/26,Draft,"ethan@fieldstone,com"
+PO-7037,"$20,201.37",06/25/27,Approved,tara.shah@oakridge.com
+PO-7038,18198.07,04/06/27,draft,cora.amini@oakridge.com
+PO-7039,$8811,01/30/27,approved,jon.okafor@oakridge.com
+PO-7040,3687.58,12/6/26,received,ethan.lopez@altura.mx
+PO-7041,"19,321",12 Jan 2027,Draft,lucas.brooks@lumenyoga.co
+PO-7042,$14219,2026-12-26,received,ines@lumenyoga.co
+PO-7043,"$10,203.95",1/8/27,RECEIVED,amensah@lumenyoga.co
+PO-7044,5011.54,2027-02-05,Received,leila@lumenyoga.co
+PO-7034,$1303,2027-04-19,Draft,lsilva@fieldstone.com
+PO-7045,"6,029",29 Dec 2026,Approved,maya@brightpath.co
+PO-7046,"18,545",2027-03-16,Approved,grace@northwind.io
+PO-7047,"$7,174.36",2/12/27,Draft,mdubois@northwind.io
+PO-7048,"$13,375.72",20 Mar 2027,approved,lucas@lumenyoga.co
+PO-7049,"$11,616.59",01/26/27,received,abello@oakridge.com
+PO-7050,"9,257",2/21/27,Received,yara@brightpath.co
+PO-7051,7924.29,9 Dec 2026,draft,daniel@northwind.io
+PO-7052,"$3,325.38",15 Jan 2027,Approved,mcosta@harborfreight.com
+PO-7053,"5,186",31 Dec 2026,APPROVED,tomas@altura.mx
+PO-7054,"$19,649.42",12 May 2027,RECEIVED,yara@kestrel.io
+PO-7055,"9,778",31 Dec 2026,draft,hvidal@brightpath.co
+PO-7056,$2559,2027-03-19,DRAFT,alee@oakridge.com
+PO-7057,"$3,998.39",6/13/27,Approved,rwagner@oakridge.com
+PO-7058,"20,885",2027-04-04,Approved,gtanaka@fieldstone.com
+,"$6,869.42",5/10/27,Approved,jdiaz@harborfreight.com
+PO-7060,"1,649",2027-03-27,received,oscar@brightpath.co
+PO-7061,"$2,994.79",28 Jan 2027,draft,mei.vidal@lumenyoga.co
+PO-7052,"$3,325.38",15 Jan 2027,Approved,mcosta@harborfreight.com
+PO-7062,"4,093",02/05/27,approved,jbrooks@northwind.io
+PO-7063,21353.96,02/23/27,received,oscar@fieldstone.com
+PO-7064,"$12,076.08",2027-04-23,APPROVED,ethan.diaz@kestrel.io
+PO-7065,"$9,595.51",2027-02-02,Received,mrao@brightpath.co
+PO-7066,20323.67,5/17/27,Approved,sofia@harborfreight.com
+PO-7067,6820.80,2027-06-12,draft,ana.mensah@altura.mx
+PO-7068,"$16,257.39",24 May 2027,RECEIVED,julia.tanaka@altura.mx
+PO-7069,"3,471",12/20/26,approved,ana@harborfreight.com
+PO-7070,"$5,028.87",2027-01-05,Received,omar.silva@brightpath.co
+PO-7071,"2,443",06/01/27,Draft,sofia@altura.mx
+PO-7072,"$5,958.46",2027-04-05,Approved,lwagner@kestrel.io
+PO-7073,"$4,512.88",04/29/27,Approved,aisha@ altura.mx
+PO-7074,"$18,209.77",2027-05-07,Draft,ana.bello@northwind.io
+PO-7075,7239.45,06/24/27,Draft,hcosta@oakridge.com
+PO-7076,$11073,2027-02-22,APPROVED,areyes@oakridge.com
+PO-7077,"$4,176.07",30 Mar 2027,DRAFT,zberg@lumenyoga.co
+PO-7078,$21616,2026-12-11,draft,dlee@kestrel.io
+PO-7079,"$19,277.94",04/24/27,approved,bpetrov@brightpath.co
+PO-7080,"$5,686.17",02/23/27,APPROVED,tdiaz@harborfreight.com
+PO-7081,"$15,355.64",12 May 2027,Draft,chloe.kim@oakridge.com
+PO-7082,TBD,2027-05-11,Approved,hugo@oakridge.com
+PO-7083,$11357,01/25/27,received,noah.kim@oakridge.com
+PO-7084,"$1,000.76",2027-02-03,Draft,chloe.haddad@brightpath.co
+PO-7085,9085.49,22 Jan 2027,RECEIVED,treyes@fieldstone.com
+PO-7086,"$21,939.62",2/26/27,received,elena@harborfreight.com
+PO-7087,"$10,861.60",5/29/27,Received,ines@northwind.io
+PO-7088,"$16,151.89",2027-06-03,draft,lhart@northwind.io
+PO-7089,"8,658",12/03/26,received,leo.novak@altura.mx
+PO-7090,TBD,2 Feb 2027,APPROVED,zrossi@oakridge.com
+PO-7091,"$12,271.31",1 Dec 2026,approved,hugo.meyer@brightpath.co
+PO-7092,"11,154",04/21/27,draft,trao@kestrel.io
+PO-7093,4794.71,01/01/27,RECEIVED,brossi@kestrel.io
+PO-7094,"$15,133.62",4/29/27,Approved,zara.diaz@lumenyoga.co
+PO-7095,"$10,966.26",19 Apr 2027,RECEIVED,amara@northwind.io
+PO-7096,"21,338",2027-02-16,Draft,elena@altura.mx
+PO-7097,1523.59,2026-12-15,Approved,kenji@fieldstone.com

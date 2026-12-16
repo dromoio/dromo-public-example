@@ -1,0 +1,56 @@
+{
+  "industry": "Healthcare",
+  "file": "patient-roster.csv",
+  "importIdentifier": "Patients",
+  "fields": [
+    {
+      "label": "Patient ID",
+      "key": "patient_id",
+      "validators": [
+        {
+          "validate": "required"
+        },
+        {
+          "validate": "unique"
+        }
+      ]
+    },
+    {
+      "label": "Balance due",
+      "key": "balance_due",
+      "type": [
+        "number",
+        "usd"
+      ]
+    },
+    {
+      "label": "Next appointment",
+      "key": "next_appointment",
+      "type": "date"
+    },
+    {
+      "label": "Status",
+      "key": "status",
+      "type": "select",
+      "selectOptions": [
+        {
+          "label": "Active",
+          "value": "active"
+        },
+        {
+          "label": "Inactive",
+          "value": "inactive"
+        },
+        {
+          "label": "Discharged",
+          "value": "discharged"
+        }
+      ]
+    },
+    {
+      "label": "Patient email",
+      "key": "patient_email",
+      "type": "email"
+    }
+  ]
+}

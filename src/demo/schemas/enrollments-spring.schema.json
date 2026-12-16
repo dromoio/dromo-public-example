@@ -1,0 +1,56 @@
+{
+  "industry": "Education",
+  "file": "enrollments-spring.xlsx",
+  "importIdentifier": "Students",
+  "fields": [
+    {
+      "label": "Student ID",
+      "key": "student_id",
+      "validators": [
+        {
+          "validate": "required"
+        },
+        {
+          "validate": "unique"
+        }
+      ]
+    },
+    {
+      "label": "Tuition due",
+      "key": "tuition_due",
+      "type": [
+        "number",
+        "usd"
+      ]
+    },
+    {
+      "label": "Start date",
+      "key": "start_date",
+      "type": "date"
+    },
+    {
+      "label": "Enrollment status",
+      "key": "enrollment_status",
+      "type": "select",
+      "selectOptions": [
+        {
+          "label": "Enrolled",
+          "value": "enrolled"
+        },
+        {
+          "label": "Waitlisted",
+          "value": "waitlisted"
+        },
+        {
+          "label": "Withdrawn",
+          "value": "withdrawn"
+        }
+      ]
+    },
+    {
+      "label": "Student email",
+      "key": "student_email",
+      "type": "email"
+    }
+  ]
+}

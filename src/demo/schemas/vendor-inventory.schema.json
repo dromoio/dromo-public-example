@@ -1,0 +1,56 @@
+{
+  "industry": "Risk, audit and compliance",
+  "file": "vendor-inventory.xlsx",
+  "importIdentifier": "Vendors",
+  "fields": [
+    {
+      "label": "Vendor ID",
+      "key": "vendor_id",
+      "validators": [
+        {
+          "validate": "required"
+        },
+        {
+          "validate": "unique"
+        }
+      ]
+    },
+    {
+      "label": "Contract value",
+      "key": "contract_value",
+      "type": [
+        "number",
+        "usd"
+      ]
+    },
+    {
+      "label": "Next review",
+      "key": "next_review",
+      "type": "date"
+    },
+    {
+      "label": "Risk tier",
+      "key": "risk_tier",
+      "type": "select",
+      "selectOptions": [
+        {
+          "label": "Low",
+          "value": "low"
+        },
+        {
+          "label": "Medium",
+          "value": "medium"
+        },
+        {
+          "label": "High",
+          "value": "high"
+        }
+      ]
+    },
+    {
+      "label": "Owner email",
+      "key": "owner_email",
+      "type": "email"
+    }
+  ]
+}

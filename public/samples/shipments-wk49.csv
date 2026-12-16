@@ -1,0 +1,103 @@
+Shipments week 49 (carrier export),,,,
+,,,,
+Order,Freight $,Ship Date,Status,E-mail
+PO-88213,"$1,200.00",12/15/26,in transit,dispatch@northwind.io
+PO-88214,340,3 Dec 2026,DELIVERED,"ops@harborfreight,com"
+PO-88215,TBD,2026-12-20,delayed,dock@altura.mx
+PO-88214,340,3 Dec 2026,DELIVERED,"ops@harborfreight,com"
+PO-88216,"2,075",1/9/27,In Transit,ana@fieldstone.com
+PO-88217,$6302,2027-02-18,Delayed,max.costa@northwind.io
+PO-88218,$432.01,2027-06-15,In transit,jon at northwind.io
+PO-88219,"$2,755.62",26 Mar 2027,delivered,snovak@fieldstone.com
+PO-88220,"$4,000.63",27 May 2027,DELIVERED,olopez@kestrel.io
+PO-88221,"4,180",26 Jun 2027,In transit,rosa.mensah@fieldstone.com
+PO-88222,520,11 Jun 2027,Delivered,lokafor@fieldstone.com
+PO-88223,$3456,06/27/27,Delivered,priya.farah@fieldstone.com
+PO-88224,TBD,2027-03-29,in-transit,lucas.wagner@oakridge.com
+PO-88225,"4,576",12/03/26,DELAYED,cora.vidal@oakridge.com
+PO-88226,"1,227",12/31/26,in transit,yara@harborfreight.com
+PO-88227,"$4,567.11",2027-04-19,Delivered,mkim@kestrel.io
+PO-88228,"$5,239.05",06/21/27,Delivered,hchen@northwind.io
+PO-88229,4494.76,03/29/27,Delayed,ethan.wagner@lumenyoga.co
+PO-88230,"$3,116.48",06/16/27,Delivered,samir@northwind.io
+PO-88231,"$2,084.24",03/25/27,IN TRANSIT,yara.novak@fieldstone.com
+PO-88232,"$2,623.82",12/22/26,Delivered,nadia@northwind.io
+PO-88233,$3281,2027-04-15,Delayed,julia@lumenyoga.co
+PO-88234,$1047,2027-04-06,DELIVERED,lmensah@brightpath.co
+PO-88235,6706.03,2/17/27,In transit,oscar@oakridge.com
+PO-88236,"5,049",06/13/27,Delivered,owen@kestrel.io
+PO-88237,$3316,28 Apr 2027,IN TRANSIT,marco.quinn@fieldstone.com
+PO-88238,739.25,5/21/27,Delayed,grace@altura.mx
+PO-88239,6091.01,2027-01-19,delivered,marco.lund@kestrel.io
+PO-88240,"$3,585.00",02/13/27,DELIVERED,ivan@kestrel.io
+PO-88241,175.18,12/25/26,delayed,leila.vidal@lumenyoga.co
+PO-88242,6841.24,6/28/27,Delivered,daniel@kestrel.io
+PO-88243,5851.91,05/07/27,in-transit,dwalsh@northwind.io
+PO-88244,4606.62,4/24/27,delivered,emeyer@altura.mx
+,3340.92,2027-03-16,Delayed,dtanaka@harborfreight.com
+PO-88246,"$5,247.47",5/21/27,DELIVERED,"jortiz@lumenyoga,co"
+PO-88247,"$4,051.62",27 Jan 2027,Delayed,mnguyen@harborfreight.com
+PO-88248,"$1,440.40",12/10/26,in transit,rsilva@oakridge.com
+PO-88249,5370.15,02/26/27,delayed,yara@altura.mx
+PO-88250,"$2,962.63",05/02/27,Delayed,elopez@northwind.io
+PO-88251,"2,806",2026-12-21,delivered,felix@kestrel.io
+PO-88252,2749.01,2027-06-09,delivered,lkim@oakridge.com
+PO-88253,2293.70,04/17/27,Delayed,rortiz@altura.mx
+PO-88254,5386.33,05/06/27,Delivered,ocosta@oakridge.com
+PO-88255,$2439,04/17/27,delivered,nadia.lund@northwind.io
+PO-88256,"$5,151.61",06/25/27,delivered,ntanaka@northwind.io
+PO-88257,"$5,370.55",2027-06-18,in transit,felix@oakridge.com
+PO-88258,"$2,776.91",2027-04-17,delayed,knguyen@kestrel.io
+PO-88259,$2749,2027-05-13,DELAYED,ndiaz@altura.mx
+PO-88260,5129.46,23 Jun 2027,delivered,oscar.farah@harborfreight.com
+PO-88261,TBD,02/24/27,delivered,tara.vidal@altura.mx
+PO-88262,"2,292",6/5/27,delayed,rhart@lumenyoga.co
+PO-88263,902.35,04/05/27,Delayed,ssaleh@lumenyoga.co
+PO-88264,$997.80,5/25/27,Delivered,felix.okafor@oakridge.com
+PO-88265,4759.06,01/08/27,delivered,owen.khan@fieldstone.com
+PO-88266,"2,747",04/10/27,delayed,sshah@lumenyoga.co
+PO-88267,832.95,2027-05-03,Delayed,leila.costa@northwind.io
+PO-88268,4797.02,12 Jan 2027,in-transit,chloe@northwind.io
+PO-88269,4427.01,5 Feb 2027,Delivered,mamini@fieldstone.com
+PO-88270,4331.61,2027-04-11,In Transit,ocohen@kestrel.io
+PO-88271,"$4,664.17",16 Dec 2026,delayed,rortiz@oakridge.com
+PO-88272,"6,122",2/15/27,In transit,noah.bello@kestrel.io
+PO-88273,2535.49,1 Mar 2027,IN TRANSIT,leila@ harborfreight.com
+PO-88274,"$2,052.21",01/29/27,Delivered,marco@oakridge.com
+PO-88275,"6,446",2027-01-20,Delivered,julia@lumenyoga.co
+PO-88276,$3846,1/3/27,In Transit,rosa.petrov@lumenyoga.co
+PO-88277,"$3,234.22",12/31/26,delayed,owen@oakridge.com
+PO-88278,"3,732",1 Mar 2027,In transit,cokafor@kestrel.io
+PO-88276,$3846,1/3/27,In Transit,rosa.petrov@lumenyoga.co
+PO-88279,6824.20,12/23/26,in transit,oshah@fieldstone.com
+PO-88280,"$3,051.68",2027-03-31,Delayed,kenji@oakridge.com
+PO-88281,$840.13,03/23/27,In Transit,grace@brightpath.co
+PO-88282,"$4,637.93",31 Mar 2027,In transit,chloe@harborfreight.com
+PO-88283,2147.36,01/04/27,delivered,leila@harborfreight.com
+PO-88284,"3,987",04/03/27,DELIVERED,grace@kestrel.io
+PO-88285,6052.51,2027-01-11,Delivered,elena.quinn@kestrel.io
+PO-88286,$1843,2 Apr 2027,delivered,rkhan@altura.mx
+PO-88287,"$6,806.25",2027-06-10,delayed,amara.ortiz@fieldstone.com
+PO-88288,"3,948",2027-02-02,delivered,cpopescu@fieldstone.com
+PO-88289,"$6,352.75",12 Apr 2027,DELAYED,amara.tanaka@altura.mx
+PO-88290,"2,037",02/02/27,In transit,grace@oakridge.com
+PO-88291,$3656,12/21/26,Delivered,icosta@lumenyoga.co
+PO-88292,"$1,626.09",2/13/27,Delayed,chaddad@harborfreight.com
+PO-88293,$203,2026-12-31,Delivered,tomas.costa@lumenyoga.co
+PO-88294,"6,278",12/5/26,Delivered,grace.meyer@harborfreight.com
+PO-88295,"5,624",2027-06-05,in-transit,cora.quinn@northwind.io
+PO-88296,"1,928",2027-05-26,DELIVERED,maya.cohen@oakridge.com
+PO-88297,6905.08,2026-12-03,Delayed,tpatel@fieldstone.com
+PO-88295,"5,624",2027-06-05,in-transit,cora.quinn@northwind.io
+PO-88298,721,03/11/27,delivered,sofia.costa@lumenyoga.co
+PO-88299,"$4,539.02",2026-12-25,Delayed,jon@fieldstone.com
+PO-88300,3497.81,12/13/26,DELIVERED,amara.amini@kestrel.io
+PO-88301,"$4,828.12",30 Dec 2026,in transit,swagner@lumenyoga.co
+PO-88302,$3502,01/13/27,DELAYED,rrossi@brightpath.co
+PO-88303,3575.00,24 Feb 2027,delayed,ravi.rao@kestrel.io
+PO-88304,5239.31,05/07/27,Delayed,zara.amini@altura.mx
+PO-88305,$465.31,19 Dec 2026,Delayed,zara.costa@altura.mx
+PO-88306,2802.47,2027-01-23,Delivered,ecosta@oakridge.com
+PO-88307,$3213,2027-04-05,in-transit,samir@kestrel.io
+PO-88308,510.91,20 Jan 2027,IN TRANSIT,leo@northwind.io
+PO-88309,5547.14,2027-05-09,Delivered,jfarah@northwind.io

@@ -1,0 +1,56 @@
+{
+  "industry": "Insurance and benefits",
+  "file": "policy-export.csv",
+  "importIdentifier": "Policies",
+  "fields": [
+    {
+      "label": "Policy number",
+      "key": "policy_number",
+      "validators": [
+        {
+          "validate": "required"
+        },
+        {
+          "validate": "unique"
+        }
+      ]
+    },
+    {
+      "label": "Annual premium",
+      "key": "annual_premium",
+      "type": [
+        "number",
+        "usd"
+      ]
+    },
+    {
+      "label": "Effective date",
+      "key": "effective_date",
+      "type": "date"
+    },
+    {
+      "label": "Policy status",
+      "key": "policy_status",
+      "type": "select",
+      "selectOptions": [
+        {
+          "label": "Active",
+          "value": "active"
+        },
+        {
+          "label": "Pending",
+          "value": "pending"
+        },
+        {
+          "label": "Lapsed",
+          "value": "lapsed"
+        }
+      ]
+    },
+    {
+      "label": "Policyholder email",
+      "key": "policyholder_email",
+      "type": "email"
+    }
+  ]
+}

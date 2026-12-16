@@ -1,47 +1,13 @@
-import { useState } from "react";
-import "./Styles/App.css";
-import Navbar from "./Components/Navbar";
-import { UploadPage } from "./Components/UploadPage";
-import { FastTrackUploadPage } from "./Components/FastTrackUploadPage";
-import { SchemaBuilderPage } from "./Components/SchemaBuilder/SchemaBuilderPage";
+import { useEffect } from "react";
+import { DemoPage } from "./demo/DemoPage";
+import { initConsent } from "./demo/tracking";
 
-export type Tabs = "upload" | "fastTrack" | "builder" | "viewUpload";
+// The live demo is one page. The old tabs (#builder, #fastTrack) now land on its sections.
 function App() {
-  const [tab, setTab] = useState<Tabs>("upload");
-  const [uploadData, setUploadData] = useState<any[][]>([]);
-
-  let component;
-  if (tab === "upload") {
-    component = (
-      <UploadPage
-        uploadData={uploadData}
-        setUploadData={setUploadData}
-        setTab={setTab}
-      />
-    );
-  } else if (tab === "builder") {
-    component = (
-      <SchemaBuilderPage
-        uploadData={uploadData}
-        setUploadData={setUploadData}
-        setTab={setTab}
-      />
-    );
-  } else {
-    component = (
-      <FastTrackUploadPage
-        uploadData={uploadData}
-        setUploadData={setUploadData}
-        setTab={setTab}
-      ></FastTrackUploadPage>
-    );
-  }
-  return (
-    <>
-      <Navbar uploadData={uploadData} tab={tab} setTab={setTab} />
-      <section className={tab === "builder" ? "main-wide" : "main"}>{component}</section>
-    </>
-  );
+  useEffect(() => {
+    initConsent();
+  }, []);
+  return <DemoPage />;
 }
 
 export default App;
