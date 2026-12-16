@@ -1,0 +1,53 @@
+{
+  "industry": "Sustainability",
+  "file": "utility-bills-2026.xlsx",
+  "importIdentifier": "Meter readings",
+  "fields": [
+    {
+      "label": "Meter ID",
+      "key": "meter_id",
+      "validators": [
+        {
+          "validate": "required"
+        },
+        {
+          "validate": "unique"
+        }
+      ]
+    },
+    {
+      "label": "Usage (kWh)",
+      "key": "usage_kwh",
+      "type": "number"
+    },
+    {
+      "label": "Period end",
+      "key": "period_end",
+      "type": "date"
+    },
+    {
+      "label": "Energy type",
+      "key": "energy_type",
+      "type": "select",
+      "selectOptions": [
+        {
+          "label": "Electricity",
+          "value": "electricity"
+        },
+        {
+          "label": "Natural gas",
+          "value": "natural_gas"
+        },
+        {
+          "label": "Diesel",
+          "value": "diesel"
+        }
+      ]
+    },
+    {
+      "label": "Site contact email",
+      "key": "site_contact_email",
+      "type": "email"
+    }
+  ]
+}

@@ -3,31 +3,50 @@
   <head>
     <meta charset="utf-8" />
     <link rel="icon" href="%PUBLIC_URL%/favicon.ico" sizes="48x48" />
-    <link
-      rel="icon"
-      href="%PUBLIC_URL%/favicon.svg"
-      sizes="any"
-      type="image/svg+xml"
-    />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.svg" sizes="any" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="%PUBLIC_URL%/apple-touch-icon.png" />
     <link rel="manifest" href="%PUBLIC_URL%/site.webmanifest" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Live demo: the Dromo CSV importer on your file | Dromo</title>
+    <meta
+      name="description"
+      content="Try the real Dromo importer on a messy sample file from your industry, or on your own file, which stays in your browser. See the clean rows your app receives and the code for your setup. No sign-up."
+    />
 
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <meta name="description" content="Dromo Importer Example" />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <!-- The page frame, header, footer and section bar use dromo.io's own stylesheets, so the demo
+         looks like the rest of the site and follows it when the site changes. -->
+    <link rel="stylesheet" href="https://dromo.io/site/css/other.css" />
+    <link rel="stylesheet" href="https://dromo.io/site/css/extra.css" />
+    <style>:root{--mw:1390px}@media(min-width:761px){:root{--hp:40px}}</style>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@v2.9.1/dist/cookieconsent.css" />
+    <script defer src="https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@v2.9.1/dist/cookieconsent.js"></script>
 
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>Dromo Importer Example</title>
+    <!-- HubSpot loads only on dromo.io and its subdomains, as on dromo.io itself (website repo,
+         src/app.html), so localhost and preview builds send nothing. -->
+    <script>
+      if (/(^|\.)dromo\.io$/.test(window.location.hostname)) {
+        (function () {
+          var hs = document.createElement("script");
+          hs.type = "text/javascript";
+          hs.id = "hs-script-loader";
+          hs.async = true;
+          hs.defer = true;
+          hs.src = "//js.hs-scripts.com/44698404.js";
+          document.head.appendChild(hs);
+        })();
+      }
+    </script>
   </head>
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <noscript>The live demo needs JavaScript. You can still read about the importer at https://dromo.io.</noscript>
     <div id="root"></div>
   </body>
 </html>

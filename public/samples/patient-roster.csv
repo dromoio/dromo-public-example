@@ -1,0 +1,103 @@
+"Patient roster, Clinic 4 (sample data)",,,,
+,,,,
+MRN,Balance,Appt,Status,E-mail
+MRN-30418,"$1,240.00",12/15/26,active,maya@northwind.io
+MRN-30419,980,3 Dec 2026,DISCHARGED,"jon.reyes@gmail,com"
+MRN-30420,TBD,2026-12-20,inactive,priya@lumenyoga.co
+MRN-30419,980,3 Dec 2026,DISCHARGED,"jon.reyes@gmail,com"
+MRN-30421,"2,150",1/9/27,Active,ana@fieldstone.com
+MRN-30422,2081.65,6/2/27,Active,owen@lumenyoga.co
+MRN-30423,19.95,01/02/27,discharged,mvidal@lumenyoga.co
+MRN-30424,$387,12/13/26,INACTIVE,ines@fieldstone.com
+MRN-30425,"$3,034.88",06/23/27,Inactive,elena@kestrel.io
+MRN-30426,$752.38,03/31/27,Active,yara.farah@oakridge.com
+MRN-30427,$99.29,18 Feb 2027,Inactive,spetrov@brightpath.co
+MRN-30428,1557.03,04/24/27,inactive,ymensah@lumenyoga.co
+MRN-30429,1389.38,04/22/27,active,elena.walsh@lumenyoga.co
+MRN-30430,"2,681",2027-02-25,Discharged,gnovak@kestrel.io
+MRN-30431,$318.67,01/23/27,Discharged,leo.patel@brightpath.co
+MRN-30432,2521.63,2027-03-18,DISCHARGED,llopez@oakridge.com
+MRN-30433,$100.01,2027-06-26,Discharged,emensah@northwind.io
+MRN-30434,$824,02/08/27,inactive,leila.brooks@kestrel.io
+MRN-30435,TBD,12/10/26,Active,awalsh@lumenyoga.co
+MRN-30436,$540.16,2027-04-11,INACTIVE,jvidal@altura.mx
+MRN-30437,"2,308",05/19/27,Inactive,ivan.haddad@oakridge.com
+MRN-30438,1633.08,2027-05-22,Inactive,leila@brightpath.co
+MRN-30439,"$1,300.43",2027-03-09,Active,etanaka@oakridge.com
+MRN-30440,1232.00,06/08/27,Discharged,ethan.okafor@altura.mx
+MRN-30441,$1552,05/25/27,Inactive,rfischer@altura.mx
+MRN-30442,3073.93,12 Jun 2027,Active,noah.meyer@brightpath.co
+MRN-30443,$1253,1/16/27,inactive,hannah@lumenyoga.co
+MRN-30444,2487.85,06/29/27,INACTIVE,jon.brooks@lumenyoga.co
+MRN-30445,"2,870",4/20/27,discharged,lpatel@fieldstone.com
+MRN-30446,"$3,109.36",12/7/26,discharged,hugo.meyer@oakridge.com
+MRN-30447,$567.36,2027-01-20,INACTIVE,ohart@brightpath.co
+MRN-30448,633.58,9 Dec 2026,Discharged,mpatel@brightpath.co
+MRN-30449,2889.77,26 Dec 2026,Active,mpark@fieldstone.com
+MRN-30450,"1,699",24 Mar 2027,INACTIVE,ivan.saleh@oakridge.com
+MRN-30451,2036.69,5/2/27,INACTIVE,ethan.dubois@northwind.io
+MRN-30452,2954.76,12/03/26,active,nadia.rao@lumenyoga.co
+MRN-30453,"$2,768.72",01/30/27,Inactive,nnguyen@northwind.io
+MRN-30454,390.31,05/31/27,active,elena@fieldstone.com
+MRN-30455,674,31 Jan 2027,inactive,jortiz@harborfreight.com
+MRN-30456,$3117,4/12/27,INACTIVE,eortiz@northwind.io
+MRN-30457,1642.22,2026-12-16,Inactive,sofia@harborfreight.com
+MRN-30458,"1,545",1/19/27,ACTIVE,maya.nguyen@brightpath.co
+MRN-30459,791,1/9/27,active,aokafor@altura.mx
+MRN-30460,3081.63,2027-05-10,Inactive,hrossi@fieldstone.com
+MRN-30461,"1,651",24 Feb 2027,Discharged,cmeyer@lumenyoga.co
+MRN-30462,2959.71,2027-01-09,Discharged,lucas.popescu@harborfreight.com
+MRN-30463,2953.24,23 May 2027,Active,owen@fieldstone.com
+MRN-30464,1377.94,05/03/27,Discharged,greyes@brightpath.co
+MRN-30465,"$3,013.64",2027-04-03,Active,rosa@harborfreight.com
+MRN-30466,$482.79,1/23/27,DISCHARGED,ivan@northwind.io
+MRN-30467,$1581,18 May 2027,Inactive,lhart@northwind.io
+MRN-30468,"$1,860.68",6/28/27,discharged,jon@fieldstone.com
+MRN-30469,1695.13,20 Feb 2027,ACTIVE,ana.okafor@altura.mx
+MRN-30470,1075.47,12/04/26,ACTIVE,max@oakridge.com
+MRN-30471,$328.58,5/21/27,active,mcohen@brightpath.co
+MRN-30472,1304.17,2027-01-17,INACTIVE,grace@brightpath.co
+MRN-30473,$1830,4/6/27,discharged,hugo@lumenyoga.co
+MRN-30474,877,2027-05-07,DISCHARGED,omar.moreau@oakridge.com
+MRN-30475,TBD,6/22/27,inactive,cora.patel@oakridge.com
+MRN-30476,$2204,12/3/26,Discharged,pokafor@brightpath.co
+MRN-30477,"$1,686.35",2027-02-18,Active,mbrooks@brightpath.co
+MRN-30478,730,01/10/27,DISCHARGED,ghaddad@altura.mx
+MRN-30479,"2,718",2026-12-19,discharged,hugo@kestrel.io
+MRN-30480,$2597,3/5/27,Active,samir@lumenyoga.co
+MRN-30481,"$3,101.29",5/7/27,Active,imeyer@oakridge.com
+MRN-30482,$2460,01/20/27,Active,skhan@brightpath.co
+MRN-30483,"1,164",2027-01-30,inactive,elena.shah@northwind.io
+MRN-30484,"2,837",05/05/27,DISCHARGED,zara.silva@northwind.io
+MRN-30485,"$1,573.51",2027-01-19,INACTIVE,ben.tanaka@lumenyoga.co
+MRN-30486,2314.92,02/25/27,discharged,rosa.meyer@kestrel.io
+MRN-30487,$3062,2/13/27,Discharged,chart@brightpath.co
+MRN-30488,$297.67,2027-03-17,Discharged,mokafor@oakridge.com
+MRN-30489,430,2/6/27,discharged,ravi@fieldstone.com
+MRN-30490,"1,332",2027-04-07,discharged,osilva@altura.mx
+MRN-30491,$1642,12/18/26,Inactive,mrao at altura.mx
+MRN-30492,"$1,275.73",12/29/26,discharged,aisha.park@harborfreight.com
+MRN-30493,"$2,657.21",01/04/27,Inactive,hannah.khan@oakridge.com
+MRN-30494,"$1,635.80",05/03/27,discharged,omar@kestrel.io
+MRN-30495,$415.72,3/10/27,Active,jon@harborfreight.com
+MRN-30496,"1,606",21 May 2027,INACTIVE,ipetrov@kestrel.io
+MRN-30497,"2,882",06/11/27,discharged,nadia.bello@harborfreight.com
+MRN-30498,$857.38,01/25/27,active,felix@oakridge.com
+MRN-30499,"$2,131.48",6/9/27,inactive,maya.popescu@northwind.io
+MRN-30500,$63,02/21/27,Active,max@ oakridge.com
+MRN-30501,2977.94,12/11/26,inactive,jbello@lumenyoga.co
+MRN-30502,2373.81,05/03/27,Active,daniel@lumenyoga.co
+MRN-30503,"$1,562.99",2026-12-04,Discharged,owalsh@altura.mx
+MRN-30504,"$2,260.84",06/11/27,Inactive,spark@fieldstone.com
+MRN-30460,3081.63,2027-05-10,Inactive,hrossi@fieldstone.com
+MRN-30505,$245.40,05/17/27,Inactive,zara@fieldstone.com
+MRN-30505,$245.40,05/17/27,Inactive,zara@fieldstone.com
+MRN-30506,3143.28,04/16/27,Inactive,lcosta@oakridge.com
+MRN-30507,4.87,11 Jan 2027,INACTIVE,tvidal@lumenyoga.co
+MRN-30508,$136.85,06/21/27,discharged,hugo@fieldstone.com
+MRN-30509,"$1,018.06",06/26/27,inactive,elena.fischer@harborfreight.com
+MRN-30510,"$3,041.29",28 Dec 2026,Inactive,sokafor@northwind.io
+,"$2,842.80",2027-04-10,active,rcosta@brightpath.co
+MRN-30512,"$2,474.57",2027-06-09,Inactive,abrooks@fieldstone.com
+MRN-30513,$227,22 Jan 2027,Inactive,amara.lee@northwind.io
+MRN-30514,"2,589",5 Apr 2027,discharged,"mei@harborfreight,com"

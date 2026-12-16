@@ -1,0 +1,56 @@
+{
+  "industry": "Construction and real estate",
+  "file": "rent-roll-dec.xlsx",
+  "importIdentifier": "Units",
+  "fields": [
+    {
+      "label": "Unit ID",
+      "key": "unit_id",
+      "validators": [
+        {
+          "validate": "required"
+        },
+        {
+          "validate": "unique"
+        }
+      ]
+    },
+    {
+      "label": "Monthly rent",
+      "key": "monthly_rent",
+      "type": [
+        "number",
+        "usd"
+      ]
+    },
+    {
+      "label": "Lease end",
+      "key": "lease_end",
+      "type": "date"
+    },
+    {
+      "label": "Unit status",
+      "key": "unit_status",
+      "type": "select",
+      "selectOptions": [
+        {
+          "label": "Occupied",
+          "value": "occupied"
+        },
+        {
+          "label": "Vacant",
+          "value": "vacant"
+        },
+        {
+          "label": "Notice",
+          "value": "notice"
+        }
+      ]
+    },
+    {
+      "label": "Tenant email",
+      "key": "tenant_email",
+      "type": "email"
+    }
+  ]
+}

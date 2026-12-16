@@ -1,0 +1,56 @@
+{
+  "industry": "Financial services",
+  "file": "invoices-q4.xlsx",
+  "importIdentifier": "Invoices",
+  "fields": [
+    {
+      "label": "Invoice number",
+      "key": "invoice_number",
+      "validators": [
+        {
+          "validate": "required"
+        },
+        {
+          "validate": "unique"
+        }
+      ]
+    },
+    {
+      "label": "Amount",
+      "key": "amount",
+      "type": [
+        "number",
+        "usd"
+      ]
+    },
+    {
+      "label": "Due date",
+      "key": "due_date",
+      "type": "date"
+    },
+    {
+      "label": "Status",
+      "key": "status",
+      "type": "select",
+      "selectOptions": [
+        {
+          "label": "Paid",
+          "value": "paid"
+        },
+        {
+          "label": "Pending",
+          "value": "pending"
+        },
+        {
+          "label": "Overdue",
+          "value": "overdue"
+        }
+      ]
+    },
+    {
+      "label": "Billing email",
+      "key": "billing_email",
+      "type": "email"
+    }
+  ]
+}

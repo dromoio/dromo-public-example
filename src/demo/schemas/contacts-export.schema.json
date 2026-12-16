@@ -1,0 +1,56 @@
+{
+  "industry": "Marketing and CRM",
+  "file": "contacts-export.csv",
+  "importIdentifier": "Contacts",
+  "fields": [
+    {
+      "label": "Contact ID",
+      "key": "contact_id",
+      "validators": [
+        {
+          "validate": "required"
+        },
+        {
+          "validate": "unique"
+        }
+      ]
+    },
+    {
+      "label": "Deal value",
+      "key": "deal_value",
+      "type": [
+        "number",
+        "usd"
+      ]
+    },
+    {
+      "label": "Last contacted",
+      "key": "last_contacted",
+      "type": "date"
+    },
+    {
+      "label": "Lifecycle stage",
+      "key": "lifecycle_stage",
+      "type": "select",
+      "selectOptions": [
+        {
+          "label": "Lead",
+          "value": "lead"
+        },
+        {
+          "label": "Qualified",
+          "value": "qualified"
+        },
+        {
+          "label": "Customer",
+          "value": "customer"
+        }
+      ]
+    },
+    {
+      "label": "Email",
+      "key": "email",
+      "type": "email"
+    }
+  ]
+}

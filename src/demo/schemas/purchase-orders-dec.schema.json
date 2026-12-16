@@ -1,0 +1,56 @@
+{
+  "industry": "ERP, finance and operations",
+  "file": "purchase-orders-dec.csv",
+  "importIdentifier": "Purchase orders",
+  "fields": [
+    {
+      "label": "PO number",
+      "key": "po_number",
+      "validators": [
+        {
+          "validate": "required"
+        },
+        {
+          "validate": "unique"
+        }
+      ]
+    },
+    {
+      "label": "Order total",
+      "key": "order_total",
+      "type": [
+        "number",
+        "usd"
+      ]
+    },
+    {
+      "label": "Need-by date",
+      "key": "need_by_date",
+      "type": "date"
+    },
+    {
+      "label": "Status",
+      "key": "status",
+      "type": "select",
+      "selectOptions": [
+        {
+          "label": "Draft",
+          "value": "draft"
+        },
+        {
+          "label": "Approved",
+          "value": "approved"
+        },
+        {
+          "label": "Received",
+          "value": "received"
+        }
+      ]
+    },
+    {
+      "label": "Buyer email",
+      "key": "buyer_email",
+      "type": "email"
+    }
+  ]
+}

@@ -1,4 +1,13 @@
-# Dromo React Demo Application
+# Dromo live demo
+
+One page that runs the real Dromo importer on a messy sample file from 12 industries, or on the visitor's own file (read in the browser, never uploaded by the page). It shows the rows `onResults` returns, the code for the chosen settings, a Your fields editor with share links, and a scripted Headless API run.
+
+- Page: `src/demo/DemoPage.tsx`. Every value on it comes from `src/demo/demoLogic.js`, ported from the design handoff.
+- Frame: `src/demo/Shell.tsx` uses dromo.io's own header, footer and stylesheets (linked in `public/index.html`).
+- Tracking: `src/demo/tracking.ts`. The cookie banner matches dromo.io; events go to Google Tag Manager only after the visitor accepts analytics cookies, and only on dromo.io hosts. Events never carry file contents or row values.
+- Sample files: `public/samples/`, with their schemas in `src/demo/schemas/` (a test checks the page's fields against them).
+- Links: `?industry=<maintenance|finance|hr|crm|healthcare|education|logistics|sustainability|real-estate|risk|erp|insurance>`, `?mode=headless`, `?schema=` (Your fields; old Schema Builder links still open), anchors `#result`, `#build`, `#more`. The old `#builder` and `#fastTrack` anchors land on Your fields and the top.
+
 
 ## Useful Links
 
