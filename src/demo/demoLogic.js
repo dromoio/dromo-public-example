@@ -140,9 +140,9 @@ export default class DemoLogic {
         ['custom', 'Let users add columns', 'allowCustomFields', 'Your user can keep a column that is not in your schema.', 'top', 'allowCustomFields: true,', false],
         ['cfirst', 'Offer "add column" first', 'matchingStep.suggestCustomFirst', 'Put the add-a-column choice at the top of the match list.', 'ma', 'suggestCustomFirst: true,', false],
         ['unmap', 'Keep unmatched columns', 'passThroughUnmappedColumns', 'Columns nobody matched still reach your code, under $unmapped.', 'top', 'passThroughUnmappedColumns: true,', false],
-        ['hdr', 'Preset the header row', 'matchingStep.headerRowOverride', 'You already know the header is on row 3. Tell Dromo and skip the question.', 'ma', 'headerRowOverride: 2,', false]]],
+        ['hdr', 'Preset the header row', 'matchingStep.headerRowOverride', 'You already know the header is on row 2. Tell Dromo and skip the question.', 'ma', 'headerRowOverride: 1,', false]]],
       ['Field rules', [
-        ['alt', 'Your own column names', 'field.alternateMatches', 'List the names your customers use, and those columns match on their own.', 'fld', '', false],
+        ['alt', 'Your own column names', 'field.alternateMatches', 'The names this file uses are listed in the schema, so its columns match on their own. Off: Dromo suggests matches and your user confirms them.', 'fld', '', true],
         ['exact', 'Exact option names only', 'select: exactMatchOnly', 'No suggested matches for options. Only your labels, values and alternate names count.', 'fld', '', false],
         ['desc', 'A hint on a field', 'field.description', 'A ? beside the field that explains what belongs in it.', 'fld', '', false],
         ['reqmap', 'A column that must be matched', 'field.requireMapping', 'Your user cannot move on until this field has a column.', 'fld', '', false],
@@ -203,6 +203,9 @@ export default class DemoLogic {
     const DEFV = (f) => ({ required: f.kind === 'id' || f.kind === 'email' || f.kind === 'select', unique: f.kind === 'id' });
     const baseF = F.map((f) => Object.assign({ label: f.l, key: f.k, type: KT[f.kind], kind: f.kind }, DEFV(f), f.opts ? { selectOptions: f.opts.map((o) => Object.assign({ label: o[0], value: o[1] }, o[2].length ? { alternateMatches: o[2] } : {})) } : {}));
     const curF = s.dmcf || baseF;
+    // the header each sample column carries in the file, by field key: listed as an alternate name so the column matches on its own
+    const HK = {}; F.forEach((f) => { HK[f.k] = f.h; });
+    const altOf = (f) => on('alt') && HK[f.key] && HK[f.key].toLowerCase() !== String(f.label).toLowerCase() ? HK[f.key] : '';
     // the field each field rule switch works on: by its kind, or for a field without one, by type
     const roleIn = (kind, type) => { let i = curF.findIndex((f) => f.kind === kind); if (i < 0 && type) i = curF.findIndex((f) => !f.kind && f.type === type); return i; };
     const rID = (() => { const i = roleIn('id'); if (i >= 0) return i; const u = curF.findIndex((f) => !f.kind && f.unique); return u >= 0 ? u : curF.length ? 0 : -1; })();
@@ -220,7 +223,7 @@ export default class DemoLogic {
     const hasOpts = (f) => isSel(f.type) && f.selectOptions && f.selectOptions.length;
     const fieldLines = (ind) => [].concat.apply([], curF.map((f, i) => {
       const t = f.type === 'select' && i === rSE && on('exact') ? '["select", { exactMatchOnly: true }]' : CODE_TYPE[f.type];
-      const head = '  { label: "' + f.label + '", key: "' + f.key + '"' + (t ? ', type: ' + t : '') + (i === rID && on('reqmap') ? ', requireMapping: true' : '') + (i === rNU && on('alt') ? ', alternateMatches: ["' + NU[0] + '"]' : '') + (i === rDT && on('desc') ? ', description: "Any date format works. Dromo turns it into one."' : '') + (i === rEM && on('m2o') ? ', manyToOne: true' : '') + val(f, i === rNU && on('reqw') && rDT >= 0 ? ['{ validate: "require_with", fields: ["' + curF[rDT].key + '"] }'] : []);
+      const head = '  { label: "' + f.label + '", key: "' + f.key + '"' + (t ? ', type: ' + t : '') + (i === rID && on('reqmap') ? ', requireMapping: true' : '') + (altOf(f) ? ', alternateMatches: ["' + altOf(f) + '"]' : '') + (i === rDT && on('desc') ? ', description: "Any date format works. Dromo turns it into one."' : '') + (i === rEM && on('m2o') ? ', manyToOne: true' : '') + val(f, i === rNU && on('reqw') && rDT >= 0 ? ['{ validate: "require_with", fields: ["' + curF[rDT].key + '"] }'] : []);
       return hasOpts(f) ? [head + ','].concat([ind + 'selectOptions: ['], f.selectOptions.map((o) => ind + '  { label: "' + o.label + '", value: "' + o.value + '"' + (o.alternateMatches && o.alternateMatches.length ? ', alternateMatches: [' + o.alternateMatches.map(q).join(', ') + ']' : '') + ' },'), [ind + '] },']) : [head + ' },'];
     })).concat(on('hid') ? ['  { label: "Import batch", key: "import_batch", hidden: true }, // set by your hook'] : []);
     const HLP = { ma: 'helpText: "Match each column to one of your fields.",', mv: 'helpText: "Pick the option each value belongs to.",', re: 'helpText: "Fix the cells marked in red, then finish.",' };
@@ -303,13 +306,13 @@ export default class DemoLogic {
         if (validators.length) out.validators = validators;
         if (isSel(f.type)) out.selectOptions = (f.selectOptions || []).map((o) => Object.assign({ label: o.label, value: o.value }, o.alternateMatches && o.alternateMatches.length ? { alternateMatches: o.alternateMatches.slice() } : {}));
         if (i === rID && on('reqmap')) out.requireMapping = true;
-        if (i === rNU && on('alt')) out.alternateMatches = [NU[0]];
+        if (altOf(f)) out.alternateMatches = [altOf(f)];
         if (i === rDT && on('desc')) out.description = 'Any date format works. Dromo turns it into one.';
         if (i === rEM && on('m2o')) out.manyToOne = true;
         return out;
       }).concat(on('hid') ? [{ label: 'Import batch', key: 'import_batch', hidden: true }] : []);
 
-      const st = { importIdentifier: IDN, developmentMode: true, backendSyncMode: on('map') ? 'MAPPINGS_ONLY' : 'DISABLED', invalidDataBehavior: BAD[bi][1] };
+      const st = { importIdentifier: IDN, developmentMode: false, backendSyncMode: on('map') ? 'MAPPINGS_ONLY' : 'DISABLED', invalidDataBehavior: BAD[bi][1] };
       if (on('multi')) st.allowMultiUploads = true;
       if (!on('manual')) st.manualInputDisabled = true;
       if (on('manonly')) st.manualInputOnly = true;
@@ -335,7 +338,7 @@ export default class DemoLogic {
       if (!on('fuzzy')) ma.fuzzyMatchHeaders = false;
       if (on('schema')) ma.matchToSchema = true;
       if (on('cfirst')) ma.suggestCustomFirst = true;
-      if (on('hdr')) ma.headerRowOverride = 2;
+      if (on('hdr')) ma.headerRowOverride = 1;
       if (on('helpall')) ma.helpText = 'Match each column to one of your fields.';
       if (Object.keys(ma).length) st.matchingStep = ma;
       if (on('helpall')) st.matchValuesStep = { helpText: 'Pick the option each value belongs to.' };
@@ -449,8 +452,8 @@ export default class DemoLogic {
       dmMeta: 'first 5 of ' + SX.rows + ' rows, ' + NC + ' columns', dmCols: NC,
       dmHead: F.map((f) => f.h).concat([X.extra]).map((h) => ({ t: h })),
       dmGrid: [].concat.apply([], R5.map((r, ri) => r.map((c) => ({ t: c.r, cls: 'dmc' + (c.s === 'bad' ? ' bad' : c.s === 'fix' ? ' fix' : '') })).concat([{ t: X.notes5[ri], cls: 'dmc' }]))),
-      dmSteps: [['Finds the header row', hl ? 'A title line and a blank row sit above the header. Dromo works out that it is on row 3.' : 'A title line and a blank row sit above the header. Dromo pre-selects row 3 and your user confirms it.'],
-        ['Matches your columns', q(NU[0]) + ' to ' + NU[1] + ', ' + q(DT[0]) + ' to ' + DT[1] + ', ' + q(F[iPH].h) + ' to ' + F[iPH].l + '.' + (hl ? '' : ' Your user can change any match.')],
+      dmSteps: [['Finds the header row', hl ? 'A title line sits above the header. Dromo works out that the header is on row 2.' : 'A title line sits above the header. Dromo pre-selects row 2 and your user confirms it.'],
+        ['Matches your columns', q(NU[0]) + ' to ' + NU[1] + ', ' + q(DT[0]) + ' to ' + DT[1] + ', ' + q(F[iPH].h) + ' to ' + F[iPH].l + '. The schema lists the names this file uses.' + (hl ? '' : ' For any other name Dromo suggests a match and your user confirms it.')],
         ['Sets aside what you did not ask for', 'The ' + q(X.extra) + ' column is not in your schema, so it is not imported.'],
         ['Reads numbers as people type them', q(ex(iNU)[0].r) + ' becomes ' + ex(iNU)[0].d + '. ' + q(ex(iIN)[0].r) + ' becomes ' + ex(iIN)[0].d + '.'],
         ['Turns every date into one format', R5.filter((r) => r[iDT].s === 'fix').slice(0, 2).map((r) => q(r[iDT].r)).join(' and ') + ' become ' + R5.filter((r) => r[iDT].s === 'fix').slice(0, 2).map((r) => r[iDT].d).join(' and ') + '.'],

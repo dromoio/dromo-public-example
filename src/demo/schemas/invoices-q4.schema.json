@@ -5,6 +5,9 @@
     {
       "label": "Invoice number",
       "key": "invoice_number",
+      "alternateMatches": [
+        "Invoice"
+      ],
       "validators": [
         {
           "validate": "required"
@@ -20,11 +23,17 @@
     },
     {
       "label": "PO reference",
-      "key": "po_reference"
+      "key": "po_reference",
+      "alternateMatches": [
+        "PO Ref"
+      ]
     },
     {
       "label": "Billing email",
       "key": "billing_email",
+      "alternateMatches": [
+        "AP E-mail"
+      ],
       "type": "email",
       "validators": [
         {
@@ -35,6 +44,9 @@
     {
       "label": "Billing phone",
       "key": "billing_phone",
+      "alternateMatches": [
+        "AP Phone"
+      ],
       "type": [
         "phone-number",
         {
@@ -46,16 +58,25 @@
     {
       "label": "Billing ZIP code",
       "key": "billing_zip",
+      "alternateMatches": [
+        "Bill ZIP"
+      ],
       "type": "us-zip-code"
     },
     {
       "label": "Due date",
       "key": "due_date",
+      "alternateMatches": [
+        "Due"
+      ],
       "type": "date"
     },
     {
       "label": "Unit price",
       "key": "unit_price",
+      "alternateMatches": [
+        "Unit $"
+      ],
       "type": [
         "number",
         "usd"
@@ -64,6 +85,9 @@
     {
       "label": "Quantity",
       "key": "quantity",
+      "alternateMatches": [
+        "Qty"
+      ],
       "type": [
         "number",
         {
@@ -118,6 +142,9 @@
     {
       "label": "Payment methods",
       "key": "payment_methods",
+      "alternateMatches": [
+        "Terms"
+      ],
       "type": "multi-select",
       "selectOptions": [
         {

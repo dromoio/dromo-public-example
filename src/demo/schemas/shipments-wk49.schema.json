@@ -5,6 +5,9 @@
     {
       "label": "Order number",
       "key": "order_number",
+      "alternateMatches": [
+        "Order"
+      ],
       "validators": [
         {
           "validate": "required"
@@ -25,6 +28,9 @@
     {
       "label": "Contact email",
       "key": "contact_email",
+      "alternateMatches": [
+        "Contact E-mail"
+      ],
       "type": "email",
       "validators": [
         {
@@ -35,6 +41,9 @@
     {
       "label": "Contact phone",
       "key": "contact_phone",
+      "alternateMatches": [
+        "Contact Ph"
+      ],
       "type": [
         "phone-number",
         {
@@ -46,6 +55,9 @@
     {
       "label": "Destination ZIP code",
       "key": "destination_zip",
+      "alternateMatches": [
+        "Dest ZIP"
+      ],
       "type": "us-zip-code"
     },
     {

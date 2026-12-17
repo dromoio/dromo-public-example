@@ -25,6 +25,9 @@
     {
       "label": "Owner email",
       "key": "owner_email",
+      "alternateMatches": [
+        "Owner E-mail"
+      ],
       "type": "email",
       "validators": [
         {
@@ -35,6 +38,9 @@
     {
       "label": "Vendor phone",
       "key": "vendor_phone",
+      "alternateMatches": [
+        "Vendor Ph"
+      ],
       "type": [
         "phone-number",
         {
@@ -46,6 +52,9 @@
     {
       "label": "HQ ZIP code",
       "key": "hq_zip",
+      "alternateMatches": [
+        "HQ ZIP"
+      ],
       "type": "us-zip-code"
     },
     {
@@ -56,6 +65,9 @@
     {
       "label": "Annual contract value",
       "key": "annual_contract_value",
+      "alternateMatches": [
+        "Contract $"
+      ],
       "type": [
         "number",
         "usd"
@@ -64,6 +76,9 @@
     {
       "label": "Term in years",
       "key": "term_years",
+      "alternateMatches": [
+        "Term (yrs)"
+      ],
       "type": [
         "number",
         {
@@ -75,6 +90,9 @@
     {
       "label": "Risk tier",
       "key": "risk_tier",
+      "alternateMatches": [
+        "Risk"
+      ],
       "type": "select",
       "validators": [
         {
@@ -118,6 +136,9 @@
     {
       "label": "Certifications",
       "key": "certifications",
+      "alternateMatches": [
+        "Certs"
+      ],
       "type": "multi-select",
       "selectOptions": [
         {
@@ -145,6 +166,9 @@
     {
       "label": "Handles personal data",
       "key": "handles_personal_data",
+      "alternateMatches": [
+        "PII"
+      ],
       "type": "checkbox"
     }
   ],

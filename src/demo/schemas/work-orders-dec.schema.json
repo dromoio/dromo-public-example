@@ -5,6 +5,9 @@
     {
       "label": "Work order ID",
       "key": "work_order_id",
+      "alternateMatches": [
+        "Work Order"
+      ],
       "validators": [
         {
           "validate": "required"
@@ -20,11 +23,17 @@
     },
     {
       "label": "Technician",
-      "key": "technician"
+      "key": "technician",
+      "alternateMatches": [
+        "Tech"
+      ]
     },
     {
       "label": "Technician email",
       "key": "technician_email",
+      "alternateMatches": [
+        "Tech E-mail"
+      ],
       "type": "email",
       "validators": [
         {
@@ -35,6 +44,9 @@
     {
       "label": "Technician phone",
       "key": "technician_phone",
+      "alternateMatches": [
+        "Tech Cell"
+      ],
       "type": [
         "phone-number",
         {
@@ -46,16 +58,25 @@
     {
       "label": "Site ZIP code",
       "key": "site_zip",
+      "alternateMatches": [
+        "Site ZIP"
+      ],
       "type": "us-zip-code"
     },
     {
       "label": "Due date",
       "key": "due_date",
+      "alternateMatches": [
+        "Due"
+      ],
       "type": "date"
     },
     {
       "label": "Hourly rate",
       "key": "hourly_rate",
+      "alternateMatches": [
+        "Rate/hr"
+      ],
       "type": [
         "number",
         "usd"
@@ -64,6 +85,9 @@
     {
       "label": "Labor hours",
       "key": "labor_hours",
+      "alternateMatches": [
+        "Hrs"
+      ],
       "type": [
         "number",
         {
@@ -118,6 +142,9 @@
     {
       "label": "Work type",
       "key": "work_type",
+      "alternateMatches": [
+        "Type"
+      ],
       "type": "multi-select",
       "selectOptions": [
         {
@@ -145,6 +172,9 @@
     {
       "label": "Needs shutdown",
       "key": "needs_shutdown",
+      "alternateMatches": [
+        "Shutdown?"
+      ],
       "type": "checkbox"
     }
   ],

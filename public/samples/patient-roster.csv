@@ -1,103 +1,102 @@
 "Patient roster, clinic 4 (PM export)",,,,,,,,,,,,
-,,,,,,,,,,,,
 MRN,First,Last,E-mail,Phone,ZIP,Next Appt,Balance,Visits YTD,Plan,Services,Portal,Front desk notes
-MRN-1041,Kwame,Haddad,khaddad0@altura.mx,(512) 392-6872,56489-7886,25.11.2026,"$1,775.00",21,medicare,,Yes,
-MRN-1048,Jon,Hale,jhale1@fieldstone.com,617-576-1569,31799,21.10.2026,835,20,medicare a/b,"dental,lab",Y,
-MRN-1055,Ana,Lund,alund2@ kestrel.dev,206.272.5208,82744,30.12.2026,TBD,0,SELF-PAY,lab,TRUE,priority
-MRN-1048,Vera,Moreau,vmoreau3@harborfreight.co,(415) 435-7090,82806,3.8.2026,$625,2.0,Self-pay,"physsio,primary care",yes,
-MRN-1069,Rafael,Quint,rquint4@kestrel.dev,5123361038,6926,27.7.2026,710.00,8,medicare a/b,"lab,dental",0,check w/ ops
-MRN-1076,Bianca,Nguyen,bnguyen5@northwind.io,(617) 354-9938,18787,2027-03-15,$ 315,15,ppo,"physio,dental",,
-MRN-1083,Hana,Kovac,hkovac6@lumenyoga.co,617-891-6709,60852,2.8.2026,"$1,710.00",22,self-pay,"imaging,lab",No,call back
-MRN-1090,Kwame,Marsh,kmarsh7@kestrel.dev,617.379.9842,1481,26.1.2027,125,6.0,cash,"primary care,physio",Y,
-MRN-1097,Bianca,Rahman,brahman8@altura.mx,(617) 530-3649x99,53851,11.11.2026,"1,615",1,MEDICARE,dental,TRUE,
-MRN-1104,Omar,Reyes,oreyes9@harborfreight.co,(2062) 710-6910,49572,17 Nov 2026,$585,16,Self-pay,,yes,
-MRN-1111,Marcus,Marsh,mmarsh10@brightline.org,(303) 523-4487,39408,1.5.2027,1225.00,21,medicare a/b,primary ccare,1,per Dana
-MRN-1118,Diego,Shah,dshah11@lumenyoga.co,617-505-6957,77840,18.11.2026,$ 275,23.0,ppo,,true,
-MRN-1125,Jon,Lindqvist,jlindqvist12@altura.mx,(512) 588-264,55429,19.5.2027,$620.00,17,medicare,primary care,No,per Dana
-MRN-1132,Priya,Soto,psoto13@northwind.io,(415) 740-7759,12592,11.5.2027,805,5,,"primary care,imaging",N,call back
-MRN-1139,Mateo,Haddad,mhaddad14@harborfreight.co,3037773699,8754,17.5.2027,"1,490",4,SELF-PAY,"lab,physio",FALSE,
-MRN-1146,Amir,Osei,aosei15@juniperhq.com,(303) 300-1094,12718,3.2.2027,$1075,5.0,Medicare,imaging,no,call back
-MRN-1153,Sofia,Almeida,salmeida16@juniperhq.com.,415-815-7576,62281,2026-11-07,305.00,20,health maintenance,imaging,1,
-MRN-1160,Lena,Almeida,lalmeida17@brightline.org,617.949.8749,91850,13.11.2026,$ 365,23,ppo,,true,priority
-MRN-1167,Marcus,Brandt,mbrandt18@altura.mx,(512) 844-6343,54918,29.9.2026,"$1,385.00",15,ppo,,Yes,
-MRN-1174,Ruth,Varga,rvarga19@brightline.org,7024776309,57358,2.11.2026,660,15.0,cash,,Y,
-MRN-1181,Kwame,Almeida,kalmeida20@northwind.io,(206) 854-3455,80500,22 Jan 2027,765,1,,"dental,primary care",TRUE,
+MRN-1041,Kwame,Haddad,khaddad0@altura.mx,(512) 392-6872,56489-7886,11/25/26,"$1,775.00",21,medicare,,Yes,
+MRN-1048,Jon,Hale,jhale1@fieldstone.com,617-576-1569,31799,10/21/26,835,20,medicare a/b,"dental,lab",Y,
+MRN-1055,Ana,Lund,alund2@ kestrel.dev,206.272.5208,82744,12/30/26,TBD,0,SELF-PAY,lab,TRUE,priority
+MRN-1048,Vera,Moreau,vmoreau3@harborfreight.co,(415) 435-7090,82806,8/3/26,$625,2.0,Self-pay,"physsio,primary care",yes,
+MRN-1069,Rafael,Quint,rquint4@kestrel.dev,5123361038,6926,7/27/26,710.00,8,medicare a/b,"lab,dental",0,check w/ ops
+MRN-1076,Bianca,Nguyen,bnguyen5@northwind.io,(617) 354-9938,18787,3/15/27,$ 315,15,ppo,"physio,dental",,
+MRN-1083,Hana,Kovac,hkovac6@lumenyoga.co,617-891-6709,60852,8/2/26,"$1,710.00",22,self-pay,"imaging,lab",No,call back
+MRN-1090,Kwame,Marsh,kmarsh7@kestrel.dev,617.379.9842,1481,1/26/27,125,6.0,cash,"primary care,physio",Y,
+MRN-1097,Bianca,Rahman,brahman8@altura.mx,(617) 530-3649x99,53851,11/11/26,"1,615",1,MEDICARE,dental,TRUE,
+MRN-1104,Omar,Reyes,oreyes9@harborfreight.co,(2062) 710-6910,49572,11/17/26,$585,16,Self-pay,,yes,
+MRN-1111,Marcus,Marsh,mmarsh10@brightline.org,(303) 523-4487,39408,5/1/27,1225.00,21,medicare a/b,primary ccare,1,per Dana
+MRN-1118,Diego,Shah,dshah11@lumenyoga.co,617-505-6957,77840,11/18/26,$ 275,23.0,ppo,,true,
+MRN-1125,Jon,Lindqvist,jlindqvist12@altura.mx,(512) 588-264,55429,5/19/27,$620.00,17,medicare,primary care,No,per Dana
+MRN-1132,Priya,Soto,psoto13@northwind.io,(415) 740-7759,12592,5/11/27,805,5,,"primary care,imaging",N,call back
+MRN-1139,Mateo,Haddad,mhaddad14@harborfreight.co,3037773699,8754,5/17/27,"1,490",4,SELF-PAY,"lab,physio",FALSE,
+MRN-1146,Amir,Osei,aosei15@juniperhq.com,(303) 300-1094,12718,2/3/27,$1075,5.0,Medicare,imaging,no,call back
+MRN-1153,Sofia,Almeida,salmeida16@juniperhq.com.,415-815-7576,62281,11/7/26,305.00,20,health maintenance,imaging,1,
+MRN-1160,Lena,Almeida,lalmeida17@brightline.org,617.949.8749,91850,11/13/26,$ 365,23,ppo,,true,priority
+MRN-1167,Marcus,Brandt,mbrandt18@altura.mx,(512) 844-6343,54918,9/29/26,"$1,385.00",15,ppo,,Yes,
+MRN-1174,Ruth,Varga,rvarga19@brightline.org,7024776309,57358,11/2/26,660,15.0,cash,,Y,
+MRN-1181,Kwame,Almeida,kalmeida20@northwind.io,(206) 854-3455,80500,1/22/27,765,1,,"dental,primary care",TRUE,
 MRN-1188,Mateo,Quint,mquint21@juniperhq.com,617-247-5605,96199,TBD,$485,18,PPO,,yes,
-MRN-1195,Amir,Shah,ashah22@fieldstone.com,702.290.4745,9271,11.4.2027,865.00,8,uninsured,primary care,1,check w/ ops
-MRN-1202,Nadia,Kaplan,nkaplan23@fieldstone.com,(303) 917-9286,92204,8.9.2026,$ 400,7.0,ppo,physio,,priority
-MRN-1209,Tessa,Thorne,tthorne24@juniperhq.com,2065727966,30160,28.9.2026,$765.00,12,self-pay,"denttal,priamry care",Yes,see email
-MRN-1216,Omar,Ueda,oueda25@brightline.org,(617) 660-1011,24697,15.11.2026,1490,23,cash,"imaging,physio",N,check w/ ops
-MRN-1223,Victor,Rossi,vrossi26@altura.mx,206-358-4715,31651,12.8.2026,750,0,HMO,lab,TRUE,
-MRN-1230,Marcus,Duarte,mduarte27@juniperhq.com,415.414.5692,86634,2026-07-22,$490,12.0,Self-pay,,no,
-MRN-1237,Carmen,Brandt,cbrandt28@lumenyoga.co,(617) 428-5801,34768,29.3.2027,645.00,10,medicare a/b,primary care,1,
-MRN-1244,Sofia,Okafor,sokafor29@brightline.org,6177202237,98070,24.8.2026,"$ 1,660",24,medicrae,"imaging,physio,lab",,check w/ ops
-MRN-1251,Elena,Thorne,ethorne30@fieldstone.com,(617) 447-9914,33597-5035,29.12.2026,"$1,075.00",6,medicare,"dental,imaging",No,
-MRN-1258,Hana,Tanaka,htanaka31@altura.mx,303-677-2111,42319,3 Apr 2027,440,18.0,preferred provider,"imaaging,denatl",N,priority
-MRN-1265,Sofia,Shah,sshah32@brightline.org,206.237.4997,51852,9.11.2026,"1,775",24,HMO,"physio,imaging",FALSE,
-MRN-1272,Dmitri,Varga,dvarga33@juniperhq.com,(702) 764-8785,16759,4.5.2027,$1605,n/a,Self-pay,"lab,physio,imaging",no,check w/ ops
-MRN-1279,Samir,Osei,sosei34@fieldstone.com,6176729471,3148,12.4.2027,1240.00,19,health maintenance,,0,
-MRN-1286,Hana,Duarte,hduarte35@lumenyoga.co,(303) 960-7037,72298,9.1.2027,$ 945,9.0,SELF-PAY,"lab,physio",true,
-MRN-1293,Maya,Larsen,mlarsen36@juniperhq.com,206-350-5315,58562,8.8.2026,"$1,035.00",21,self-pay,,Yes,
-MRN-1300,Tessa,Rossi,trossi37@altura.mx,512.608.5194,64277,3.3.2027,1125,17,preferred provider,lab,N,
-MRN-1307,Nadia,Sato,nsato38@lumenyoga.co,(617) 935-9378,77340,2026-10-20,130,3,SELF-PAY,lab,TRUE,priority
-MRN-1314,Emil,Rossi,erossi39@kestrel.dev,7026481240,30458,15.11.2026,$125,0.0,HMO,"lab,imaging",yes,per Dana
-MRN-1321,Dmitri,Mbeki,dmbeki40@brightline.org,(303) 311-8771,88634,21.11.2026,1410.00,2,medicare a/b,"dental,primary care",0,
-MRN-1328,Paloma,Moreau,pmoreau41@kestrel.dev,512-507-1503,41765,11.3.2027,$ 280,15,ppo,"primary care,physio",,per Dana
-MRN-1335,Hana,Vance,hvance42@harborfreight.co,415.846.2143,73030,21 Nov 2026,$160.00,1,ppo,"lab,dental",Yes,
-MRN-1342,Lena,Wolfe,lwolfe43@brightline.org,(303) 537-7458,82114,16.12.2026,460,7.0,health maintenance,"dental,lab",Y,
-MRN-1349,Sofia,Rossi,s[rossi44@altura.mx,2063082448,12407,20.12.2026,840,20,HMO,"lab,physio",FALSE,
-MRN-1356,Leila,Ibarra,libarra45@lumenyoga.co,(512) 732-5154,4349,27.12.2026,$1370,23,Medicare,,yes,see email
-MRN-1363,Omar,Novak,onovak46@harborfreight.co,702-268-4018,25254,12.10.2026,50.00,9,preferred provider,"primary care,lab",0,
-MRN-1370,Victor,Haddad,vhaddad47@kestrel.dev,512.964.3764,37729,5.2.2027,"$ 1,320",11.0,MEDICARE,"lab,primary care",true,
-MRN-1377,Aiko,Wolfe,awolfe48@altura.mx,(512) 909-9172,12772,18.4.2027,$795.00,3,medicare,,No,
-MRN-1384,Dmitri,Soto,dsoto49@fieldstone.com,5126087073,44226,2026-11-03,1235,18,medicare a/b,,Y,
-MRN-1391,Felix,Larsen,flarsen50@juniperhq.com,(303) 899-9508,81229,30.3.2027,135,11,PPO,"imaging,physio",FALSE,priority
-MRN-1398,Tessa,Petrov,tpetrov51@northwind.io,512-754-2183,80567,30.10.2026,$525,0.0,Self-pay,physio,no,per Dana
-MRN-1405,Elena,Soto,esoto52@fieldstone.com,206.700.9066,4742,9.9.2026,355.00,21,preferred provider,imaigng,0,
-MRN-1412,Jon,Mbeki,jmbeki53@northwind.io,(512) 729-9879,52435,21 May 2027,"$ 1,615",12,medicare,dental,true,per Dana
-MRN-1419,Omar,Zamora,ozamora54@altura.mx,3036508710,40525,14.11.2026,$380.00,8,ppo,,Yes,per Dana
-MRN-1426,Ingrid,Mbeki,imbeki55@brightline.org,(617) 965-1935,18127,20.11.2026,TBD,1.0,cash,"lab,dental,imaging",N,check w/ ops
-MRN-1433,Hugo,Almeida,halmeida56@brightline.org,206-266-6299,37300,3.11.2026,230,10,SELF-PAY,"lab,imaging",FALSE,check w/ ops
-MRN-1440,Vera,Duarte,vduarte57@northwind.io,415.207.1987,46055,3.5.2027,$490,22,HMO,dental,yes,call back
-MRN-1447,Ruth,Quint,rquint58@brightline.org,(617) 384-1283,28519-2908,17.5.2027,645.00,11,uninsured,primary care,1,call back
-MRN-1454,Kwame,Coelho,kcoelho59@altura.mx,5129695511,7982,28.8.2026,$ 95,7.0,PPO,"pyhsio,imaigng,primmary care",,
-MRN-1321,Nadia,Kaplan,nkaplan60@kestrel.dev,(702) 574-5828,37035,2027-03-12,"$1,255.00",3,hmo,"dental,physio",No,
-MRN-1468,Leila,Rahman,lrahman61@juniperhq.com,702-626-6112,86016,26.2.2027,590,4,cash,primary care,N,priority
-MRN-1475,Noor,Soto,nsoto62@altura.mx,702.648.1344,57619,29.1.2027,"1,490",14,SELF-PAY,"dental,primary care",FALSE,priority
-MRN-1482,Hana,Haddad,hhaddad63@kestrel.dev,(702) 725-6110,74278,5.7.2026,$1630,6.0,Medicare,,yes,
-MRN-1489,Tomas,Quint,tquint64@altura.mx,3035072543,11071,14 Jul 2026,1200.00,8,health maintenance,,0,check w/ ops
-MRN-1496,Ana,Tanaka,atanaka65@kestrel.dev,(702) 216-2636,34508,27.7.2026,"$ 1,380",16,MEDICARE,,true,check w/ ops
-MRN-1503,Lena,Varga,lvarga66@kestrel.dev,617-370-3241,3656,27.1.2027,$190.00,10,medicare,"LAB,dental,imagnig",Yes,
-MRN-1510,Diego,Okafor,dokafor67@kestrel.dev..,617.673.8547,95184,8.7.2026,1135,12.0,medicare a/b,imaging,Y,check w/ ops
-MRN-1517,Tomas,Marsh,tmarsh68@altura.mx,(415) 257-6775,69450,17.8.2026,"1,045",16,HMO,"dental,physio",FALSE,
-MRN-1524,Ruth,Osei,rosei69@fieldstone.com,6172825064,95643,29.11.2026,$40,8,HMO,,yes,check w/ ops
-MRN-1531,Hana,Navarro,hnavarro70@kestrel.dev,(303) 816-1582,85930,18.1.2027,885.00,-4,preferred provider,"physio,dental",1,
-MRN-1538,Rafael,Reyes,rreyes71@fieldstone.com,303-263-6809,38090,2026-10-12,$ 390,7.0,meedicare,"dental,primary care",true,
-MRN-1545,Tobias,Rahman,trahman72@juniperhq.com,617.881.7268,5401,30.3.2027,$625.00,2,medicare,,Yes,check w/ ops
-MRN-1552,Tessa,Lund,tlund73@harborfreight.co,(303) 862-4584,99007,10.3.2027,1520,16,preferred provider,"PHYSIO,imaging,dental",N,
-MRN-1559,Priya,Soto,psoto74@northwind.io,7028902233,90395,14.3.2027,560,5,MEDICARE,"dental,physio",FALSE,priority
-MRN-1566,Nadia,Wolfe,nwolfe75@brightline.org,(206) 423-9033,18009,6 Mar 2027,$690,2.0,Medicare,"imaging,lab",yes,call back
-MRN-1573,Sofia,Nguyen,snguyen76@altura.mx,303-810-9332,56466,24.4.2027,995.00,19,uninsured,physio,0,
-,Carmen,Tanaka,ctanaka77@juniperhq.com,512.404.7323,92265,27.2.2027,$ 235,4,medciare,physio,,call back
-MRN-1587,Mateo,Reyes,mreyes78@juniperhq.com,(617) 371-3660,86381,31.8.2026,$260.00,12,self-pay,"primary care,physio,imaging",No,see email
-MRN-1594,Priya,Shah,pshah79@brightline.org,7024518953,14339,3.1.2027,535,1.0,medicare a/b,dental,Y,priority
-MRN-1601,Amir,Zamora,azamora80@kestrel.dev,(617) 406-1625,61172,3.3.2027,255,21,MEDICARE,DENTAL,FALSE,call back
-MRN-1608,Lena,Tanaka,ltanaka81@altura.mx,512-775-3032,13521,12.8.2026,$1200,14,Self-pay,,yes,
-MRN-1615,Hugo,Coelho,hcoelho82@altura.mx,303.478.1298,60505,2026-12-07,1570.00,5,medicare a/b,imaging,0,see email
-MRN-1622,Amir,Osei,aosei83@altura.mx,(617) 333-9017,97609,7.8.2026,"$ 1,195",8.0,SELF-PAY,"imaging,dental,physio",true,per Dana
-MRN-1629,Tobias,Mbeki,tmbeki84@altura.mx,4158417038,7377,14.3.2027,"$1,675.00",21,medicare,"dental,imaging",Yes,
-MRN-1636,Felix,Larsen,flarsen85@northwind.io,(206) 883-9321,84969,18.2.2027,415,23,health maintenance,"imaging,physio,primary care",Y,
-MRN-1643,Marcus,Petrov,mpetrov86@altura.mx,415-819-3821,15048,20 Apr 2027,655,3,MEDICARE,imaging,FALSE,
-MRN-1650,Carmen,Kovac,ckovac87@kestrel.dev,702.659.9206,653259,28.2.2027,$600,12.0,PPO,"LAB,detnal",no,check w/ ops
-MRN-1657,Greta,Quint,gquint88@lumenyoga.co,(702) 345-1634,90502,27.2.2027,410.00,6,health maintenance,"imaging,primary care,lab",1,call back
-MRN-1664,Emil,Reyes,ereyes89@kestrel.dev,4153698112,63814,17.2.2027,"$ 1,160",1,HMO,primary care,,
-MRN-1671,Tomas,Rossi,trossi90@northwind.io,(702) 750-7384,63576,29.4.2027,"$1,125.00",19,ppo,,Yes,
-MRN-1678,Aiko,Okafor,aokafor91@altura.mx,702-896-4438,64205,22.1.2027,940,11.0,health maintenance,"imaging,dental",N,check w/ ops
-MRN-1685,Elena,Rahman,erahman92@altura.mx,415.248.7927,64829,22.5.2027,510,17,HMO,"physio,imaging",TRUE,per Dana
-MRN-1692,Felix,Fischer,ffischer93@northwind.io,(617) 472-5063,1574,2026-07-29,$1140,20,Medicare,physio,yes,
-MRN-1699,Priya,Duarte,,7029165083,40767,23.2.2027,25.00,1,preferred provider,"iamging,PRIMARY CARE",0,priority
-MRN-1706,Tobias,Pryce,tpryce95@northwind.io,(206) 716-5615,51915536,9.1.2027,$ 340,24.0,mediacre,"physio,dental",,
-MRN-1713,Tessa,Osei,tosei96@harborfreight.co,206-505-4965,61072,21.7.2026,"$1,340.00",8,medicare,,No,
-MRN-1720,Hugo,Rossi,hrossi97@fieldstone.com,617.932.2342,26441,30 Dec 2026,745,0,cash,"dental,physio",Y,see email
-MRN-1727,Omar,Thorne,othorne98@lumenyoga.co,(206) 576-4034,86792,6.11.2026,175,3,MEDICARE,"physio,imaging",FALSE,call back
-MRN-1734,Nadia,Ibarra,nibarra99@harborfreight.co,6176571043,1123,17.11.2026,$1345,0.0,HMO,,no,
+MRN-1195,Amir,Shah,ashah22@fieldstone.com,702.290.4745,9271,4/11/27,865.00,8,uninsured,primary care,1,check w/ ops
+MRN-1202,Nadia,Kaplan,nkaplan23@fieldstone.com,(303) 917-9286,92204,9/8/26,$ 400,7.0,ppo,physio,,priority
+MRN-1209,Tessa,Thorne,tthorne24@juniperhq.com,2065727966,30160,9/28/26,$765.00,12,self-pay,"denttal,priamry care",Yes,see email
+MRN-1216,Omar,Ueda,oueda25@brightline.org,(617) 660-1011,24697,11/15/26,1490,23,cash,"imaging,physio",N,check w/ ops
+MRN-1223,Victor,Rossi,vrossi26@altura.mx,206-358-4715,31651,8/12/26,750,0,HMO,lab,TRUE,
+MRN-1230,Marcus,Duarte,mduarte27@juniperhq.com,415.414.5692,86634,7/22/26,$490,12.0,Self-pay,,no,
+MRN-1237,Carmen,Brandt,cbrandt28@lumenyoga.co,(617) 428-5801,34768,3/29/27,645.00,10,medicare a/b,primary care,1,
+MRN-1244,Sofia,Okafor,sokafor29@brightline.org,6177202237,98070,8/24/26,"$ 1,660",24,medicrae,"imaging,physio,lab",,check w/ ops
+MRN-1251,Elena,Thorne,ethorne30@fieldstone.com,(617) 447-9914,33597-5035,12/29/26,"$1,075.00",6,medicare,"dental,imaging",No,
+MRN-1258,Hana,Tanaka,htanaka31@altura.mx,303-677-2111,42319,4/3/27,440,18.0,preferred provider,"imaaging,denatl",N,priority
+MRN-1265,Sofia,Shah,sshah32@brightline.org,206.237.4997,51852,11/9/26,"1,775",24,HMO,"physio,imaging",FALSE,
+MRN-1272,Dmitri,Varga,dvarga33@juniperhq.com,(702) 764-8785,16759,5/4/27,$1605,n/a,Self-pay,"lab,physio,imaging",no,check w/ ops
+MRN-1279,Samir,Osei,sosei34@fieldstone.com,6176729471,3148,4/12/27,1240.00,19,health maintenance,,0,
+MRN-1286,Hana,Duarte,hduarte35@lumenyoga.co,(303) 960-7037,72298,1/9/27,$ 945,9.0,SELF-PAY,"lab,physio",true,
+MRN-1293,Maya,Larsen,mlarsen36@juniperhq.com,206-350-5315,58562,8/8/26,"$1,035.00",21,self-pay,,Yes,
+MRN-1300,Tessa,Rossi,trossi37@altura.mx,512.608.5194,64277,3/3/27,1125,17,preferred provider,lab,N,
+MRN-1307,Nadia,Sato,nsato38@lumenyoga.co,(617) 935-9378,77340,10/20/26,130,3,SELF-PAY,lab,TRUE,priority
+MRN-1314,Emil,Rossi,erossi39@kestrel.dev,7026481240,30458,11/15/26,$125,0.0,HMO,"lab,imaging",yes,per Dana
+MRN-1321,Dmitri,Mbeki,dmbeki40@brightline.org,(303) 311-8771,88634,11/21/26,1410.00,2,medicare a/b,"dental,primary care",0,
+MRN-1328,Paloma,Moreau,pmoreau41@kestrel.dev,512-507-1503,41765,3/11/27,$ 280,15,ppo,"primary care,physio",,per Dana
+MRN-1335,Hana,Vance,hvance42@harborfreight.co,415.846.2143,73030,11/21/26,$160.00,1,ppo,"lab,dental",Yes,
+MRN-1342,Lena,Wolfe,lwolfe43@brightline.org,(303) 537-7458,82114,12/16/26,460,7.0,health maintenance,"dental,lab",Y,
+MRN-1349,Sofia,Rossi,s[rossi44@altura.mx,2063082448,12407,12/20/26,840,20,HMO,"lab,physio",FALSE,
+MRN-1356,Leila,Ibarra,libarra45@lumenyoga.co,(512) 732-5154,4349,12/27/26,$1370,23,Medicare,,yes,see email
+MRN-1363,Omar,Novak,onovak46@harborfreight.co,702-268-4018,25254,10/12/26,50.00,9,preferred provider,"primary care,lab",0,
+MRN-1370,Victor,Haddad,vhaddad47@kestrel.dev,512.964.3764,37729,2/5/27,"$ 1,320",11.0,MEDICARE,"lab,primary care",true,
+MRN-1377,Aiko,Wolfe,awolfe48@altura.mx,(512) 909-9172,12772,4/18/27,$795.00,3,medicare,,No,
+MRN-1384,Dmitri,Soto,dsoto49@fieldstone.com,5126087073,44226,11/3/26,1235,18,medicare a/b,,Y,
+MRN-1391,Felix,Larsen,flarsen50@juniperhq.com,(303) 899-9508,81229,3/30/27,135,11,PPO,"imaging,physio",FALSE,priority
+MRN-1398,Tessa,Petrov,tpetrov51@northwind.io,512-754-2183,80567,10/30/26,$525,0.0,Self-pay,physio,no,per Dana
+MRN-1405,Elena,Soto,esoto52@fieldstone.com,206.700.9066,4742,9/9/26,355.00,21,preferred provider,imaigng,0,
+MRN-1412,Jon,Mbeki,jmbeki53@northwind.io,(512) 729-9879,52435,5/21/27,"$ 1,615",12,medicare,dental,true,per Dana
+MRN-1419,Omar,Zamora,ozamora54@altura.mx,3036508710,40525,11/14/26,$380.00,8,ppo,,Yes,per Dana
+MRN-1426,Ingrid,Mbeki,imbeki55@brightline.org,(617) 965-1935,18127,11/20/26,TBD,1.0,cash,"lab,dental,imaging",N,check w/ ops
+MRN-1433,Hugo,Almeida,halmeida56@brightline.org,206-266-6299,37300,11/3/26,230,10,SELF-PAY,"lab,imaging",FALSE,check w/ ops
+MRN-1440,Vera,Duarte,vduarte57@northwind.io,415.207.1987,46055,5/3/27,$490,22,HMO,dental,yes,call back
+MRN-1447,Ruth,Quint,rquint58@brightline.org,(617) 384-1283,28519-2908,5/17/27,645.00,11,uninsured,primary care,1,call back
+MRN-1454,Kwame,Coelho,kcoelho59@altura.mx,5129695511,7982,8/28/26,$ 95,7.0,PPO,"pyhsio,imaigng,primmary care",,
+MRN-1321,Nadia,Kaplan,nkaplan60@kestrel.dev,(702) 574-5828,37035,3/12/27,"$1,255.00",3,hmo,"dental,physio",No,
+MRN-1468,Leila,Rahman,lrahman61@juniperhq.com,702-626-6112,86016,2/26/27,590,4,cash,primary care,N,priority
+MRN-1475,Noor,Soto,nsoto62@altura.mx,702.648.1344,57619,1/29/27,"1,490",14,SELF-PAY,"dental,primary care",FALSE,priority
+MRN-1482,Hana,Haddad,hhaddad63@kestrel.dev,(702) 725-6110,74278,7/5/26,$1630,6.0,Medicare,,yes,
+MRN-1489,Tomas,Quint,tquint64@altura.mx,3035072543,11071,7/14/26,1200.00,8,health maintenance,,0,check w/ ops
+MRN-1496,Ana,Tanaka,atanaka65@kestrel.dev,(702) 216-2636,34508,7/27/26,"$ 1,380",16,MEDICARE,,true,check w/ ops
+MRN-1503,Lena,Varga,lvarga66@kestrel.dev,617-370-3241,3656,1/27/27,$190.00,10,medicare,"LAB,dental,imagnig",Yes,
+MRN-1510,Diego,Okafor,dokafor67@kestrel.dev..,617.673.8547,95184,7/8/26,1135,12.0,medicare a/b,imaging,Y,check w/ ops
+MRN-1517,Tomas,Marsh,tmarsh68@altura.mx,(415) 257-6775,69450,8/17/26,"1,045",16,HMO,"dental,physio",FALSE,
+MRN-1524,Ruth,Osei,rosei69@fieldstone.com,6172825064,95643,11/29/26,$40,8,HMO,,yes,check w/ ops
+MRN-1531,Hana,Navarro,hnavarro70@kestrel.dev,(303) 816-1582,85930,1/18/27,885.00,-4,preferred provider,"physio,dental",1,
+MRN-1538,Rafael,Reyes,rreyes71@fieldstone.com,303-263-6809,38090,10/12/26,$ 390,7.0,meedicare,"dental,primary care",true,
+MRN-1545,Tobias,Rahman,trahman72@juniperhq.com,617.881.7268,5401,3/30/27,$625.00,2,medicare,,Yes,check w/ ops
+MRN-1552,Tessa,Lund,tlund73@harborfreight.co,(303) 862-4584,99007,3/10/27,1520,16,preferred provider,"PHYSIO,imaging,dental",N,
+MRN-1559,Priya,Soto,psoto74@northwind.io,7028902233,90395,3/14/27,560,5,MEDICARE,"dental,physio",FALSE,priority
+MRN-1566,Nadia,Wolfe,nwolfe75@brightline.org,(206) 423-9033,18009,3/6/27,$690,2.0,Medicare,"imaging,lab",yes,call back
+MRN-1573,Sofia,Nguyen,snguyen76@altura.mx,303-810-9332,56466,4/24/27,995.00,19,uninsured,physio,0,
+,Carmen,Tanaka,ctanaka77@juniperhq.com,512.404.7323,92265,2/27/27,$ 235,4,medciare,physio,,call back
+MRN-1587,Mateo,Reyes,mreyes78@juniperhq.com,(617) 371-3660,86381,8/31/26,$260.00,12,self-pay,"primary care,physio,imaging",No,see email
+MRN-1594,Priya,Shah,pshah79@brightline.org,7024518953,14339,1/3/27,535,1.0,medicare a/b,dental,Y,priority
+MRN-1601,Amir,Zamora,azamora80@kestrel.dev,(617) 406-1625,61172,3/3/27,255,21,MEDICARE,DENTAL,FALSE,call back
+MRN-1608,Lena,Tanaka,ltanaka81@altura.mx,512-775-3032,13521,8/12/26,$1200,14,Self-pay,,yes,
+MRN-1615,Hugo,Coelho,hcoelho82@altura.mx,303.478.1298,60505,12/7/26,1570.00,5,medicare a/b,imaging,0,see email
+MRN-1622,Amir,Osei,aosei83@altura.mx,(617) 333-9017,97609,8/7/26,"$ 1,195",8.0,SELF-PAY,"imaging,dental,physio",true,per Dana
+MRN-1629,Tobias,Mbeki,tmbeki84@altura.mx,4158417038,7377,3/14/27,"$1,675.00",21,medicare,"dental,imaging",Yes,
+MRN-1636,Felix,Larsen,flarsen85@northwind.io,(206) 883-9321,84969,2/18/27,415,23,health maintenance,"imaging,physio,primary care",Y,
+MRN-1643,Marcus,Petrov,mpetrov86@altura.mx,415-819-3821,15048,4/20/27,655,3,MEDICARE,imaging,FALSE,
+MRN-1650,Carmen,Kovac,ckovac87@kestrel.dev,702.659.9206,653259,2/28/27,$600,12.0,PPO,"LAB,detnal",no,check w/ ops
+MRN-1657,Greta,Quint,gquint88@lumenyoga.co,(702) 345-1634,90502,2/27/27,410.00,6,health maintenance,"imaging,primary care,lab",1,call back
+MRN-1664,Emil,Reyes,ereyes89@kestrel.dev,4153698112,63814,2/17/27,"$ 1,160",1,HMO,primary care,,
+MRN-1671,Tomas,Rossi,trossi90@northwind.io,(702) 750-7384,63576,4/29/27,"$1,125.00",19,ppo,,Yes,
+MRN-1678,Aiko,Okafor,aokafor91@altura.mx,702-896-4438,64205,1/22/27,940,11.0,health maintenance,"imaging,dental",N,check w/ ops
+MRN-1685,Elena,Rahman,erahman92@altura.mx,415.248.7927,64829,5/22/27,510,17,HMO,"physio,imaging",TRUE,per Dana
+MRN-1692,Felix,Fischer,ffischer93@northwind.io,(617) 472-5063,1574,7/29/26,$1140,20,Medicare,physio,yes,
+MRN-1699,Priya,Duarte,,7029165083,40767,2/23/27,25.00,1,preferred provider,"iamging,PRIMARY CARE",0,priority
+MRN-1706,Tobias,Pryce,tpryce95@northwind.io,(206) 716-5615,51915536,1/9/27,$ 340,24.0,mediacre,"physio,dental",,
+MRN-1713,Tessa,Osei,tosei96@harborfreight.co,206-505-4965,61072,7/21/26,"$1,340.00",8,medicare,,No,
+MRN-1720,Hugo,Rossi,hrossi97@fieldstone.com,617.932.2342,26441,12/30/26,745,0,cash,"dental,physio",Y,see email
+MRN-1727,Omar,Thorne,othorne98@lumenyoga.co,(206) 576-4034,86792,11/6/26,175,3,MEDICARE,"physio,imaging",FALSE,call back
+MRN-1734,Nadia,Ibarra,nibarra99@harborfreight.co,6176571043,1123,11/17/26,$1345,0.0,HMO,,no,

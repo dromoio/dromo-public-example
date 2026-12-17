@@ -5,6 +5,9 @@
     {
       "label": "Meter ID",
       "key": "meter_id",
+      "alternateMatches": [
+        "Meter"
+      ],
       "validators": [
         {
           "validate": "required"
@@ -25,6 +28,9 @@
     {
       "label": "Supplier email",
       "key": "supplier_email",
+      "alternateMatches": [
+        "Supplier E-mail"
+      ],
       "type": "email",
       "validators": [
         {
@@ -35,6 +41,9 @@
     {
       "label": "Supplier phone",
       "key": "supplier_phone",
+      "alternateMatches": [
+        "Supplier Ph"
+      ],
       "type": [
         "phone-number",
         {
@@ -46,6 +55,9 @@
     {
       "label": "Site ZIP code",
       "key": "site_zip",
+      "alternateMatches": [
+        "Site ZIP"
+      ],
       "type": "us-zip-code"
     },
     {
@@ -56,6 +68,9 @@
     {
       "label": "Rate per kWh",
       "key": "rate_per_kwh",
+      "alternateMatches": [
+        "Rate"
+      ],
       "type": [
         "number",
         "usd"
@@ -64,6 +79,9 @@
     {
       "label": "Energy used (kWh)",
       "key": "energy_kwh",
+      "alternateMatches": [
+        "kWh"
+      ],
       "type": [
         "number",
         {
@@ -75,6 +93,9 @@
     {
       "label": "Energy source",
       "key": "energy_source",
+      "alternateMatches": [
+        "Fuel"
+      ],
       "type": "select",
       "validators": [
         {
@@ -118,6 +139,9 @@
     {
       "label": "Emission scopes",
       "key": "emission_scopes",
+      "alternateMatches": [
+        "Scope"
+      ],
       "type": "multi-select",
       "selectOptions": [
         {
@@ -137,6 +161,9 @@
     {
       "label": "Estimated read",
       "key": "estimated_read",
+      "alternateMatches": [
+        "Estimated"
+      ],
       "type": "checkbox"
     }
   ],

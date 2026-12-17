@@ -131,7 +131,7 @@ describe("the setup link", () => {
 describe("importer settings", () => {
   test("defaults", () => {
     const st = vals().dmSettings;
-    expect(st.developmentMode).toBe(true);
+    expect(st.developmentMode).toBe(false);
     expect(st.backendSyncMode).toBe("DISABLED");
     expect(st.invalidDataBehavior).toBe("REMOVE_INVALID_ROWS");
   });
