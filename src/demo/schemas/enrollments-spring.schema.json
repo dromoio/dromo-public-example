@@ -1,11 +1,10 @@
 {
-  "industry": "Education",
   "file": "enrollments-spring.xlsx",
-  "importIdentifier": "Students",
+  "importIdentifier": "Enrollments",
   "fields": [
     {
-      "label": "Student ID",
-      "key": "student_id",
+      "label": "Student number",
+      "key": "student_number",
       "validators": [
         {
           "validate": "required"
@@ -16,12 +15,38 @@
       ]
     },
     {
-      "label": "Tuition due",
-      "key": "tuition_due",
-      "type": [
-        "number",
-        "usd"
+      "label": "First name",
+      "key": "first_name"
+    },
+    {
+      "label": "Last name",
+      "key": "last_name"
+    },
+    {
+      "label": "Guardian email",
+      "key": "guardian_email",
+      "type": "email",
+      "validators": [
+        {
+          "validate": "required"
+        }
       ]
+    },
+    {
+      "label": "Guardian phone",
+      "key": "guardian_phone",
+      "type": [
+        "phone-number",
+        {
+          "country": "US",
+          "format": "national"
+        }
+      ]
+    },
+    {
+      "label": "ZIP code",
+      "key": "zip_code",
+      "type": "us-zip-code"
     },
     {
       "label": "Start date",
@@ -29,28 +54,108 @@
       "type": "date"
     },
     {
-      "label": "Enrollment status",
-      "key": "enrollment_status",
-      "type": "select",
-      "selectOptions": [
+      "label": "Tuition",
+      "key": "tuition",
+      "type": [
+        "number",
+        "usd"
+      ]
+    },
+    {
+      "label": "Credits",
+      "key": "credits",
+      "type": [
+        "number",
         {
-          "label": "Enrolled",
-          "value": "enrolled"
-        },
-        {
-          "label": "Waitlisted",
-          "value": "waitlisted"
-        },
-        {
-          "label": "Withdrawn",
-          "value": "withdrawn"
+          "preset": "integer",
+          "min": 0
         }
       ]
     },
     {
-      "label": "Student email",
-      "key": "student_email",
-      "type": "email"
+      "label": "Enrollment status",
+      "key": "enrollment_status",
+      "type": "select",
+      "validators": [
+        {
+          "validate": "required"
+        }
+      ],
+      "selectOptions": [
+        {
+          "label": "Enrolled",
+          "value": "enrolled",
+          "alternateMatches": [
+            "active",
+            "registered"
+          ]
+        },
+        {
+          "label": "Waitlisted",
+          "value": "waitlisted",
+          "alternateMatches": [
+            "wait list",
+            "on waitlist"
+          ]
+        },
+        {
+          "label": "Withdrawn",
+          "value": "withdrawn",
+          "alternateMatches": [
+            "dropped",
+            "left"
+          ]
+        },
+        {
+          "label": "Deferred",
+          "value": "deferred",
+          "alternateMatches": [
+            "postponed"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Programs",
+      "key": "programs",
+      "type": "multi-select",
+      "selectOptions": [
+        {
+          "label": "STEM",
+          "value": "stem"
+        },
+        {
+          "label": "Arts",
+          "value": "arts"
+        },
+        {
+          "label": "Athletics",
+          "value": "athletics"
+        },
+        {
+          "label": "Honors",
+          "value": "honors"
+        },
+        {
+          "label": "ESL",
+          "value": "esl"
+        }
+      ]
+    },
+    {
+      "label": "Financial aid",
+      "key": "financial_aid",
+      "type": "checkbox"
     }
-  ]
+  ],
+  "computedField": {
+    "label": "Full name",
+    "key": "full_name",
+    "readOnly": true,
+    "from": [
+      "first_name",
+      "last_name"
+    ],
+    "how": "join with a space"
+  }
 }

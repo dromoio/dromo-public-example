@@ -1,5 +1,4 @@
 {
-  "industry": "Risk, audit and compliance",
   "file": "vendor-inventory.xlsx",
   "importIdentifier": "Vendors",
   "fields": [
@@ -16,41 +15,147 @@
       ]
     },
     {
-      "label": "Contract value",
-      "key": "contract_value",
+      "label": "Vendor",
+      "key": "vendor"
+    },
+    {
+      "label": "Service",
+      "key": "service"
+    },
+    {
+      "label": "Owner email",
+      "key": "owner_email",
+      "type": "email",
+      "validators": [
+        {
+          "validate": "required"
+        }
+      ]
+    },
+    {
+      "label": "Vendor phone",
+      "key": "vendor_phone",
+      "type": [
+        "phone-number",
+        {
+          "country": "US",
+          "format": "national"
+        }
+      ]
+    },
+    {
+      "label": "HQ ZIP code",
+      "key": "hq_zip",
+      "type": "us-zip-code"
+    },
+    {
+      "label": "Review due",
+      "key": "review_due",
+      "type": "date"
+    },
+    {
+      "label": "Annual contract value",
+      "key": "annual_contract_value",
       "type": [
         "number",
         "usd"
       ]
     },
     {
-      "label": "Next review",
-      "key": "next_review",
-      "type": "date"
+      "label": "Term in years",
+      "key": "term_years",
+      "type": [
+        "number",
+        {
+          "preset": "integer",
+          "min": 0
+        }
+      ]
     },
     {
       "label": "Risk tier",
       "key": "risk_tier",
       "type": "select",
+      "validators": [
+        {
+          "validate": "required"
+        }
+      ],
       "selectOptions": [
         {
-          "label": "Low",
-          "value": "low"
-        },
-        {
-          "label": "Medium",
-          "value": "medium"
+          "label": "Critical",
+          "value": "critical",
+          "alternateMatches": [
+            "tier 1",
+            "crit"
+          ]
         },
         {
           "label": "High",
-          "value": "high"
+          "value": "high",
+          "alternateMatches": [
+            "tier 2"
+          ]
+        },
+        {
+          "label": "Medium",
+          "value": "medium",
+          "alternateMatches": [
+            "tier 3",
+            "moderate"
+          ]
+        },
+        {
+          "label": "Low",
+          "value": "low",
+          "alternateMatches": [
+            "tier 4",
+            "minimal"
+          ]
         }
       ]
     },
     {
-      "label": "Owner email",
-      "key": "owner_email",
-      "type": "email"
+      "label": "Certifications",
+      "key": "certifications",
+      "type": "multi-select",
+      "selectOptions": [
+        {
+          "label": "SOC 2",
+          "value": "soc_2"
+        },
+        {
+          "label": "ISO 27001",
+          "value": "iso_27001"
+        },
+        {
+          "label": "HIPAA",
+          "value": "hipaa"
+        },
+        {
+          "label": "PCI DSS",
+          "value": "pci_dss"
+        },
+        {
+          "label": "GDPR",
+          "value": "gdpr"
+        }
+      ]
+    },
+    {
+      "label": "Handles personal data",
+      "key": "handles_personal_data",
+      "type": "checkbox"
     }
-  ]
+  ],
+  "computedField": {
+    "label": "Total commitment",
+    "key": "total_commitment",
+    "readOnly": true,
+    "from": [
+      "term_years",
+      "annual_contract_value"
+    ],
+    "how": "multiply"
+  }
 }

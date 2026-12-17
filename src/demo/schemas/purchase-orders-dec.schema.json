@@ -1,5 +1,4 @@
 {
-  "industry": "ERP, finance and operations",
   "file": "purchase-orders-dec.csv",
   "importIdentifier": "Purchase orders",
   "fields": [
@@ -16,12 +15,38 @@
       ]
     },
     {
-      "label": "Order total",
-      "key": "order_total",
-      "type": [
-        "number",
-        "usd"
+      "label": "Supplier",
+      "key": "supplier"
+    },
+    {
+      "label": "Item code",
+      "key": "item_code"
+    },
+    {
+      "label": "Buyer email",
+      "key": "buyer_email",
+      "type": "email",
+      "validators": [
+        {
+          "validate": "required"
+        }
       ]
+    },
+    {
+      "label": "Supplier phone",
+      "key": "supplier_phone",
+      "type": [
+        "phone-number",
+        {
+          "country": "US",
+          "format": "national"
+        }
+      ]
+    },
+    {
+      "label": "Ship-to ZIP code",
+      "key": "ship_to_zip",
+      "type": "us-zip-code"
     },
     {
       "label": "Need-by date",
@@ -29,28 +54,109 @@
       "type": "date"
     },
     {
-      "label": "Status",
-      "key": "status",
-      "type": "select",
-      "selectOptions": [
+      "label": "Unit cost",
+      "key": "unit_cost",
+      "type": [
+        "number",
+        "usd"
+      ]
+    },
+    {
+      "label": "Quantity",
+      "key": "quantity",
+      "type": [
+        "number",
         {
-          "label": "Draft",
-          "value": "draft"
-        },
-        {
-          "label": "Approved",
-          "value": "approved"
-        },
-        {
-          "label": "Received",
-          "value": "received"
+          "preset": "integer",
+          "min": 0
         }
       ]
     },
     {
-      "label": "Buyer email",
-      "key": "buyer_email",
-      "type": "email"
+      "label": "Status",
+      "key": "status",
+      "type": "select",
+      "validators": [
+        {
+          "validate": "required"
+        }
+      ],
+      "selectOptions": [
+        {
+          "label": "Draft",
+          "value": "draft",
+          "alternateMatches": [
+            "new",
+            "not sent"
+          ]
+        },
+        {
+          "label": "Approved",
+          "value": "approved",
+          "alternateMatches": [
+            "ok",
+            "signed off"
+          ]
+        },
+        {
+          "label": "Sent",
+          "value": "sent",
+          "alternateMatches": [
+            "issued",
+            "with supplier"
+          ]
+        },
+        {
+          "label": "Received",
+          "value": "received",
+          "alternateMatches": [
+            "delivered",
+            "closed"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Cost centers",
+      "key": "cost_centers",
+      "type": "multi-select",
+      "selectOptions": [
+        {
+          "label": "Operations",
+          "value": "operations"
+        },
+        {
+          "label": "IT",
+          "value": "it"
+        },
+        {
+          "label": "Facilities",
+          "value": "facilities"
+        },
+        {
+          "label": "R&D",
+          "value": "r_d"
+        },
+        {
+          "label": "Marketing",
+          "value": "marketing"
+        }
+      ]
+    },
+    {
+      "label": "Rush order",
+      "key": "rush_order",
+      "type": "checkbox"
     }
-  ]
+  ],
+  "computedField": {
+    "label": "Line total",
+    "key": "line_total",
+    "readOnly": true,
+    "from": [
+      "quantity",
+      "unit_cost"
+    ],
+    "how": "multiply"
+  }
 }

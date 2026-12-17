@@ -1,11 +1,10 @@
 {
-  "industry": "Healthcare",
   "file": "patient-roster.csv",
   "importIdentifier": "Patients",
   "fields": [
     {
-      "label": "Patient ID",
-      "key": "patient_id",
+      "label": "Medical record number",
+      "key": "mrn",
       "validators": [
         {
           "validate": "required"
@@ -16,6 +15,45 @@
       ]
     },
     {
+      "label": "First name",
+      "key": "first_name"
+    },
+    {
+      "label": "Last name",
+      "key": "last_name"
+    },
+    {
+      "label": "Email",
+      "key": "email",
+      "type": "email",
+      "validators": [
+        {
+          "validate": "required"
+        }
+      ]
+    },
+    {
+      "label": "Phone number",
+      "key": "phone_number",
+      "type": [
+        "phone-number",
+        {
+          "country": "US",
+          "format": "national"
+        }
+      ]
+    },
+    {
+      "label": "ZIP code",
+      "key": "zip_code",
+      "type": "us-zip-code"
+    },
+    {
+      "label": "Next appointment",
+      "key": "next_appointment",
+      "type": "date"
+    },
+    {
       "label": "Balance due",
       "key": "balance_due",
       "type": [
@@ -24,33 +62,98 @@
       ]
     },
     {
-      "label": "Next appointment",
-      "key": "next_appointment",
-      "type": "date"
-    },
-    {
-      "label": "Status",
-      "key": "status",
-      "type": "select",
-      "selectOptions": [
+      "label": "Visits this year",
+      "key": "visits_this_year",
+      "type": [
+        "number",
         {
-          "label": "Active",
-          "value": "active"
-        },
-        {
-          "label": "Inactive",
-          "value": "inactive"
-        },
-        {
-          "label": "Discharged",
-          "value": "discharged"
+          "preset": "integer",
+          "min": 0
         }
       ]
     },
     {
-      "label": "Patient email",
-      "key": "patient_email",
-      "type": "email"
+      "label": "Insurance plan",
+      "key": "insurance_plan",
+      "type": "select",
+      "validators": [
+        {
+          "validate": "required"
+        }
+      ],
+      "selectOptions": [
+        {
+          "label": "PPO",
+          "value": "ppo",
+          "alternateMatches": [
+            "preferred provider"
+          ]
+        },
+        {
+          "label": "HMO",
+          "value": "hmo",
+          "alternateMatches": [
+            "health maintenance"
+          ]
+        },
+        {
+          "label": "Medicare",
+          "value": "medicare",
+          "alternateMatches": [
+            "medicare a/b"
+          ]
+        },
+        {
+          "label": "Self-pay",
+          "value": "self_pay",
+          "alternateMatches": [
+            "cash",
+            "uninsured"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Services",
+      "key": "services",
+      "type": "multi-select",
+      "selectOptions": [
+        {
+          "label": "Primary care",
+          "value": "primary_care"
+        },
+        {
+          "label": "Lab",
+          "value": "lab"
+        },
+        {
+          "label": "Imaging",
+          "value": "imaging"
+        },
+        {
+          "label": "Physio",
+          "value": "physio"
+        },
+        {
+          "label": "Dental",
+          "value": "dental"
+        }
+      ]
+    },
+    {
+      "label": "Portal active",
+      "key": "portal_active",
+      "type": "checkbox"
     }
-  ]
+  ],
+  "computedField": {
+    "label": "Full name",
+    "key": "full_name",
+    "readOnly": true,
+    "from": [
+      "first_name",
+      "last_name"
+    ],
+    "how": "join with a space"
+  }
 }

@@ -2,17 +2,36 @@
 // (?schema=, base64 of URI-encoded JSON), so links people already sent still open, now under
 // Your fields. Only the fields travel; the old builder's settings, theme and hooks are dropped.
 
+export type DemoOption = { label: string; value: string; alternateMatches?: string[] };
+
 export type DemoField = {
   label: string;
   key: string;
   type: string;
   required?: boolean;
   unique?: boolean;
-  selectOptions?: { label: string; value: string }[];
+  selectOptions?: DemoOption[];
+  /** The kind of column in the sample files (id, email, money...), for the field rule switches. */
+  kind?: string;
 };
 
 const PARAM = "schema";
-const TYPES = ["string", "number", "usd", "date", "email", "phone-number", "url", "checkbox", "select"];
+// The types Your fields offers (see TYPES in demoLogic.js).
+const TYPES = [
+  "string",
+  "email",
+  "phone-number",
+  "us-zip-code",
+  "date",
+  "usd",
+  "integer",
+  "number",
+  "url",
+  "checkbox",
+  "select",
+  "multi-select",
+];
+const KINDS = ["id", "text", "email", "phone", "zip", "date", "money", "int", "select", "multi", "bool"];
 
 const encode = (state: unknown) => btoa(encodeURIComponent(JSON.stringify(state)));
 
@@ -27,14 +46,25 @@ export const readSharedFields = (): DemoField[] | null => {
       .filter((f) => f && typeof f.key === "string" && f.key)
       .slice(0, 30)
       .map((f) => {
-        const opts = Array.isArray(f.selectOptions)
+        const opts: DemoOption[] = Array.isArray(f.selectOptions)
           ? f.selectOptions
               .filter((o: any) => o && typeof o.value === "string")
-              .map((o: any) => ({ label: String(o.label ?? o.value), value: o.value }))
+              .slice(0, 50)
+              .map((o: any) => {
+                const out: DemoOption = { label: String(o.label ?? o.value).slice(0, 80), value: o.value.slice(0, 80) };
+                if (Array.isArray(o.alternateMatches)) {
+                  const alt = o.alternateMatches
+                    .filter((a: any) => typeof a === "string")
+                    .slice(0, 10)
+                    .map((a: string) => a.slice(0, 80));
+                  if (alt.length) out.alternateMatches = alt;
+                }
+                return out;
+              })
           : [];
         // Old builder types the demo does not offer become the closest one it does.
-        let type = TYPES.includes(f.type) ? f.type : f.type === "multi-select" ? "select" : "string";
-        if (type === "select" && !opts.length) type = "string";
+        let type = TYPES.includes(f.type) ? f.type : "string";
+        if ((type === "select" || type === "multi-select") && !opts.length) type = "string";
         const out: DemoField = {
           label: String(f.label || f.key).slice(0, 80),
           key: String(f.key).replace(/[^A-Za-z0-9_]/g, "_").slice(0, 80),
@@ -42,7 +72,8 @@ export const readSharedFields = (): DemoField[] | null => {
           required: !!f.required,
           unique: !!f.unique,
         };
-        if (type === "select") out.selectOptions = opts;
+        if (type === "select" || type === "multi-select") out.selectOptions = opts;
+        if (typeof f.kind === "string" && KINDS.includes(f.kind)) out.kind = f.kind;
         return out;
       });
     return fields.length ? fields : null;

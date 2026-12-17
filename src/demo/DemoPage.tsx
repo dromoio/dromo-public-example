@@ -1,8 +1,13 @@
 // The live demo page. Markup follows the design handoff (03_source/demo.html) so demo.css styles
 // it; every value on the page comes from DemoLogic. What is real here:
 // - the importer is the real DromoUploader, with the fields and settings the page shows
+// - each switch under Turn features on sets the matching importer setting or hook, except the ones
+//   marked "in the code sample only"; the computed field is added by a REVIEW_STEP hook and filled
+//   by a row hook, as the code sample shows
 // - results, tiles and the onResults tab come from the real onResults data and metadata
-// - a visitor's own file is read in the browser and is never uploaded by this page
+// - a visitor's own file is read in the browser and is never uploaded by this page; no hook calls
+//   out of the page
+// - the setup link (?industry=&on=&off=&rows=&lang=&look=&color=) opens the page as it was set
 // Headless mode is scripted (nothing is sent), as agreed for the rebuild.
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import DromoUploader from "dromo-uploader-react";
@@ -18,14 +23,26 @@ const LICENSE_KEY = "54837493-7b72-49b3-8eb4-0cbda89fcb62";
 const SAMPLES = (process.env.PUBLIC_URL || "") + "/samples/";
 const MOBILE = "(max-width: 760px)";
 
-type Via = "button" | "skip link" | "your fields" | "review link";
+type Via = "button" | "skip link" | "your fields" | "review link" | "run again";
 type Line = { n: string; tk: { t: string; c: string }[] };
 type Cell = { t: string; cls: string };
+type StepHook = { type: string; callback: (instance: any, data: any) => any };
+type Hooks = {
+  rowHooks: ((record: any) => any)[];
+  stepHooks: StepHook[];
+  columnHooks: { fieldName: string; callback: (values: any[]) => any }[];
+  bulkRowHooks: ((records: any[]) => any)[];
+  customSteps: Record<string, any>[];
+  onUserEvent: ((event: any) => void) | null;
+};
 type Importer = {
   n: number;
   via: Via;
-  fields: DemoField[];
+  fields: any[];
   settings: Record<string, any>;
+  hooks: Hooks;
+  stepHooks: StepHook[];
+  cols: any[];
   industry: string;
   bi: number;
   own: boolean;
@@ -67,17 +84,17 @@ const Cells = ({ cells }: { cells: Cell[] }) => (
   </>
 );
 
-// Fields as the page keeps them, turned into what the importer takes.
-const toImporterFields = (fields: DemoField[]): any[] =>
-  fields.map((f) => {
-    const validators: any[] = [];
-    if (f.required) validators.push({ validate: "required" });
-    if (f.unique) validators.push({ validate: "unique" });
-    const out: any = { label: f.label, key: f.key, type: f.type === "usd" ? ["number", "usd"] : f.type };
-    if (f.type === "select") out.selectOptions = f.selectOptions || [];
-    if (validators.length) out.validators = validators;
-    return out;
-  });
+// One step hook per step: the page's own step event first, then the hooks the switches turned on.
+const mergeStepHooks = (own: StepHook[], page: Record<string, () => void>): StepHook[] => {
+  const types = Array.from(new Set(Object.keys(page).concat(own.map((h) => h.type))));
+  return types.map((type) => ({
+    type,
+    callback: async (instance: any, data: any) => {
+      if (page[type]) page[type]();
+      for (const h of own.filter((x) => x.type === type)) await h.callback(instance, data);
+    },
+  }));
+};
 
 const sampleFile = async (name: string): Promise<File> => {
   const res = await fetch(SAMPLES + name);
@@ -101,48 +118,66 @@ export const DemoPage = () => {
   const opens = useRef(0);
   const stepsSeen = useRef<Set<string>>(new Set());
 
-  const openImporter = useCallback(async (via: Via) => {
-    const v = vRef.current;
-    const st = sRef.current;
-    const review = via === "review link";
-    const own = !!st.dmo && !review && st.dmode !== 1;
-    const preload = !own && (via === "skip link" || review || !!v.dmPreload);
-    track("demo_importer_opened", {
-      industry: v.dmIndustry,
-      mode: review ? "headless" : "embedded",
-      own_file: own,
-      via,
-    });
-    setOpenErr("");
-    const style: Record<string, any> = { ...(v.dmStyle || {}) };
-    if (window.matchMedia && window.matchMedia(MOBILE).matches) {
-      style.global = { ...(style.global || {}), fullScreen: true };
-    }
-    const settings: Record<string, any> = { ...v.dmSettings };
-    if (Object.keys(style).length) settings.styleOverrides = style;
-    // The review link is a file Dromo could not finish: it opens on the cells to fix.
-    if (review) settings.invalidDataBehavior = "BLOCK_SUBMIT";
-    if (preload) {
-      try {
-        settings.initialFile = await sampleFile(v.dmFileName);
-      } catch {
-        setOpenErr("The sample file did not load. Download it above and drop it into the importer.");
-      }
-    }
-    stepsSeen.current = new Set(["upload"]);
-    track("demo_importer_step", { step: "upload" });
-    opens.current += 1;
-    setImp({
-      n: opens.current,
-      via,
-      fields: v.dmFields,
-      settings,
-      industry: v.dmIndustry,
-      bi: ["BLOCK_SUBMIT", "REMOVE_INVALID_ROWS", "INCLUDE_INVALID_ROWS"].indexOf(settings.invalidDataBehavior),
-      own,
-      invalid: settings.invalidDataBehavior,
-    });
+  const stepOnce = useCallback((name?: string) => {
+    if (!name || stepsSeen.current.has(name)) return;
+    stepsSeen.current.add(name);
+    track("demo_importer_step", { step: name });
   }, []);
+
+  const openImporter = useCallback(
+    async (via: Via) => {
+      const v = vRef.current;
+      const st = sRef.current;
+      const review = via === "review link";
+      const own = !!st.dmo && !review && st.dmode !== 1;
+      const settings: Record<string, any> = { ...v.dmSettings };
+      // Run it again opens on the same sample file; a visitor's own file is theirs to drop again.
+      const preload =
+        !own && (via === "skip link" || review || !!v.dmPreload || (via === "run again" && !settings.initialData));
+      track("demo_importer_opened", {
+        industry: v.dmIndustry,
+        mode: review ? "headless" : "embedded",
+        own_file: own,
+        via,
+      });
+      setOpenErr("");
+      if (window.matchMedia && window.matchMedia(MOBILE).matches) {
+        const so = settings.styleOverrides || {};
+        settings.styleOverrides = { ...so, global: { ...(so.global || {}), fullScreen: true } };
+      }
+      // The review link is a file Dromo could not finish: it opens on the cells to fix.
+      if (review) settings.invalidDataBehavior = "BLOCK_SUBMIT";
+      if (preload) {
+        try {
+          settings.initialFile = await sampleFile(v.dmFileName);
+          delete settings.initialData;
+        } catch {
+          setOpenErr("The sample file did not load. Download it above and drop it into the importer.");
+        }
+      }
+      const hooks: Hooks = v.dmHooks;
+      stepsSeen.current = new Set(["upload"]);
+      track("demo_importer_step", { step: "upload" });
+      opens.current += 1;
+      setImp({
+        n: opens.current,
+        via,
+        fields: v.dmImpFields,
+        settings,
+        hooks,
+        stepHooks: mergeStepHooks(hooks.stepHooks, {
+          UPLOAD_STEP: () => stepOnce("header"),
+          REVIEW_STEP: () => stepOnce("review"),
+        }),
+        cols: v.dmResultCols,
+        industry: v.dmIndustry,
+        bi: ["BLOCK_SUBMIT", "REMOVE_INVALID_ROWS", "INCLUDE_INVALID_ROWS"].indexOf(settings.invalidDataBehavior),
+        own,
+        invalid: settings.invalidDataBehavior,
+      });
+    },
+    [stepOnce]
+  );
 
   const share = useCallback((fields: DemoField[]) => {
     const url = shareUrl(fields, vRef.current.dmImportId);
@@ -155,29 +190,23 @@ export const DemoPage = () => {
     track("demo_share_link_copied");
   }, []);
 
+  // Where this page is served, for the setup link, the hosted sample file and the custom step page.
+  const site = useCallback(() => {
+    const origin = window.location.origin;
+    return { origin, base: (process.env.PUBLIC_URL || "") + "/", page: origin + window.location.pathname };
+  }, []);
+
   const logic = useMemo(
-    () => new DemoLogic(setState, { open: openImporter, track, share }),
-    [setState, openImporter, share]
+    () => new DemoLogic(setState, { open: openImporter, track, share, site }),
+    [setState, openImporter, share, site]
   );
   const v: any = logic.dmVals(s);
   vRef.current = v;
 
-  // Industry slugs in page order, for ?industry= links.
-  const slugs = useMemo(() => {
-    const out: string[] = [];
-    for (let i = 0; i < v.dmInd.length; i++) out.push(logic.dmVals({ dmi: i }).dmIndustry);
-    return out;
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [logic]);
-
-  // Links in: ?industry=, ?mode=headless, ?schema= (old Schema Builder links too), and the old
-  // #builder and #fastTrack anchors.
+  // Links in: the setup link (?industry=&on=&off=&rows=&lang=&look=&color=), ?mode=headless,
+  // ?schema= (old Schema Builder links too), and the old #builder and #fastTrack anchors.
   useEffect(() => {
-    const q = new URLSearchParams(window.location.search);
-    const o: Record<string, any> = {};
-    const i = slugs.indexOf(q.get("industry") || "");
-    if (i >= 0) o.dmi = i;
-    if (q.get("mode") === "headless") o.dmode = 1;
+    const o: Record<string, any> = logic.parseSetup(window.location.search);
     const shared = readSharedFields();
     if (shared) o.dmcf = shared;
     setState(o);
@@ -194,7 +223,7 @@ export const DemoPage = () => {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  // Keep the address in step with the industry and mode, so it can be sent on.
+  // Once the visitor changes something, the address follows the setup, so it can be sent on.
   const firstUrl = useRef(true);
   useEffect(() => {
     if (firstUrl.current) {
@@ -202,13 +231,14 @@ export const DemoPage = () => {
       return;
     }
     const url = new URL(window.location.href);
-    if (s.dmi !== undefined) url.searchParams.set("industry", v.dmIndustry);
+    ["industry", "on", "off", "rows", "lang", "look", "color"].forEach((k) => url.searchParams.delete(k));
+    new URL(v.dmLinkUrl).searchParams.forEach((val, k) => url.searchParams.set(k, val));
     if (s.dmode === 1) url.searchParams.set("mode", "headless");
     else url.searchParams.delete("mode");
     if (!s.dmcf) url.searchParams.delete("schema");
     window.history.replaceState(null, "", url.toString());
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [s.dmi, s.dmode, s.dmcf]);
+  }, [v.dmLinkUrl, s.dmode, s.dmcf]);
 
   // Which section the bar marks as current.
   useEffect(() => {
@@ -228,10 +258,9 @@ export const DemoPage = () => {
 
   const book = useCallback((placement: string) => track("demo_book_demo_clicked", { placement }), []);
 
-  const stepOnce = (name?: string) => {
-    if (!name || stepsSeen.current.has(name)) return;
-    stepsSeen.current.add(name);
-    track("demo_importer_step", { step: name });
+  const onUserEvent = (e: any) => {
+    stepOnce(STEP_NAMES[e?.payload?.step]);
+    if (imp && imp.hooks.onUserEvent) imp.hooks.onUserEvent(e);
   };
 
   const onResults = (data: any[], metadata: any) => {
@@ -250,12 +279,13 @@ export const DemoPage = () => {
       const errRows: number[] = (metadata && metadata.rowsWithError) || [];
       const fieldsMeta: Record<string, any> = (metadata && metadata.fields) || {};
       const matched = run.fields.filter((f) => {
-        const m = fieldsMeta[f.key];
+        const m = !f.hidden && fieldsMeta[f.key];
         return m && (m.fileHeader || (m.fileHeaders && m.fileHeaders.some((h: any) => h)));
       }).length;
+      const raw = metadata && Array.isArray(metadata.rawHeaders) ? metadata.rawHeaders : [];
       // "In" is only shown when it can be worked out: with Remove, the rows out plus the rows
-      // left out; otherwise every row comes out.
-      const inN = run.bi === 1 ? rows.length + errRows.length : rows.length;
+      // left out; with Keep, every row comes out. With Block the visitor may have deleted rows.
+      const inN = run.bi === 1 ? rows.length + errRows.length : run.bi === 2 ? rows.length : 0;
       setState({
         res: {
           rows,
@@ -263,7 +293,8 @@ export const DemoPage = () => {
           errRows,
           errors: (metadata && metadata.errors) || [],
           matched,
-          fields: run.fields,
+          fileCols: raw.filter((h: any) => h !== null && h !== "").length,
+          cols: run.cols,
           bi: run.bi,
           own: run.own,
         },
@@ -273,7 +304,7 @@ export const DemoPage = () => {
     window.setTimeout(() => document.querySelector("#result")?.scrollIntoView?.({ behavior: "smooth" }), 50);
   };
 
-  const outCols = v.dmOCols as number | undefined;
+  const cols = (n: number) => ({ gridTemplateColumns: "repeat(" + n + ",minmax(132px,1fr))" });
 
   return (
     <Shell formula={v.dmF} section={section} onBook={book}>
@@ -331,7 +362,7 @@ export const DemoPage = () => {
                     <span className="m">2</span>
                     <div>
                       <strong>Download the sample file</strong>
-                      <p>100 rows with the problems below built in.</p>
+                      <p>{v.dmDlT}</p>
                     </div>
                     <a
                       className="dmdl"
@@ -474,7 +505,7 @@ export const DemoPage = () => {
                     <div className="dmrn m">2</div>
                     <div className="dmtl"> </div>
                     <div className="dmrn m">3</div>
-                    <div className="dmhr">
+                    <div className="dmhr" style={cols(v.dmCols)}>
                       {v.dmHead.map((h: any, i: number) => (
                         <div className="dmc hd" key={i}>
                           {h.t}
@@ -488,7 +519,7 @@ export const DemoPage = () => {
                       <span>7</span>
                       <span>8</span>
                     </div>
-                    <div className="dmg">
+                    <div className="dmg" style={cols(v.dmCols)}>
                       <Cells cells={v.dmGrid} />
                     </div>
                   </div>
@@ -522,6 +553,13 @@ export const DemoPage = () => {
                 <span className="m opt">+</span>Turn features on<em>optional</em>
               </div>
               <p className="dmsetn">{v.dmGrpN}</p>
+              <div className="dmpre">
+                <div className="dmlink">
+                  <div className="lab">Link to this exact setup</div>
+                  <code className="m">{v.dmLink}</code>
+                  <button onClick={v.dmLinkC}>{v.dmLinkL}</button>
+                </div>
+              </div>
               {v.dmGrp.map((g: any) => (
                 <div className="dmacc" key={g.t}>
                   <button className="dmah" aria-expanded={g.exp === "true"} onClick={g.pick}>
@@ -532,7 +570,7 @@ export const DemoPage = () => {
                     <div>
                       {g.items.map((tg: any) => (
                         <button
-                          key={tg.k + tg.t}
+                          key={tg.id}
                           className="dmtg"
                           role="switch"
                           aria-checked={tg.on === "true"}
@@ -543,6 +581,7 @@ export const DemoPage = () => {
                             <strong>{tg.t}</strong>
                             <span>{tg.d}</span>
                             <code className="m">{tg.k}</code>
+                            {tg.co && <em className="dmco">On this demo it shows in the code sample only.</em>}
                           </span>
                         </button>
                       ))}
@@ -585,20 +624,49 @@ export const DemoPage = () => {
                           </button>
                         ))}
                       </div>
-                      <p>12 of 34 languages shown. One setting switches the whole importer.</p>
+                      <p>
+                        12 of 34 shown. Also Bengali, Czech, Danish, Greek, Finnish, Croatian, Hungarian, Indonesian,
+                        Icelandic, Lithuanian, Latvian, Malay, Norwegian, Romanian, Russian, Swahili, Swedish, Thai,
+                        Turkish, Ukrainian, Vietnamese and Traditional Chinese.
+                      </p>
+                      <code className="m">locale</code>
                     </div>
                     <div className="dmgrp">
                       <div className="lab">Look</div>
                       <div className="dmchips">
                         {v.dmTh.map((t: any) => (
                           <button key={t.t} aria-pressed={t.on === "true"} onClick={t.pick}>
-                            <i style={{ background: t.sw.replace("background:", "") }}></i>
+                            <i style={{ background: t.sw }}></i>
                             {t.t}
                           </button>
                         ))}
                       </div>
+                      {v.dmBrOn && (
+                        <div className="dmsws">
+                          <input
+                            type="color"
+                            aria-label="Brand color"
+                            value={v.dmBrC.toLowerCase()}
+                            onChange={(e) => v.dmBrSet(e.target.value)}
+                            onBlur={v.dmBrDone}
+                          />
+                          <code className="m">{v.dmBrC}</code>
+                          <span>Pick your brand color.</span>
+                        </div>
+                      )}
                       <p>White label: your colors, your fonts, no Dromo branding.</p>
+                      <code className="m">styleOverrides</code>
                     </div>
+                    {v.dmLookF.map((tg: any) => (
+                      <button key={tg.id} className="dmtg" role="switch" aria-checked={tg.on === "true"} onClick={tg.flip}>
+                        <span className="sw" aria-hidden="true"></span>
+                        <span className="tx">
+                          <strong>{tg.t}</strong>
+                          <span>{tg.d}</span>
+                          <code className="m">{tg.k}</code>
+                        </span>
+                      </button>
+                    ))}
                   </div>
                 )}
               </div>
@@ -674,16 +742,18 @@ export const DemoPage = () => {
             </div>
           )}
           {v.dmRows && (
-            <div className={"dmout" + (outCols ? " cols" : "")} style={outCols ? ({ "--n": outCols } as any) : undefined}>
-              <div className="dmoh">
-                {v.dmOHead.map((h: any, i: number) => (
-                  <div className="dmc hd" key={i}>
-                    {h.t}
-                  </div>
-                ))}
-              </div>
-              <div className="dmog">
-                <Cells cells={v.dmOGrid} />
+            <div className="dmout">
+              <div className="dmox">
+                <div className="dmoh" style={cols(v.dmOCols)}>
+                  {v.dmOHead.map((h: any, i: number) => (
+                    <div className="dmc hd" key={i}>
+                      {h.t}
+                    </div>
+                  ))}
+                </div>
+                <div className="dmog" style={cols(v.dmOCols)}>
+                  <Cells cells={v.dmOGrid} />
+                </div>
               </div>
               <p className="m dmcap">{v.dmOCap}</p>
             </div>
@@ -863,16 +933,17 @@ export const DemoPage = () => {
           key={imp.n}
           open
           licenseKey={LICENSE_KEY}
-          fields={toImporterFields(imp.fields)}
+          fields={imp.fields}
           settings={imp.settings as any}
           user={{ id: "demo-visitor" }}
           onResults={onResults}
           onCancel={() => setImp(null)}
-          onUserEvent={(e: any) => stepOnce(STEP_NAMES[e?.payload?.step])}
-          stepHooks={[
-            { type: "UPLOAD_STEP" as any, callback: () => stepOnce("header") },
-            { type: "REVIEW_STEP" as any, callback: () => stepOnce("review") },
-          ]}
+          onUserEvent={onUserEvent}
+          stepHooks={imp.stepHooks as any}
+          rowHooks={imp.hooks.rowHooks as any}
+          columnHooks={imp.hooks.columnHooks as any}
+          bulkRowHooks={imp.hooks.bulkRowHooks as any}
+          customSteps={imp.hooks.customSteps as any}
         />
       )}
     </Shell>

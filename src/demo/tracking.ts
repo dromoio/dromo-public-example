@@ -150,6 +150,7 @@ export type DemoEvent =
   | "demo_setting_changed"
   | "demo_headless_run"
   | "demo_share_link_copied"
+  | "demo_link_copied"
   | "demo_book_demo_clicked";
 
 type Props = Record<string, string | number | boolean>;

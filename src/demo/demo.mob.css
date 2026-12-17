@@ -30,7 +30,9 @@
 .dmmfoot{flex-direction:column-reverse;gap:8px}.dmmfoot button{justify-content:center;white-space:nowrap}
 .dmscr{display:inline}.dmck{width:28px;height:28px}.dmck[aria-pressed="true"]::after{left:9px;top:4px;width:5px;height:12px}.dmov{padding:0}.dmmod{border-radius:0;top:0}.dmnext a{width:100%;justify-content:center;text-align:center}
 .dmkey{flex-wrap:wrap;gap:6px 8px;white-space:nowrap}.dmkey .k.bad{margin-left:6px}.dmhset{grid-template-columns:minmax(0,1fr)}.dmhset>span:last-child{grid-column:auto}.dmowndz{padding:32px 16px}
-.dmout.cols .dmoh,.dmout.cols .dmog{grid-template-columns:repeat(var(--n),minmax(96px,1fr))}
 .dmsum.cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .dmbfr input,.dmbfr select{font-size:16px}
+.dmcol.dmset{height:auto;min-height:0;max-height:2400px;overflow-y:auto}
+.dmsws input[type="color"]{width:36px;height:36px}
+.dmdo{grid-template-columns:minmax(0,1fr)}.dmdo .dmst:nth-child(even){border-right:0}
 }

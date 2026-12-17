@@ -1,103 +1,103 @@
-Shipments week 49 (carrier export),,,,
-,,,,
-Order,Freight $,Ship Date,Status,E-mail
-PO-88213,"$1,200.00",12/15/26,in transit,dispatch@northwind.io
-PO-88214,340,3 Dec 2026,DELIVERED,"ops@harborfreight,com"
-PO-88215,TBD,2026-12-20,delayed,dock@altura.mx
-PO-88214,340,3 Dec 2026,DELIVERED,"ops@harborfreight,com"
-PO-88216,"2,075",1/9/27,In Transit,ana@fieldstone.com
-PO-88217,$6302,2027-02-18,Delayed,max.costa@northwind.io
-PO-88218,$432.01,2027-06-15,In transit,jon at northwind.io
-PO-88219,"$2,755.62",26 Mar 2027,delivered,snovak@fieldstone.com
-PO-88220,"$4,000.63",27 May 2027,DELIVERED,olopez@kestrel.io
-PO-88221,"4,180",26 Jun 2027,In transit,rosa.mensah@fieldstone.com
-PO-88222,520,11 Jun 2027,Delivered,lokafor@fieldstone.com
-PO-88223,$3456,06/27/27,Delivered,priya.farah@fieldstone.com
-PO-88224,TBD,2027-03-29,in-transit,lucas.wagner@oakridge.com
-PO-88225,"4,576",12/03/26,DELAYED,cora.vidal@oakridge.com
-PO-88226,"1,227",12/31/26,in transit,yara@harborfreight.com
-PO-88227,"$4,567.11",2027-04-19,Delivered,mkim@kestrel.io
-PO-88228,"$5,239.05",06/21/27,Delivered,hchen@northwind.io
-PO-88229,4494.76,03/29/27,Delayed,ethan.wagner@lumenyoga.co
-PO-88230,"$3,116.48",06/16/27,Delivered,samir@northwind.io
-PO-88231,"$2,084.24",03/25/27,IN TRANSIT,yara.novak@fieldstone.com
-PO-88232,"$2,623.82",12/22/26,Delivered,nadia@northwind.io
-PO-88233,$3281,2027-04-15,Delayed,julia@lumenyoga.co
-PO-88234,$1047,2027-04-06,DELIVERED,lmensah@brightpath.co
-PO-88235,6706.03,2/17/27,In transit,oscar@oakridge.com
-PO-88236,"5,049",06/13/27,Delivered,owen@kestrel.io
-PO-88237,$3316,28 Apr 2027,IN TRANSIT,marco.quinn@fieldstone.com
-PO-88238,739.25,5/21/27,Delayed,grace@altura.mx
-PO-88239,6091.01,2027-01-19,delivered,marco.lund@kestrel.io
-PO-88240,"$3,585.00",02/13/27,DELIVERED,ivan@kestrel.io
-PO-88241,175.18,12/25/26,delayed,leila.vidal@lumenyoga.co
-PO-88242,6841.24,6/28/27,Delivered,daniel@kestrel.io
-PO-88243,5851.91,05/07/27,in-transit,dwalsh@northwind.io
-PO-88244,4606.62,4/24/27,delivered,emeyer@altura.mx
-,3340.92,2027-03-16,Delayed,dtanaka@harborfreight.com
-PO-88246,"$5,247.47",5/21/27,DELIVERED,"jortiz@lumenyoga,co"
-PO-88247,"$4,051.62",27 Jan 2027,Delayed,mnguyen@harborfreight.com
-PO-88248,"$1,440.40",12/10/26,in transit,rsilva@oakridge.com
-PO-88249,5370.15,02/26/27,delayed,yara@altura.mx
-PO-88250,"$2,962.63",05/02/27,Delayed,elopez@northwind.io
-PO-88251,"2,806",2026-12-21,delivered,felix@kestrel.io
-PO-88252,2749.01,2027-06-09,delivered,lkim@oakridge.com
-PO-88253,2293.70,04/17/27,Delayed,rortiz@altura.mx
-PO-88254,5386.33,05/06/27,Delivered,ocosta@oakridge.com
-PO-88255,$2439,04/17/27,delivered,nadia.lund@northwind.io
-PO-88256,"$5,151.61",06/25/27,delivered,ntanaka@northwind.io
-PO-88257,"$5,370.55",2027-06-18,in transit,felix@oakridge.com
-PO-88258,"$2,776.91",2027-04-17,delayed,knguyen@kestrel.io
-PO-88259,$2749,2027-05-13,DELAYED,ndiaz@altura.mx
-PO-88260,5129.46,23 Jun 2027,delivered,oscar.farah@harborfreight.com
-PO-88261,TBD,02/24/27,delivered,tara.vidal@altura.mx
-PO-88262,"2,292",6/5/27,delayed,rhart@lumenyoga.co
-PO-88263,902.35,04/05/27,Delayed,ssaleh@lumenyoga.co
-PO-88264,$997.80,5/25/27,Delivered,felix.okafor@oakridge.com
-PO-88265,4759.06,01/08/27,delivered,owen.khan@fieldstone.com
-PO-88266,"2,747",04/10/27,delayed,sshah@lumenyoga.co
-PO-88267,832.95,2027-05-03,Delayed,leila.costa@northwind.io
-PO-88268,4797.02,12 Jan 2027,in-transit,chloe@northwind.io
-PO-88269,4427.01,5 Feb 2027,Delivered,mamini@fieldstone.com
-PO-88270,4331.61,2027-04-11,In Transit,ocohen@kestrel.io
-PO-88271,"$4,664.17",16 Dec 2026,delayed,rortiz@oakridge.com
-PO-88272,"6,122",2/15/27,In transit,noah.bello@kestrel.io
-PO-88273,2535.49,1 Mar 2027,IN TRANSIT,leila@ harborfreight.com
-PO-88274,"$2,052.21",01/29/27,Delivered,marco@oakridge.com
-PO-88275,"6,446",2027-01-20,Delivered,julia@lumenyoga.co
-PO-88276,$3846,1/3/27,In Transit,rosa.petrov@lumenyoga.co
-PO-88277,"$3,234.22",12/31/26,delayed,owen@oakridge.com
-PO-88278,"3,732",1 Mar 2027,In transit,cokafor@kestrel.io
-PO-88276,$3846,1/3/27,In Transit,rosa.petrov@lumenyoga.co
-PO-88279,6824.20,12/23/26,in transit,oshah@fieldstone.com
-PO-88280,"$3,051.68",2027-03-31,Delayed,kenji@oakridge.com
-PO-88281,$840.13,03/23/27,In Transit,grace@brightpath.co
-PO-88282,"$4,637.93",31 Mar 2027,In transit,chloe@harborfreight.com
-PO-88283,2147.36,01/04/27,delivered,leila@harborfreight.com
-PO-88284,"3,987",04/03/27,DELIVERED,grace@kestrel.io
-PO-88285,6052.51,2027-01-11,Delivered,elena.quinn@kestrel.io
-PO-88286,$1843,2 Apr 2027,delivered,rkhan@altura.mx
-PO-88287,"$6,806.25",2027-06-10,delayed,amara.ortiz@fieldstone.com
-PO-88288,"3,948",2027-02-02,delivered,cpopescu@fieldstone.com
-PO-88289,"$6,352.75",12 Apr 2027,DELAYED,amara.tanaka@altura.mx
-PO-88290,"2,037",02/02/27,In transit,grace@oakridge.com
-PO-88291,$3656,12/21/26,Delivered,icosta@lumenyoga.co
-PO-88292,"$1,626.09",2/13/27,Delayed,chaddad@harborfreight.com
-PO-88293,$203,2026-12-31,Delivered,tomas.costa@lumenyoga.co
-PO-88294,"6,278",12/5/26,Delivered,grace.meyer@harborfreight.com
-PO-88295,"5,624",2027-06-05,in-transit,cora.quinn@northwind.io
-PO-88296,"1,928",2027-05-26,DELIVERED,maya.cohen@oakridge.com
-PO-88297,6905.08,2026-12-03,Delayed,tpatel@fieldstone.com
-PO-88295,"5,624",2027-06-05,in-transit,cora.quinn@northwind.io
-PO-88298,721,03/11/27,delivered,sofia.costa@lumenyoga.co
-PO-88299,"$4,539.02",2026-12-25,Delayed,jon@fieldstone.com
-PO-88300,3497.81,12/13/26,DELIVERED,amara.amini@kestrel.io
-PO-88301,"$4,828.12",30 Dec 2026,in transit,swagner@lumenyoga.co
-PO-88302,$3502,01/13/27,DELAYED,rrossi@brightpath.co
-PO-88303,3575.00,24 Feb 2027,delayed,ravi.rao@kestrel.io
-PO-88304,5239.31,05/07/27,Delayed,zara.amini@altura.mx
-PO-88305,$465.31,19 Dec 2026,Delayed,zara.costa@altura.mx
-PO-88306,2802.47,2027-01-23,Delivered,ecosta@oakridge.com
-PO-88307,$3213,2027-04-05,in-transit,samir@kestrel.io
-PO-88308,510.91,20 Jan 2027,IN TRANSIT,leo@northwind.io
-PO-88309,5547.14,2027-05-09,Delivered,jfarah@northwind.io
+Shipments week 49 (TMS export),,,,,,,,,,,,
+,,,,,,,,,,,,
+Order,Consignee,SKU,Contact E-mail,Contact Ph,Dest ZIP,Ship Date,Unit Value,Units,Carrier,Handling,Insured,Dock notes
+SO-1041,Altura Works,BM-4759,vfischer0@fieldstone.com,(512) 637-4532,24550-5504,5-Apr-2027,$145.00,236,freight,,Yes,call back
+SO-1048,Meridian Group,AL-3471,tfischer1@harborfreight.co,512-639-5208,41469,26-Dec-2026,305,301,u.p.s.,"oversize,refrigerated",Y,
+SO-1055,Meridian Health,HX-1861,imarsh2@ altura.mx,512.469.1432,84723,16-Oct-2026,TBD,244,FEDEX,signature,FALSE,call back
+SO-1048,Pinecrest Co.,KP-7833,dmoreau3@harborfreight.co,(206) 958-7977,62320,29-Jul-2026,$705,80.0,UPS,,no,call back
+SO-1069,Brightline Co.,ES-6790,yueda4@brightline.org,7024662281,8826,14-Nov-2026,820.00,303,truck,"fragile,refrigerated",0,see email
+SO-1076,Bluepeak Co.,AX-7326,hmoreau5@kestrel.dev,(512) 508-7749,87408,2027-04-20,$ 900,442,ups,"oversize,signature,fragile",,call back
+SO-1083,Pinecrest Labs,AM-8230,bortiz6@harborfreight.co,415-402-5885,66979,5-Aug-2026,$655.00,446,freight,,Yes,
+SO-1090,Pinecrest Works,GL-3745,hfischer7@altura.mx,206.986.8165,7022,16-Jul-2026,915,466.0,u.p.s.,"signature,oversize",Y,
+SO-1097,Brightline Co.,CM-8229,lreyes8@harborfreight.co,(512) 268-3714x99,49942,12-Jan-2027,15,404,UPS,"hazmat,fragile",FALSE,call back
+SO-1104,Altura Partners,CP-6126,olund9@altura.mx,(6172) 382-1609,28700,28 Oct 2026,$105,308,UPS,,yes,call back
+SO-1111,Harbor Partners,GP-1500,sthorne10@brightline.org,(206) 428-3316,49878,9-Oct-2026,525.00,318,fed ex,"FRAGILE,signatuure",1,call back
+SO-1118,Oakhaven Partners,KM-2746,kfischer11@altura.mx,512-536-1353,70607,9-Jan-2027,$ 35,52.0,feright,"fragile,signature",true,check w/ ops
+SO-1125,Harbor Logistics,DT-5998,bfischer12@lumenyoga.co,(512) 676-127,19916,15-Oct-2026,$275.00,350,fedex,"hazmat,refrigerated",Yes,
+SO-1132,Redwood Co.,BX-9823,mhaddad13@harborfreight.co,(512) 934-5469,33268,17-Aug-2026,145,470,,"signature,fragile",Y,
+SO-1139,Pinecrest Co.,AT-1993,crahman14@juniperhq.com,4154967914,4747,13-Jul-2026,865,81,DHL,"oversize,refrigerated",TRUE,check w/ ops
+SO-1146,Stonegate Co.,GP-2429,cshah15@kestrel.dev,(415) 315-4956,86299,1-Nov-2026,$605,220.0,FedEx,"hazmat,signature",no,call back
+SO-1153,Clearwater Health,CM-9632,ilund16@lumenyoga.co.,702-442-9912,99288,2026-08-05,765.00,193,united parcel,fragile,0,check w/ ops
+SO-1160,Oakhaven Logistics,KX-6422,othorne17@harborfreight.co,702.338.8748,14275,25-Aug-2026,$ 200,231,fregiht,"reffrigerated,OVERSIZE",true,call back
+SO-1167,Crestview Health,AR-9362,tkaplan18@fieldstone.com,(206) 569-4879,94154,5-Dec-2026,$655.00,244,dhl,,No,
+SO-1174,Summit Supply,CL-1865,jlarsen19@juniperhq.com,2067216097,21686,30-Mar-2027,420,366.0,dhl express,"hazmat,signature,oversize",Y,call back
+SO-1181,Meridian Health,EM-3257,nlarsen20@kestrel.dev,(617) 674-4901,38543,6 Nov 2026,110,161,,"fragile,hazmat",TRUE,see email
+SO-1188,Oakhaven Logistics,HX-8343,ccastillo21@fieldstone.com,617-600-8036,76570,TBD,$265,28,FedEx,"oversize,signature",no,see email
+SO-1195,Harbor Co.,HR-6027,hkaplan22@lumenyoga.co,702.660.5269,8890,17-Nov-2026,805.00,59,united parcel,"signature,hazmat",1,check w/ ops
+SO-1202,Bluepeak Works,KR-1044,ppryce23@lumenyoga.co,(617) 830-4038,28519,5-Apr-2027,$ 505,349.0,dhl,"signature,refrigerated",,call back
+SO-1209,Ironbridge Group,BX-7092,tfischer24@altura.mx,3034015942,63282,25-Mar-2027,$930.00,209,dhl,"hazmat,fragiile",No,priority
+SO-1216,Summit Labs,BP-5363,mthorne25@kestrel.dev,(512) 698-6025,45363,2-Sep-2026,140,217,dhl express,"signature,fragile",N,per Dana
+SO-1223,Stonegate Labs,CL-7338,prossi26@fieldstone.com,617-987-8094,90782,7-Jul-2026,240,421,UPS,,FALSE,call back
+SO-1230,Kestrel Logistics,GL-6048,olindqvist27@brightline.org,415.887.1553,87799,2027-05-15,$410,330.0,DHL,,yes,call back
+SO-1237,Pinecrest Group,FN-6538,vrossi28@fieldstone.com,(415) 898-9834,49234,25-Feb-2027,500.00,162,united parcel,signature,0,
+SO-1244,Altura Group,DT-7216,ncoelho29@kestrel.dev,2063497389,32944,29-Jan-2027,$ 70,275,FREIGHT,fragile,,check w/ ops
+SO-1251,Juniper Labs,AS-7870,awolfe30@northwind.io,(206) 238-9254,38192-2040,26-Oct-2026,$525.00,206,freight,,No,
+SO-1258,Crestview Works,AX-4025,cnovak31@altura.mx,512-804-1255,87753,7 Oct 2026,235,270.0,u.p.s.,"refrigeerated,fragile,ovresize",Y,call back
+SO-1265,Larkspur Health,AT-4805,balmeida32@fieldstone.com,415.685.8314,73120,29-Nov-2026,500,74,DHL,,TRUE,per Dana
+SO-1272,Lumen Health,ER-9292,alindqvist33@kestrel.dev,(415) 961-6619,83472,8-Aug-2026,$280,n/a,FedEx,oversize,no,
+SO-1279,Summit Supply,CT-4726,ymbeki34@brightline.org,5125778280,6198,16-Mar-2027,185.00,51,united parcel,,0,see email
+SO-1286,Crestview Co.,BM-6757,prahman35@lumenyoga.co,(206) 226-2694,92141,20-Jul-2026,$ 695,102.0,feedex,"hazmat,fragile",true,
+SO-1293,Crestview Logistics,CS-5653,jreyes36@fieldstone.com,303-403-9361,50249,28-Oct-2026,$515.00,441,dhl,,No,check w/ ops
+SO-1300,Northwind Works,FL-4168,preyes37@harborfreight.co,303.522.2877,79492,20-Dec-2026,45,113,dhl express,fragile,Y,
+SO-1307,Stonegate Supply,KN-1829,pvarga38@kestrel.dev,(702) 214-6690,85224,2026-07-02,795,358,FREIGHT,siignature,FALSE,per Dana
+SO-1314,Larkspur Works,CS-3656,evarga39@juniperhq.com,2067244353,14000,11-Feb-2027,$610,217.0,DHL,"hazmat,signature",yes,check w/ ops
+SO-1321,Northwind Health,KM-4571,pkovac40@northwind.io,(702) 958-2126,63981,1-Mar-2027,140.00,345,united parcel,"signature,refrigerated,fragile",1,
+SO-1328,Northwind Supply,ET-6900,valmeida41@harborfreight.co,415-516-4307,65218,28-Apr-2027,$ 135,30,fedex,oversize,true,
+SO-1335,Meridian Partners,EM-4500,kueda42@fieldstone.com,702.379.6621,58936,30 Oct 2026,$795.00,10,ups,,Yes,call back
+SO-1342,Altura Group,FT-1137,jmoreau43@northwind.io,(512) 746-7576,44137,16-Jul-2026,850,182.0,u.p.s.,signature,Y,
+SO-1349,Altura Works,HN-9043,a[kovac44@kestrel.dev,6172808872,59678,22-Sep-2026,410,187,FEDEX,signature,FALSE,priority
+SO-1356,Redwood Labs,DM-8152,arahman45@juniperhq.com,(702) 244-8120,8454,2-Sep-2026,$555,50,FedEx,,yes,
+SO-1363,Redwood Group,CM-8703,pzamora46@fieldstone.com,512-256-6699,40819,13-May-2027,5.00,93,fed ex,oversize,0,
+SO-1370,Summit Health,BL-9847,vquint47@kestrel.dev,206.645.7361,51427,22-Jul-2026,$ 585,242.0,freiight,"signature,fragile",true,check w/ ops
+SO-1377,Northwind Works,GP-1625,vquint48@altura.mx,(512) 838-5406,29530,29-Jul-2026,$575.00,287,freight,fragile,Yes,per Dana
+SO-1384,Summit Supply,DP-2851,mquint49@brightline.org,4159177223,95775,2027-03-03,535,205,ltl,signature,N,
+SO-1391,Redwood Health,CM-5540,rvarga50@northwind.io,(303) 830-6589,97487,24-Nov-2026,630,292,FEDEX,"hazmat,fragile",TRUE,call back
+SO-1398,Pinecrest Group,CT-9852,msato51@northwind.io,702-263-9369,99703,1-Jan-2027,$765,18.0,FedEx,signature,yes,
+SO-1405,Oakhaven Works,BP-3923,bthorne52@lumenyoga.co,512.750.4548,7866,25-Apr-2027,445.00,422,truck,"SIGNATURE,oversiize",0,
+SO-1412,Brightline Supply,GM-7568,ivance53@kestrel.dev,(415) 601-3072,28943,9 Apr 2027,$ 825,197,fdeex,,,call back
+SO-1419,Meridian Labs,KP-6929,sokafor54@juniperhq.com,5124215697,77177,29-Aug-2026,$200.00,366,freight,,Yes,
+SO-1426,Meridian Labs,EM-7183,oueda55@kestrel.dev,(303) 839-2862,66448,24-Nov-2026,TBD,344.0,federal express,"hazmat,fragile,oversize",N,call back
+SO-1433,Redwood Supply,FN-2445,bnovak56@northwind.io,303-687-9303,64686,4-Oct-2026,325,374,FREIGHT,"fragile,hazmat",TRUE,
+SO-1440,Meridian Supply,CN-5420,cnavarro57@juniperhq.com,303.219.5827,82414,30-Aug-2026,$265,59,DHL,,no,
+SO-1447,Crestview Logistics,BN-5746,josei58@kestrel.dev,(415) 439-7319,39199-9803,8-Sep-2026,520.00,413,fed ex,signature,1,check w/ ops
+SO-1454,Bluepeak Health,GX-1422,tokafor59@fieldstone.com,5124527258,6699,23-Nov-2026,$ 930,370.0,ups,fraigle,,priority
+SO-1321,Juniper Labs,HL-3904,oortiz60@harborfreight.co,(512) 696-9998,23814,2027-04-05,$375.00,469,ups,,Yes,priority
+SO-1468,Bluepeak Supply,FP-4395,rfischer61@harborfreight.co,415-992-8088,85465,20-Mar-2027,560,197,ltl,"signature,fragile,refrigerated",Y,
+SO-1475,Summit Group,FS-1753,mthorne62@harborfreight.co,512.643.2799,59812,8-Nov-2026,520,474,UPS,"signature,hazmat",FALSE,call back
+SO-1482,Altura Works,GL-8064,vortiz63@harborfreight.co,(512) 966-9488,88321,9-Nov-2026,$740,196.0,Freight,,no,check w/ ops
+SO-1489,Altura Works,EP-3988,njansen64@brightline.org,6179106467,24580,4 Feb 2027,620.00,341,united parcel,signature,1,see email
+SO-1496,Meridian Health,KM-3268,vmbeki65@lumenyoga.co,(415) 618-9444,53584,10-May-2027,$ 610,303,dhl,,true,check w/ ops
+SO-1503,Bluepeak Co.,ES-9256,mortiz66@northwind.io,702-639-8908,7119,2-Mar-2027,$305.00,288,dhl,"FRAGILE,refrigeraetd",Yes,per Dana
+SO-1510,Bluepeak Works,ER-9361,nrahman67@northwind.io..,512.947.8825,68875,19-Aug-2026,510,281.0,federal express,"signature,refrigerated",N,per Dana
+SO-1517,Crestview Works,FN-8666,bnovak68@northwind.io,(617) 672-2184,43788,23-Oct-2026,865,251,FEDEX,,FALSE,per Dana
+SO-1524,Juniper Group,ES-6143,mkovac69@northwind.io,3033826412,66068,24-May-2027,$385,141,UPS,"refrigerated,signature",yes,per Dana
+SO-1531,Harbor Co.,KL-8948,mnavarro70@northwind.io,(512) 429-1598,59403,23-Feb-2027,410.00,-4,truck,hazmat,1,
+SO-1538,Summit Co.,GN-7748,ttanaka71@northwind.io,512-356-6422,20437,2027-02-22,$ 710,366.0,dhl,"refrigerated,hazmat,oversize",,see email
+SO-1545,Stonegate Health,HP-4559,jtanaka72@brightline.org,512.624.5697,7111,22-Jul-2026,$685.00,331,dhl,,Yes,see email
+SO-1552,Larkspur Labs,BL-5816,ihale73@juniperhq.com,(415) 434-7127,99739,23-Aug-2026,820,287,u.p.s.,fragille,Y,
+SO-1559,Ironbridge Logistics,BN-1080,tmbeki74@kestrel.dev,7029485621,56064,14-Sep-2026,775,361,FREIGHT,"oversize,refrigerated",FALSE,check w/ ops
+SO-1566,Harbor Health,AP-7760,oortiz75@juniperhq.com,(512) 729-2950,59107,3 Sep 2026,$735,394.0,UPS,"oversize,signature",no,check w/ ops
+SO-1573,Juniper Health,GT-2169,tbrandt76@lumenyoga.co,415-413-7093,75263,3-Nov-2026,530.00,232,dhl express,fragile,0,per Dana
+,Northwind Health,GL-8095,ctanaka77@juniperhq.com,512.459.9234,68463,21-May-2027,$ 155,111,ups,,,check w/ ops
+SO-1587,Stonegate Logistics,FX-2346,llund78@juniperhq.com,(512) 345-2908,95953,18-Mar-2027,$220.00,130,fedex,"signature,oversize",Yes,see email
+SO-1594,Harbor Logistics,HX-7452,bwolfe79@brightline.org,2069343140,52204,25-May-2027,390,111.0,federal express,hazmat,N,call back
+SO-1601,Meridian Supply,HT-6441,llindqvist80@harborfreight.co,(206) 205-1059,56670,11-Sep-2026,25,150,DHL,"hamzat,SIGNATURE",TRUE,
+SO-1608,Meridian Health,FT-7262,mkovac81@kestrel.dev,702-979-2018,21507,14-Jul-2026,$775,176,FedEx,,yes,priority
+SO-1615,Summit Supply,AT-9364,erossi82@fieldstone.com,415.643.1330,87165,2026-11-25,20.00,209,fed ex,"refrigerated,signature,fragile",1,
+SO-1622,Juniper Health,FP-9778,hkaplan83@brightline.org,(206) 325-5823,86930,8-Jul-2026,$ 65,3.0,freeight,"refrigerated,signature",true,check w/ ops
+SO-1629,Summit Logistics,KP-6889,pcastillo84@brightline.org,7024411684,9137,19-Mar-2027,$260.00,274,fedex,"refrigerated,hazmat",Yes,
+SO-1636,Summit Partners,AX-5579,nlindqvist85@harborfreight.co,(702) 480-1750,17461,26-Dec-2026,205,231,dhl express,signature,N,check w/ ops
+SO-1643,Summit Logistics,GS-6305,ilund86@fieldstone.com,206-738-6274,62548,3 May 2027,325,138,UPS,"oversize,refrigerated",FALSE,
+SO-1650,Oakhaven Partners,FX-6534,rlindqvist87@lumenyoga.co,303.316.7947,924561,16-Jul-2026,$505,351.0,FedEx,HAZMAT,yes,call back
+SO-1657,Larkspur Supply,FT-4236,tibarra88@kestrel.dev,(206) 732-5164,72870,24-Dec-2026,415.00,26,united parcel,"signature,hazmat,oversize",0,
+SO-1664,Clearwater Health,BX-1441,tnovak89@juniperhq.com,6177723672,92121,27-Aug-2026,$ 385,196,dhl,,true,per Dana
+SO-1671,Silverline Partners,GX-8691,isoto90@kestrel.dev,(617) 781-8528,36159,14-Jul-2026,$170.00,271,ups,,No,
+SO-1678,Lumen Supply,FM-2307,pthorne91@juniperhq.com,206-713-8718,54092,29-Jul-2026,790,251.0,ltl,fragile,Y,priority
+SO-1685,Altura Supply,HL-2628,anguyen92@juniperhq.com,617.264.6285,28769,9-Feb-2027,135,138,FREIGHT,"refrigerated,signature,fragile",TRUE,
+SO-1692,Fieldstone Works,DM-7500,evarga93@harborfreight.co,(617) 991-5425,8396,2027-01-13,$415,346,DHL,refrigerated,yes,check w/ ops
+SO-1699,Larkspur Partners,DL-5863,,6179897410,59784,30-Nov-2026,710.00,222,fed ex,,0,per Dana
+SO-1706,Redwood Health,BT-8729,lzamora95@kestrel.dev,(702) 914-8645,78950662,26-Dec-2026,$ 400,375.0,dhl,"oversize,signature",true,
+SO-1713,Brightline Supply,AP-6798,aosei96@juniperhq.com,617-440-3307,41473,27-Jan-2027,$215.00,182,fedex,,Yes,
+SO-1720,Brightline Supply,CS-6396,vmbeki97@juniperhq.com,702.237.9466,80288,11 Jul 2026,435,400,u.p.s.,"oversize,hazmat",N,see email
+SO-1727,Kestrel Health,HX-9569,pnguyen98@fieldstone.com,(617) 972-1832,19680,2-Sep-2026,610,128,FREIGHT,hazmat,TRUE,priority
+SO-1734,Meridian Group,BR-1609,acoelho99@fieldstone.com,3039416709,5160,16-Aug-2026,$85,79.0,FedEx,,yes,call back

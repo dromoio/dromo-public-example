@@ -1,7 +1,6 @@
 {
-  "industry": "Construction and real estate",
   "file": "rent-roll-dec.xlsx",
-  "importIdentifier": "Units",
+  "importIdentifier": "Leases",
   "fields": [
     {
       "label": "Unit ID",
@@ -16,6 +15,45 @@
       ]
     },
     {
+      "label": "Tenant first name",
+      "key": "tenant_first_name"
+    },
+    {
+      "label": "Tenant last name",
+      "key": "tenant_last_name"
+    },
+    {
+      "label": "Tenant email",
+      "key": "tenant_email",
+      "type": "email",
+      "validators": [
+        {
+          "validate": "required"
+        }
+      ]
+    },
+    {
+      "label": "Tenant phone",
+      "key": "tenant_phone",
+      "type": [
+        "phone-number",
+        {
+          "country": "US",
+          "format": "national"
+        }
+      ]
+    },
+    {
+      "label": "Property ZIP code",
+      "key": "property_zip",
+      "type": "us-zip-code"
+    },
+    {
+      "label": "Lease end",
+      "key": "lease_end",
+      "type": "date"
+    },
+    {
       "label": "Monthly rent",
       "key": "monthly_rent",
       "type": [
@@ -24,33 +62,100 @@
       ]
     },
     {
-      "label": "Lease end",
-      "key": "lease_end",
-      "type": "date"
-    },
-    {
-      "label": "Unit status",
-      "key": "unit_status",
-      "type": "select",
-      "selectOptions": [
+      "label": "Square feet",
+      "key": "square_feet",
+      "type": [
+        "number",
         {
-          "label": "Occupied",
-          "value": "occupied"
-        },
-        {
-          "label": "Vacant",
-          "value": "vacant"
-        },
-        {
-          "label": "Notice",
-          "value": "notice"
+          "preset": "integer",
+          "min": 0
         }
       ]
     },
     {
-      "label": "Tenant email",
-      "key": "tenant_email",
-      "type": "email"
+      "label": "Lease status",
+      "key": "lease_status",
+      "type": "select",
+      "validators": [
+        {
+          "validate": "required"
+        }
+      ],
+      "selectOptions": [
+        {
+          "label": "Current",
+          "value": "current",
+          "alternateMatches": [
+            "active",
+            "in good standing"
+          ]
+        },
+        {
+          "label": "Notice given",
+          "value": "notice_given",
+          "alternateMatches": [
+            "notice",
+            "moving out"
+          ]
+        },
+        {
+          "label": "Late",
+          "value": "late",
+          "alternateMatches": [
+            "delinquent",
+            "past due"
+          ]
+        },
+        {
+          "label": "Vacant",
+          "value": "vacant",
+          "alternateMatches": [
+            "empty"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Amenities",
+      "key": "amenities",
+      "type": "multi-select",
+      "selectOptions": [
+        {
+          "label": "Parking",
+          "value": "parking"
+        },
+        {
+          "label": "Storage",
+          "value": "storage"
+        },
+        {
+          "label": "Balcony",
+          "value": "balcony"
+        },
+        {
+          "label": "Laundry",
+          "value": "laundry"
+        },
+        {
+          "label": "Pets",
+          "value": "pets"
+        }
+      ]
+    },
+    {
+      "label": "Autopay",
+      "key": "autopay",
+      "type": "checkbox"
     }
-  ]
+  ],
+  "computedField": {
+    "label": "Tenant name",
+    "key": "tenant_name",
+    "readOnly": true,
+    "from": [
+      "tenant_first_name",
+      "tenant_last_name"
+    ],
+    "how": "join with a space"
+  }
 }
