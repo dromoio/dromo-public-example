@@ -1,5 +1,4 @@
 {
-  "industry": "Logistics and trade",
   "file": "shipments-wk49.csv",
   "importIdentifier": "Shipments",
   "fields": [
@@ -16,12 +15,38 @@
       ]
     },
     {
-      "label": "Freight cost",
-      "key": "freight_cost",
-      "type": [
-        "number",
-        "usd"
+      "label": "Consignee",
+      "key": "consignee"
+    },
+    {
+      "label": "SKU",
+      "key": "sku"
+    },
+    {
+      "label": "Contact email",
+      "key": "contact_email",
+      "type": "email",
+      "validators": [
+        {
+          "validate": "required"
+        }
       ]
+    },
+    {
+      "label": "Contact phone",
+      "key": "contact_phone",
+      "type": [
+        "phone-number",
+        {
+          "country": "US",
+          "format": "national"
+        }
+      ]
+    },
+    {
+      "label": "Destination ZIP code",
+      "key": "destination_zip",
+      "type": "us-zip-code"
     },
     {
       "label": "Ship date",
@@ -29,28 +54,108 @@
       "type": "date"
     },
     {
-      "label": "Status",
-      "key": "status",
-      "type": "select",
-      "selectOptions": [
+      "label": "Unit value",
+      "key": "unit_value",
+      "type": [
+        "number",
+        "usd"
+      ]
+    },
+    {
+      "label": "Units",
+      "key": "units",
+      "type": [
+        "number",
         {
-          "label": "In transit",
-          "value": "in_transit"
-        },
-        {
-          "label": "Delivered",
-          "value": "delivered"
-        },
-        {
-          "label": "Delayed",
-          "value": "delayed"
+          "preset": "integer",
+          "min": 0
         }
       ]
     },
     {
-      "label": "Contact email",
-      "key": "contact_email",
-      "type": "email"
+      "label": "Carrier",
+      "key": "carrier",
+      "type": "select",
+      "validators": [
+        {
+          "validate": "required"
+        }
+      ],
+      "selectOptions": [
+        {
+          "label": "UPS",
+          "value": "ups",
+          "alternateMatches": [
+            "u.p.s.",
+            "united parcel"
+          ]
+        },
+        {
+          "label": "FedEx",
+          "value": "fedex",
+          "alternateMatches": [
+            "federal express",
+            "fed ex"
+          ]
+        },
+        {
+          "label": "DHL",
+          "value": "dhl",
+          "alternateMatches": [
+            "dhl express"
+          ]
+        },
+        {
+          "label": "Freight",
+          "value": "freight",
+          "alternateMatches": [
+            "ltl",
+            "truck"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Handling",
+      "key": "handling",
+      "type": "multi-select",
+      "selectOptions": [
+        {
+          "label": "Fragile",
+          "value": "fragile"
+        },
+        {
+          "label": "Hazmat",
+          "value": "hazmat"
+        },
+        {
+          "label": "Refrigerated",
+          "value": "refrigerated"
+        },
+        {
+          "label": "Oversize",
+          "value": "oversize"
+        },
+        {
+          "label": "Signature",
+          "value": "signature"
+        }
+      ]
+    },
+    {
+      "label": "Insured",
+      "key": "insured",
+      "type": "checkbox"
     }
-  ]
+  ],
+  "computedField": {
+    "label": "Declared value",
+    "key": "declared_value",
+    "readOnly": true,
+    "from": [
+      "units",
+      "unit_value"
+    ],
+    "how": "multiply"
+  }
 }

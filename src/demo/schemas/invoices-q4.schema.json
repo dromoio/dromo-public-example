@@ -1,5 +1,4 @@
 {
-  "industry": "Financial services",
   "file": "invoices-q4.xlsx",
   "importIdentifier": "Invoices",
   "fields": [
@@ -16,12 +15,38 @@
       ]
     },
     {
-      "label": "Amount",
-      "key": "amount",
-      "type": [
-        "number",
-        "usd"
+      "label": "Customer",
+      "key": "customer"
+    },
+    {
+      "label": "PO reference",
+      "key": "po_reference"
+    },
+    {
+      "label": "Billing email",
+      "key": "billing_email",
+      "type": "email",
+      "validators": [
+        {
+          "validate": "required"
+        }
       ]
+    },
+    {
+      "label": "Billing phone",
+      "key": "billing_phone",
+      "type": [
+        "phone-number",
+        {
+          "country": "US",
+          "format": "national"
+        }
+      ]
+    },
+    {
+      "label": "Billing ZIP code",
+      "key": "billing_zip",
+      "type": "us-zip-code"
     },
     {
       "label": "Due date",
@@ -29,28 +54,104 @@
       "type": "date"
     },
     {
-      "label": "Status",
-      "key": "status",
-      "type": "select",
-      "selectOptions": [
+      "label": "Unit price",
+      "key": "unit_price",
+      "type": [
+        "number",
+        "usd"
+      ]
+    },
+    {
+      "label": "Quantity",
+      "key": "quantity",
+      "type": [
+        "number",
         {
-          "label": "Paid",
-          "value": "paid"
-        },
-        {
-          "label": "Pending",
-          "value": "pending"
-        },
-        {
-          "label": "Overdue",
-          "value": "overdue"
+          "preset": "integer",
+          "min": 0
         }
       ]
     },
     {
-      "label": "Billing email",
-      "key": "billing_email",
-      "type": "email"
+      "label": "Status",
+      "key": "status",
+      "type": "select",
+      "validators": [
+        {
+          "validate": "required"
+        }
+      ],
+      "selectOptions": [
+        {
+          "label": "Paid",
+          "value": "paid",
+          "alternateMatches": [
+            "settled",
+            "paid in full"
+          ]
+        },
+        {
+          "label": "Pending",
+          "value": "pending",
+          "alternateMatches": [
+            "open",
+            "awaiting payment"
+          ]
+        },
+        {
+          "label": "Overdue",
+          "value": "overdue",
+          "alternateMatches": [
+            "past due",
+            "late"
+          ]
+        },
+        {
+          "label": "Disputed",
+          "value": "disputed",
+          "alternateMatches": [
+            "in dispute"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Payment methods",
+      "key": "payment_methods",
+      "type": "multi-select",
+      "selectOptions": [
+        {
+          "label": "ACH",
+          "value": "ach"
+        },
+        {
+          "label": "Wire",
+          "value": "wire"
+        },
+        {
+          "label": "Card",
+          "value": "card"
+        },
+        {
+          "label": "Check",
+          "value": "check"
+        }
+      ]
+    },
+    {
+      "label": "Tax exempt",
+      "key": "tax_exempt",
+      "type": "checkbox"
     }
-  ]
+  ],
+  "computedField": {
+    "label": "Line total",
+    "key": "line_total",
+    "readOnly": true,
+    "from": [
+      "quantity",
+      "unit_price"
+    ],
+    "how": "multiply"
+  }
 }

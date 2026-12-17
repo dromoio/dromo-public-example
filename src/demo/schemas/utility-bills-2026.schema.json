@@ -1,7 +1,6 @@
 {
-  "industry": "Sustainability",
   "file": "utility-bills-2026.xlsx",
-  "importIdentifier": "Meter readings",
+  "importIdentifier": "Utility bills",
   "fields": [
     {
       "label": "Meter ID",
@@ -16,9 +15,38 @@
       ]
     },
     {
-      "label": "Usage (kWh)",
-      "key": "usage_kwh",
-      "type": "number"
+      "label": "Site",
+      "key": "site"
+    },
+    {
+      "label": "Utility",
+      "key": "utility"
+    },
+    {
+      "label": "Supplier email",
+      "key": "supplier_email",
+      "type": "email",
+      "validators": [
+        {
+          "validate": "required"
+        }
+      ]
+    },
+    {
+      "label": "Supplier phone",
+      "key": "supplier_phone",
+      "type": [
+        "phone-number",
+        {
+          "country": "US",
+          "format": "national"
+        }
+      ]
+    },
+    {
+      "label": "Site ZIP code",
+      "key": "site_zip",
+      "type": "us-zip-code"
     },
     {
       "label": "Period end",
@@ -26,28 +54,100 @@
       "type": "date"
     },
     {
-      "label": "Energy type",
-      "key": "energy_type",
-      "type": "select",
-      "selectOptions": [
+      "label": "Rate per kWh",
+      "key": "rate_per_kwh",
+      "type": [
+        "number",
+        "usd"
+      ]
+    },
+    {
+      "label": "Energy used (kWh)",
+      "key": "energy_kwh",
+      "type": [
+        "number",
         {
-          "label": "Electricity",
-          "value": "electricity"
-        },
-        {
-          "label": "Natural gas",
-          "value": "natural_gas"
-        },
-        {
-          "label": "Diesel",
-          "value": "diesel"
+          "preset": "integer",
+          "min": 0
         }
       ]
     },
     {
-      "label": "Site contact email",
-      "key": "site_contact_email",
-      "type": "email"
+      "label": "Energy source",
+      "key": "energy_source",
+      "type": "select",
+      "validators": [
+        {
+          "validate": "required"
+        }
+      ],
+      "selectOptions": [
+        {
+          "label": "Grid electricity",
+          "value": "grid_electricity",
+          "alternateMatches": [
+            "grid",
+            "electric"
+          ]
+        },
+        {
+          "label": "Natural gas",
+          "value": "natural_gas",
+          "alternateMatches": [
+            "gas",
+            "nat gas"
+          ]
+        },
+        {
+          "label": "Solar",
+          "value": "solar",
+          "alternateMatches": [
+            "pv",
+            "on-site solar"
+          ]
+        },
+        {
+          "label": "Diesel",
+          "value": "diesel",
+          "alternateMatches": [
+            "generator"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Emission scopes",
+      "key": "emission_scopes",
+      "type": "multi-select",
+      "selectOptions": [
+        {
+          "label": "Scope 1",
+          "value": "scope_1"
+        },
+        {
+          "label": "Scope 2",
+          "value": "scope_2"
+        },
+        {
+          "label": "Scope 3",
+          "value": "scope_3"
+        }
+      ]
+    },
+    {
+      "label": "Estimated read",
+      "key": "estimated_read",
+      "type": "checkbox"
     }
-  ]
+  ],
+  "computedField": {
+    "label": "Energy cost",
+    "key": "energy_cost",
+    "readOnly": true,
+    "from": [
+      "energy_kwh",
+      "rate_per_kwh"
+    ],
+    "how": "multiply"
+  }
 }

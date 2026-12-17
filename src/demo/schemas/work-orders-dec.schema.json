@@ -1,5 +1,4 @@
 {
-  "industry": "Maintenance and field service",
   "file": "work-orders-dec.xlsx",
   "importIdentifier": "Work orders",
   "fields": [
@@ -16,12 +15,38 @@
       ]
     },
     {
-      "label": "Parts cost",
-      "key": "parts_cost",
-      "type": [
-        "number",
-        "usd"
+      "label": "Asset",
+      "key": "asset"
+    },
+    {
+      "label": "Technician",
+      "key": "technician"
+    },
+    {
+      "label": "Technician email",
+      "key": "technician_email",
+      "type": "email",
+      "validators": [
+        {
+          "validate": "required"
+        }
       ]
+    },
+    {
+      "label": "Technician phone",
+      "key": "technician_phone",
+      "type": [
+        "phone-number",
+        {
+          "country": "US",
+          "format": "national"
+        }
+      ]
+    },
+    {
+      "label": "Site ZIP code",
+      "key": "site_zip",
+      "type": "us-zip-code"
     },
     {
       "label": "Due date",
@@ -29,32 +54,108 @@
       "type": "date"
     },
     {
-      "label": "Status",
-      "key": "status",
-      "type": "select",
-      "selectOptions": [
+      "label": "Hourly rate",
+      "key": "hourly_rate",
+      "type": [
+        "number",
+        "usd"
+      ]
+    },
+    {
+      "label": "Labor hours",
+      "key": "labor_hours",
+      "type": [
+        "number",
         {
-          "label": "Open",
-          "value": "open"
-        },
-        {
-          "label": "In progress",
-          "value": "in_progress"
-        },
-        {
-          "label": "On hold",
-          "value": "on_hold"
-        },
-        {
-          "label": "Done",
-          "value": "done"
+          "preset": "integer",
+          "min": 0
         }
       ]
     },
     {
-      "label": "Assignee email",
-      "key": "assignee_email",
-      "type": "email"
+      "label": "Status",
+      "key": "status",
+      "type": "select",
+      "validators": [
+        {
+          "validate": "required"
+        }
+      ],
+      "selectOptions": [
+        {
+          "label": "Open",
+          "value": "open",
+          "alternateMatches": [
+            "new",
+            "opened"
+          ]
+        },
+        {
+          "label": "In progress",
+          "value": "in_progress",
+          "alternateMatches": [
+            "wip",
+            "working"
+          ]
+        },
+        {
+          "label": "On hold",
+          "value": "on_hold",
+          "alternateMatches": [
+            "waiting on parts"
+          ]
+        },
+        {
+          "label": "Done",
+          "value": "done",
+          "alternateMatches": [
+            "complete",
+            "closed"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Work type",
+      "key": "work_type",
+      "type": "multi-select",
+      "selectOptions": [
+        {
+          "label": "Preventive",
+          "value": "preventive"
+        },
+        {
+          "label": "Corrective",
+          "value": "corrective"
+        },
+        {
+          "label": "Inspection",
+          "value": "inspection"
+        },
+        {
+          "label": "Safety",
+          "value": "safety"
+        },
+        {
+          "label": "Warranty",
+          "value": "warranty"
+        }
+      ]
+    },
+    {
+      "label": "Needs shutdown",
+      "key": "needs_shutdown",
+      "type": "checkbox"
     }
-  ]
+  ],
+  "computedField": {
+    "label": "Labor cost",
+    "key": "labor_cost",
+    "readOnly": true,
+    "from": [
+      "labor_hours",
+      "hourly_rate"
+    ],
+    "how": "multiply"
+  }
 }

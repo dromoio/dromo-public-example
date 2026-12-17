@@ -1,5 +1,4 @@
 {
-  "industry": "Insurance and benefits",
   "file": "policy-export.csv",
   "importIdentifier": "Policies",
   "fields": [
@@ -16,6 +15,45 @@
       ]
     },
     {
+      "label": "Holder first name",
+      "key": "holder_first_name"
+    },
+    {
+      "label": "Holder last name",
+      "key": "holder_last_name"
+    },
+    {
+      "label": "Holder email",
+      "key": "holder_email",
+      "type": "email",
+      "validators": [
+        {
+          "validate": "required"
+        }
+      ]
+    },
+    {
+      "label": "Holder phone",
+      "key": "holder_phone",
+      "type": [
+        "phone-number",
+        {
+          "country": "US",
+          "format": "national"
+        }
+      ]
+    },
+    {
+      "label": "ZIP code",
+      "key": "zip_code",
+      "type": "us-zip-code"
+    },
+    {
+      "label": "Effective date",
+      "key": "effective_date",
+      "type": "date"
+    },
+    {
       "label": "Annual premium",
       "key": "annual_premium",
       "type": [
@@ -24,33 +62,101 @@
       ]
     },
     {
-      "label": "Effective date",
-      "key": "effective_date",
-      "type": "date"
+      "label": "Dependents",
+      "key": "dependents",
+      "type": [
+        "number",
+        {
+          "preset": "integer",
+          "min": 0
+        }
+      ]
     },
     {
       "label": "Policy status",
       "key": "policy_status",
       "type": "select",
+      "validators": [
+        {
+          "validate": "required"
+        }
+      ],
       "selectOptions": [
         {
           "label": "Active",
-          "value": "active"
+          "value": "active",
+          "alternateMatches": [
+            "in force",
+            "current"
+          ]
         },
         {
           "label": "Pending",
-          "value": "pending"
+          "value": "pending",
+          "alternateMatches": [
+            "in underwriting",
+            "quoted"
+          ]
         },
         {
           "label": "Lapsed",
-          "value": "lapsed"
+          "value": "lapsed",
+          "alternateMatches": [
+            "expired",
+            "unpaid"
+          ]
+        },
+        {
+          "label": "Cancelled",
+          "value": "cancelled",
+          "alternateMatches": [
+            "canceled",
+            "terminated"
+          ]
         }
       ]
     },
     {
-      "label": "Policyholder email",
-      "key": "policyholder_email",
-      "type": "email"
+      "label": "Coverages",
+      "key": "coverages",
+      "type": "multi-select",
+      "selectOptions": [
+        {
+          "label": "Medical",
+          "value": "medical"
+        },
+        {
+          "label": "Dental",
+          "value": "dental"
+        },
+        {
+          "label": "Vision",
+          "value": "vision"
+        },
+        {
+          "label": "Life",
+          "value": "life"
+        },
+        {
+          "label": "Disability",
+          "value": "disability"
+        }
+      ]
+    },
+    {
+      "label": "Auto-renew",
+      "key": "auto_renew",
+      "type": "checkbox"
     }
-  ]
+  ],
+  "computedField": {
+    "label": "Holder name",
+    "key": "holder_name",
+    "readOnly": true,
+    "from": [
+      "holder_first_name",
+      "holder_last_name"
+    ],
+    "how": "join with a space"
+  }
 }

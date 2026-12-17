@@ -1,5 +1,4 @@
 {
-  "industry": "HR, payroll and benefits",
   "file": "employees-hris.xlsx",
   "importIdentifier": "Employees",
   "fields": [
@@ -16,6 +15,45 @@
       ]
     },
     {
+      "label": "First name",
+      "key": "first_name"
+    },
+    {
+      "label": "Last name",
+      "key": "last_name"
+    },
+    {
+      "label": "Work email",
+      "key": "work_email",
+      "type": "email",
+      "validators": [
+        {
+          "validate": "required"
+        }
+      ]
+    },
+    {
+      "label": "Mobile phone",
+      "key": "mobile_phone",
+      "type": [
+        "phone-number",
+        {
+          "country": "US",
+          "format": "national"
+        }
+      ]
+    },
+    {
+      "label": "Home ZIP code",
+      "key": "home_zip",
+      "type": "us-zip-code"
+    },
+    {
+      "label": "Start date",
+      "key": "start_date",
+      "type": "date"
+    },
+    {
       "label": "Annual salary",
       "key": "annual_salary",
       "type": [
@@ -24,33 +62,100 @@
       ]
     },
     {
-      "label": "Start date",
-      "key": "start_date",
-      "type": "date"
+      "label": "PTO days",
+      "key": "pto_days",
+      "type": [
+        "number",
+        {
+          "preset": "integer",
+          "min": 0
+        }
+      ]
     },
     {
       "label": "Employment type",
       "key": "employment_type",
       "type": "select",
+      "validators": [
+        {
+          "validate": "required"
+        }
+      ],
       "selectOptions": [
         {
           "label": "Full-time",
-          "value": "full_time"
+          "value": "full_time",
+          "alternateMatches": [
+            "ft",
+            "fulltime"
+          ]
         },
         {
           "label": "Part-time",
-          "value": "part_time"
+          "value": "part_time",
+          "alternateMatches": [
+            "pt",
+            "parttime"
+          ]
         },
         {
           "label": "Contractor",
-          "value": "contractor"
+          "value": "contractor",
+          "alternateMatches": [
+            "1099",
+            "contract"
+          ]
+        },
+        {
+          "label": "Intern",
+          "value": "intern",
+          "alternateMatches": [
+            "internship"
+          ]
         }
       ]
     },
     {
-      "label": "Work email",
-      "key": "work_email",
-      "type": "email"
+      "label": "Benefits",
+      "key": "benefits",
+      "type": "multi-select",
+      "selectOptions": [
+        {
+          "label": "Medical",
+          "value": "medical"
+        },
+        {
+          "label": "Dental",
+          "value": "dental"
+        },
+        {
+          "label": "Vision",
+          "value": "vision"
+        },
+        {
+          "label": "401k",
+          "value": "401k"
+        },
+        {
+          "label": "HSA",
+          "value": "hsa"
+        }
+      ]
+    },
+    {
+      "label": "Remote",
+      "key": "remote",
+      "type": "checkbox"
     }
-  ]
+  ],
+  "computedField": {
+    "label": "Full name",
+    "key": "full_name",
+    "readOnly": true,
+    "from": [
+      "first_name",
+      "last_name"
+    ],
+    "how": "join with a space"
+  }
 }

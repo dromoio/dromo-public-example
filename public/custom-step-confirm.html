@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Confirm</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; padding: 32px 24px; color: #0B1220; background: #fff; }
+    h2 { margin: 0 0 8px; font-size: 18px; }
+    p { margin: 0 0 20px; color: #4B5563; font-size: 14px; line-height: 1.5; max-width: 560px; }
+    .row { display: flex; gap: 10px; }
+    button { font: inherit; font-size: 14px; padding: 9px 18px; border-radius: 6px; border: 1px solid #D1D5DB; background: #fff; color: #0B1220; cursor: pointer; }
+    button.go { background: #0F766E; border-color: #0F766E; color: #fff; }
+  </style>
+</head>
+<body>
+  <h2>One more step from your app</h2>
+  <p>This page is your own. Dromo shows it inside the importer after values are matched, so you can ask anything your product needs before the review. Nothing here leaves the browser.</p>
+  <div class="row">
+    <button type="button" id="back">Back</button>
+    <button type="button" id="next" class="go">Continue</button>
+  </div>
+  <script>
+    document.getElementById("back").addEventListener("click", function () {
+      window.parent.postMessage({ type: "DROMO_BACK" }, "*");
+    });
+    document.getElementById("next").addEventListener("click", function () {
+      window.parent.postMessage({ type: "DROMO_NEXT" }, "*");
+    });
+  </script>
+</body>
+</html>
