@@ -1,103 +1,102 @@
 Policy export (admin system),,,,,,,,,,,,
-,,,,,,,,,,,,
 Policy No,First,Last,E-mail,Phone,ZIP,Effective,Premium,Dependents,Status,Coverage,Auto-renew,Agent notes
-POL-1041,Dmitri,Jansen,djansen0@harborfreight.co,(702) 303-1146,35398-4864,07/18/2026,"$5,000.00",3,cancelled,,No,check w/ ops
-POL-1048,Sofia,Sato,ssato1@northwind.io,617-740-1367,94405,09/25/2026,5150,1,canceled,"disability,medical",Y,priority
-POL-1055,Marcus,Novak,mnovak2@ fieldstone.com,206.398.5786,10452,04/10/2027,TBD,1,CANCELLED,life,TRUE,
-POL-1048,Carmen,Sato,csato3@harborfreight.co,(702) 914-7457,40118,02/25/2027,$1550,6.0,Pending,"LIFE,DISABILITY",yes,
-POL-1069,Hugo,Mbeki,hmbeki4@kestrel.dev,4158037098,3483,10/08/2026,7150.00,3,unpaid,"disability,vision",1,check w/ ops
+POL-1041,Dmitri,Jansen,djansen0@harborfreight.co,(702) 303-1146,35398-4864,2026-07-18,"$5,000.00",3,cancelled,,No,check w/ ops
+POL-1048,Sofia,Sato,ssato1@northwind.io,617-740-1367,94405,2026-09-25,5150,1,canceled,"disability,medical",Y,priority
+POL-1055,Marcus,Novak,mnovak2@ fieldstone.com,206.398.5786,10452,2027-04-10,TBD,1,CANCELLED,life,TRUE,
+POL-1048,Carmen,Sato,csato3@harborfreight.co,(702) 914-7457,40118,2027-02-25,$1550,6.0,Pending,"LIFE,DISABILITY",yes,
+POL-1069,Hugo,Mbeki,hmbeki4@kestrel.dev,4158037098,3483,2026-10-08,7150.00,3,unpaid,"disability,vision",1,check w/ ops
 POL-1076,Samir,Rahman,srahman5@lumenyoga.co,(303) 626-5069,77255,2027-02-04,"$ 9,400",1,LAPSED,"dental,vision",true,
-POL-1083,Elena,Lund,elund6@kestrel.dev,303-357-5558,71365,08/15/2026,"$2,550.00",3,active,dental,No,check w/ ops
-POL-1090,Lena,Lund,llund7@kestrel.dev,512.445.8027,9383,01/08/2027,4500,4.0,canceled,,Y,
-POL-1097,Tobias,Kaplan,tkaplan8@northwind.io,(206) 993-3317x99,18443,04/08/2027,"9,250",4,PENDING,"medical,disability",FALSE,priority
-POL-1104,Tessa,Pryce,tpryce9@brightline.org,(3032) 958-6317,11613,21 Aug 2026,$6400,1,Cancelled,,no,
-POL-1111,Ruth,Marsh,rmarsh10@northwind.io,(702) 638-7784,95310,03/09/2027,2250.00,0,quoted,"life,disability",1,
-POL-1118,Leila,Lund,llund11@lumenyoga.co,702-765-2150,48740,04/19/2027,"$ 1,550",6.0,lapsed,"medical,dental",true,priority
-POL-1125,Diego,Zamora,dzamora12@kestrel.dev,(415) 678-895,52127,09/12/2026,"$6,300.00",5,lapsed,vision,No,priority
-POL-1132,Hugo,Novak,hnovak13@juniperhq.com,(303) 631-6124,49575,12/09/2026,5650,0,,life,Y,
-POL-1139,Omar,Varga,ovarga14@juniperhq.com,2066472205,2343,11/25/2026,"8,600",1,PENDING,"dental,vision",FALSE,
-POL-1146,Felix,Vance,fvance15@fieldstone.com,(512) 670-4576,75601,02/23/2027,$9300,6.0,Cancelled,"disability,vision",yes,
+POL-1083,Elena,Lund,elund6@kestrel.dev,303-357-5558,71365,2026-08-15,"$2,550.00",3,active,dental,No,check w/ ops
+POL-1090,Lena,Lund,llund7@kestrel.dev,512.445.8027,9383,2027-01-08,4500,4.0,canceled,,Y,
+POL-1097,Tobias,Kaplan,tkaplan8@northwind.io,(206) 993-3317x99,18443,2027-04-08,"9,250",4,PENDING,"medical,disability",FALSE,priority
+POL-1104,Tessa,Pryce,tpryce9@brightline.org,(3032) 958-6317,11613,2026-08-21,$6400,1,Cancelled,,no,
+POL-1111,Ruth,Marsh,rmarsh10@northwind.io,(702) 638-7784,95310,2027-03-09,2250.00,0,quoted,"life,disability",1,
+POL-1118,Leila,Lund,llund11@lumenyoga.co,702-765-2150,48740,2027-04-19,"$ 1,550",6.0,lapsed,"medical,dental",true,priority
+POL-1125,Diego,Zamora,dzamora12@kestrel.dev,(415) 678-895,52127,2026-09-12,"$6,300.00",5,lapsed,vision,No,priority
+POL-1132,Hugo,Novak,hnovak13@juniperhq.com,(303) 631-6124,49575,2026-12-09,5650,0,,life,Y,
+POL-1139,Omar,Varga,ovarga14@juniperhq.com,2066472205,2343,2026-11-25,"8,600",1,PENDING,"dental,vision",FALSE,
+POL-1146,Felix,Vance,fvance15@fieldstone.com,(512) 670-4576,75601,2027-02-23,$9300,6.0,Cancelled,"disability,vision",yes,
 POL-1153,Priya,Coelho,pcoelho16@lumenyoga.co.,702-630-1059,46956,2026-07-31,8400.00,2,unpaid,,1,
-POL-1160,Samir,Coelho,scoelho17@harborfreight.co,206.849.8532,45672,04/18/2027,"$ 4,700",3,cancelled,"LIFE,dnetal",true,
-POL-1167,Maya,Kaplan,mkaplan18@kestrel.dev,(303) 919-5935,26374,08/25/2026,"$7,850.00",5,lapsed,,Yes,call back
-POL-1174,Noor,Soto,nsoto19@altura.mx,7022484745,10046,08/24/2026,8350,3.0,in force,"medical,disability",Y,check w/ ops
-POL-1181,Diego,Ueda,dueda20@juniperhq.com,(415) 635-3542,52279,3 Jan 2027,"2,250",6,,disability,FALSE,call back
+POL-1160,Samir,Coelho,scoelho17@harborfreight.co,206.849.8532,45672,2027-04-18,"$ 4,700",3,cancelled,"LIFE,dnetal",true,
+POL-1167,Maya,Kaplan,mkaplan18@kestrel.dev,(303) 919-5935,26374,2026-08-25,"$7,850.00",5,lapsed,,Yes,call back
+POL-1174,Noor,Soto,nsoto19@altura.mx,7022484745,10046,2026-08-24,8350,3.0,in force,"medical,disability",Y,check w/ ops
+POL-1181,Diego,Ueda,dueda20@juniperhq.com,(415) 635-3542,52279,2027-01-03,"2,250",6,,disability,FALSE,call back
 POL-1188,Vera,Vance,vvance21@fieldstone.com,512-956-4386,91137,TBD,$500,5,Active,"dental,life",yes,per Dana
-POL-1195,Vera,Lund,vlund22@harborfreight.co,617.961.7482,9017,11/15/2026,1400.00,6,unpaid,medical,1,per Dana
-POL-1202,Nadia,Reyes,nreyes23@altura.mx,(303) 772-7109,35778,10/09/2026,"$ 7,650",1.0,pending,"vision,dental",,per Dana
-POL-1209,Greta,Quint,gquint24@altura.mx,2068898291,53625,11/30/2026,"$8,800.00",3,cancelled,"VISION,life",Yes,
-POL-1216,Ruth,Rossi,rrossi25@juniperhq.com,(303) 470-2848,49604,01/08/2027,5900,0,in force,,N,check w/ ops
-POL-1223,Noor,Coelho,ncoelho26@northwind.io,512-973-9907,14707,07/23/2026,"5,500",5,LAPSED,"medical,dental,vision",FALSE,priority
+POL-1195,Vera,Lund,vlund22@harborfreight.co,617.961.7482,9017,2026-11-15,1400.00,6,unpaid,medical,1,per Dana
+POL-1202,Nadia,Reyes,nreyes23@altura.mx,(303) 772-7109,35778,2026-10-09,"$ 7,650",1.0,pending,"vision,dental",,per Dana
+POL-1209,Greta,Quint,gquint24@altura.mx,2068898291,53625,2026-11-30,"$8,800.00",3,cancelled,"VISION,life",Yes,
+POL-1216,Ruth,Rossi,rrossi25@juniperhq.com,(303) 470-2848,49604,2027-01-08,5900,0,in force,,N,check w/ ops
+POL-1223,Noor,Coelho,ncoelho26@northwind.io,512-973-9907,14707,2026-07-23,"5,500",5,LAPSED,"medical,dental,vision",FALSE,priority
 POL-1230,Maya,Rahman,mrahman27@kestrel.dev,415.854.2291,55684,2027-04-07,$7000,3.0,Cancelled,,yes,priority
-POL-1237,Oscar,Larsen,olarsen28@harborfreight.co,(512) 425-9785,54553,04/24/2027,9000.00,0,unpaid,"medical,vision",0,
-POL-1244,Bianca,Reyes,breyes29@altura.mx,7024778662,15457,08/19/2026,"$ 7,800",5,lpased,dental,true,per Dana
-POL-1251,Samir,Petrov,spetrov30@brightline.org,(617) 541-2388,72672-7360,04/25/2027,"$6,000.00",2,lapsed,"life,disability",Yes,priority
-POL-1258,Marcus,Rahman,mrahman31@harborfreight.co,512-857-6442,56820,20 Oct 2026,8500,4.0,canceled,"VISION,MEDICAL",N,see email
-POL-1265,Samir,Rossi,srossi32@lumenyoga.co,512.403.9167,83984,10/29/2026,"6,750",3,LAPSED,"disability,medical",TRUE,see email
-POL-1272,Ivan,Shah,ishah33@kestrel.dev,(617) 907-8134,88774,07/17/2026,$3700,n/a,Pending,medical,yes,check w/ ops
-POL-1279,Dmitri,Sato,dsato34@harborfreight.co,7022828704,9822,02/22/2027,8150.00,1,unpaid,"medical,dental",1,
-POL-1286,Mateo,Nguyen,mnguyen35@harborfreight.co,(303) 407-8341,79512,12/23/2026,"$ 7,400",0.0,laapsed,"vision,disability",true,per Dana
-POL-1293,Hugo,Kaplan,hkaplan36@juniperhq.com,702-922-2390,15431,07/10/2026,"$5,000.00",6,lapsed,,No,per Dana
-POL-1300,Chloe,Fischer,cfischer37@brightline.org,702.466.3833,93563,12/15/2026,9550,5,expired,life,N,check w/ ops
+POL-1237,Oscar,Larsen,olarsen28@harborfreight.co,(512) 425-9785,54553,2027-04-24,9000.00,0,unpaid,"medical,vision",0,
+POL-1244,Bianca,Reyes,breyes29@altura.mx,7024778662,15457,2026-08-19,"$ 7,800",5,lpased,dental,true,per Dana
+POL-1251,Samir,Petrov,spetrov30@brightline.org,(617) 541-2388,72672-7360,2027-04-25,"$6,000.00",2,lapsed,"life,disability",Yes,priority
+POL-1258,Marcus,Rahman,mrahman31@harborfreight.co,512-857-6442,56820,2026-10-20,8500,4.0,canceled,"VISION,MEDICAL",N,see email
+POL-1265,Samir,Rossi,srossi32@lumenyoga.co,512.403.9167,83984,2026-10-29,"6,750",3,LAPSED,"disability,medical",TRUE,see email
+POL-1272,Ivan,Shah,ishah33@kestrel.dev,(617) 907-8134,88774,2026-07-17,$3700,n/a,Pending,medical,yes,check w/ ops
+POL-1279,Dmitri,Sato,dsato34@harborfreight.co,7022828704,9822,2027-02-22,8150.00,1,unpaid,"medical,dental",1,
+POL-1286,Mateo,Nguyen,mnguyen35@harborfreight.co,(303) 407-8341,79512,2026-12-23,"$ 7,400",0.0,laapsed,"vision,disability",true,per Dana
+POL-1293,Hugo,Kaplan,hkaplan36@juniperhq.com,702-922-2390,15431,2026-07-10,"$5,000.00",6,lapsed,,No,per Dana
+POL-1300,Chloe,Fischer,cfischer37@brightline.org,702.466.3833,93563,2026-12-15,9550,5,expired,life,N,check w/ ops
 POL-1307,Sofia,Hale,shale38@altura.mx,(303) 989-6800,15806,2027-03-04,"2,650",3,CANCELLED,diasbility,TRUE,check w/ ops
-POL-1314,Aiko,Varga,avarga39@altura.mx,2066353604,85337,04/20/2027,$6800,3.0,Cancelled,"vision,medical",yes,per Dana
-POL-1321,Sofia,Jansen,sjansen40@fieldstone.com,(702) 224-4270,69840,07/30/2026,6100.00,4,unpaid,"life,vision,dental",0,call back
-POL-1328,Tessa,Reyes,treyes41@altura.mx,415-651-9052,17935,04/16/2027,"$ 3,400",4,cancelled,"medical,disability",,see email
-POL-1335,Oscar,Tanaka,otanaka42@harborfreight.co,415.268.1339,91642,28 Jan 2027,"$2,750.00",5,active,,No,per Dana
-POL-1342,Aiko,Tanaka,atanaka43@altura.mx,(702) 666-6922,30412,04/10/2027,7900,5.0,canceled,"life,vision",Y,per Dana
-POL-1349,Tessa,Thorne,t[thorne44@fieldstone.com,7024122812,47352,12/12/2026,"3,300",1,PENDING,medical,TRUE,see email
-POL-1356,Paloma,Soto,psoto45@northwind.io,(303) 364-9352,3664,04/05/2027,$8200,2,Active,,no,
-POL-1363,Marcus,Zamora,mzamora46@harborfreight.co,617-809-2496,18035,04/08/2027,6400.00,3,unpaid,"disability,vision,dental",0,per Dana
-POL-1370,Felix,Coelho,fcoelho47@kestrel.dev,617.711.4743,31391,12/13/2026,"$ 3,900",5.0,LAPSED,"medical,disability,vision",,check w/ ops
-POL-1377,Greta,Castillo,gcastillo48@fieldstone.com,(512) 345-3732,80576,03/10/2027,"$2,750.00",1,active,,No,
+POL-1314,Aiko,Varga,avarga39@altura.mx,2066353604,85337,2027-04-20,$6800,3.0,Cancelled,"vision,medical",yes,per Dana
+POL-1321,Sofia,Jansen,sjansen40@fieldstone.com,(702) 224-4270,69840,2026-07-30,6100.00,4,unpaid,"life,vision,dental",0,call back
+POL-1328,Tessa,Reyes,treyes41@altura.mx,415-651-9052,17935,2027-04-16,"$ 3,400",4,cancelled,"medical,disability",,see email
+POL-1335,Oscar,Tanaka,otanaka42@harborfreight.co,415.268.1339,91642,2027-01-28,"$2,750.00",5,active,,No,per Dana
+POL-1342,Aiko,Tanaka,atanaka43@altura.mx,(702) 666-6922,30412,2027-04-10,7900,5.0,canceled,"life,vision",Y,per Dana
+POL-1349,Tessa,Thorne,t[thorne44@fieldstone.com,7024122812,47352,2026-12-12,"3,300",1,PENDING,medical,TRUE,see email
+POL-1356,Paloma,Soto,psoto45@northwind.io,(303) 364-9352,3664,2027-04-05,$8200,2,Active,,no,
+POL-1363,Marcus,Zamora,mzamora46@harborfreight.co,617-809-2496,18035,2027-04-08,6400.00,3,unpaid,"disability,vision,dental",0,per Dana
+POL-1370,Felix,Coelho,fcoelho47@kestrel.dev,617.711.4743,31391,2026-12-13,"$ 3,900",5.0,LAPSED,"medical,disability,vision",,check w/ ops
+POL-1377,Greta,Castillo,gcastillo48@fieldstone.com,(512) 345-3732,80576,2027-03-10,"$2,750.00",1,active,,No,
 POL-1384,Lena,Thorne,lthorne49@northwind.io,2068849888,72851,2026-10-02,7950,3,in force,"medical,disability",N,priority
-POL-1391,Aiko,Ibarra,aibarra50@lumenyoga.co,(702) 673-9898,32637,01/10/2027,"3,650",4,ACTIVE,disability,TRUE,check w/ ops
-POL-1398,Chloe,Zamora,czamora51@harborfreight.co,206-347-9297,66229,05/26/2027,$3500,4.0,Lapsed,"life,dental",no,priority
-POL-1405,Ana,Nguyen,anguyen52@northwind.io,617.686.6532,8348,03/01/2027,750.00,1,unpaid,"disaiblity,VISION",0,
-POL-1412,Jon,Shah,jshah53@northwind.io,(512) 719-5466,73818,17 Apr 2027,"$ 6,550",2,caneclled,life,true,
-POL-1419,Lena,Almeida,lalmeida54@fieldstone.com,7025173562,43672,07/15/2026,$500.00,6,cancelled,,No,priority
-POL-1426,Victor,Ueda,vueda55@juniperhq.com,(702) 478-7634,81523,03/11/2027,TBD,1.0,in underwriting,,N,
-POL-1433,Tessa,Quint,tquint56@harborfreight.co,702-930-6777,19543,02/14/2027,"7,550",1,PENDING,life,TRUE,priority
-POL-1440,Tobias,Larsen,tlarsen57@brightline.org,617.419.6571,35357,01/26/2027,$6050,2,Pending,"disability,life",no,
-POL-1447,Victor,Coelho,vcoelho58@altura.mx,(702) 960-9101,49942-3176,09/13/2026,4900.00,2,quoted,dental,0,
-POL-1454,Hugo,Fischer,hfischer59@juniperhq.com,7027528439,7987,02/04/2027,"$ 6,050",2.0,canceleld,meidcal,true,check w/ ops
+POL-1391,Aiko,Ibarra,aibarra50@lumenyoga.co,(702) 673-9898,32637,2027-01-10,"3,650",4,ACTIVE,disability,TRUE,check w/ ops
+POL-1398,Chloe,Zamora,czamora51@harborfreight.co,206-347-9297,66229,2027-05-26,$3500,4.0,Lapsed,"life,dental",no,priority
+POL-1405,Ana,Nguyen,anguyen52@northwind.io,617.686.6532,8348,2027-03-01,750.00,1,unpaid,"disaiblity,VISION",0,
+POL-1412,Jon,Shah,jshah53@northwind.io,(512) 719-5466,73818,2027-04-17,"$ 6,550",2,caneclled,life,true,
+POL-1419,Lena,Almeida,lalmeida54@fieldstone.com,7025173562,43672,2026-07-15,$500.00,6,cancelled,,No,priority
+POL-1426,Victor,Ueda,vueda55@juniperhq.com,(702) 478-7634,81523,2027-03-11,TBD,1.0,in underwriting,,N,
+POL-1433,Tessa,Quint,tquint56@harborfreight.co,702-930-6777,19543,2027-02-14,"7,550",1,PENDING,life,TRUE,priority
+POL-1440,Tobias,Larsen,tlarsen57@brightline.org,617.419.6571,35357,2027-01-26,$6050,2,Pending,"disability,life",no,
+POL-1447,Victor,Coelho,vcoelho58@altura.mx,(702) 960-9101,49942-3176,2026-09-13,4900.00,2,quoted,dental,0,
+POL-1454,Hugo,Fischer,hfischer59@juniperhq.com,7027528439,7987,2027-02-04,"$ 6,050",2.0,canceleld,meidcal,true,check w/ ops
 POL-1321,Yara,Mbeki,ymbeki60@northwind.io,(303) 318-4906,76471,2026-11-05,"$8,850.00",3,cancelled,"life,medical",Yes,
-POL-1468,Tessa,Navarro,tnavarro61@juniperhq.com,617-359-3715,23938,12/06/2026,5700,4,expired,"disability,vision",N,call back
-POL-1475,Ana,Okafor,aokafor62@juniperhq.com,206.616.3203,82300,04/27/2027,"7,750",3,PENDING,dental,TRUE,check w/ ops
-POL-1482,Tessa,Lund,tlund63@northwind.io,(512) 995-4878,11264,10/03/2026,$9250,5.0,Pending,,yes,
-POL-1489,Greta,Ueda,gueda64@fieldstone.com,7027221199,90394,25 Jul 2026,5050.00,0,quoted,dental,1,see email
-POL-1496,Vera,Novak,vnovak65@harborfreight.co,(303) 208-7509,34531,10/22/2026,"$ 7,900",3,cancelled,"disability,medical",,
-POL-1503,Tomas,Novak,tnovak66@fieldstone.com,206-912-9691,3706,10/16/2026,"$7,900.00",5,lapsed,"medicaal,disability,life",Yes,see email
-POL-1510,Hugo,Osei,hosei67@altura.mx..,617.689.5313,94839,02/14/2027,8850,3.0,canceled,life,N,per Dana
-POL-1517,Leila,Hale,lhale68@altura.mx,(206) 516-9763,40536,01/07/2027,"7,400",0,ACTIVE,,FALSE,priority
-POL-1524,Jasper,Kaplan,jkaplan69@kestrel.dev,5127073706,32586,04/24/2027,$2450,3,Pending,"medical,vision",yes,priority
-POL-1531,Tomas,Rahman,trahman70@harborfreight.co,(512) 705-6154,44697,12/08/2026,7350.00,-4,terminated,vision,1,see email
+POL-1468,Tessa,Navarro,tnavarro61@juniperhq.com,617-359-3715,23938,2026-12-06,5700,4,expired,"disability,vision",N,call back
+POL-1475,Ana,Okafor,aokafor62@juniperhq.com,206.616.3203,82300,2027-04-27,"7,750",3,PENDING,dental,TRUE,check w/ ops
+POL-1482,Tessa,Lund,tlund63@northwind.io,(512) 995-4878,11264,2026-10-03,$9250,5.0,Pending,,yes,
+POL-1489,Greta,Ueda,gueda64@fieldstone.com,7027221199,90394,2026-07-25,5050.00,0,quoted,dental,1,see email
+POL-1496,Vera,Novak,vnovak65@harborfreight.co,(303) 208-7509,34531,2026-10-22,"$ 7,900",3,cancelled,"disability,medical",,
+POL-1503,Tomas,Novak,tnovak66@fieldstone.com,206-912-9691,3706,2026-10-16,"$7,900.00",5,lapsed,"medicaal,disability,life",Yes,see email
+POL-1510,Hugo,Osei,hosei67@altura.mx..,617.689.5313,94839,2027-02-14,8850,3.0,canceled,life,N,per Dana
+POL-1517,Leila,Hale,lhale68@altura.mx,(206) 516-9763,40536,2027-01-07,"7,400",0,ACTIVE,,FALSE,priority
+POL-1524,Jasper,Kaplan,jkaplan69@kestrel.dev,5127073706,32586,2027-04-24,$2450,3,Pending,"medical,vision",yes,priority
+POL-1531,Tomas,Rahman,trahman70@harborfreight.co,(512) 705-6154,44697,2026-12-08,7350.00,-4,terminated,vision,1,see email
 POL-1538,Jasper,Fischer,jfischer71@lumenyoga.co,415-839-7722,26480,2027-05-20,"$ 1,850",6.0,PENDING,medical,true,call back
-POL-1545,Vera,Vance,vvance72@juniperhq.com,617.993.2333,8474,01/06/2027,"$6,550.00",0,pending,,No,per Dana
-POL-1552,Ivan,Moreau,imoreau73@kestrel.dev,(512) 312-1655,31624,12/14/2026,9050,5,expired,"LIFE,disabilitty",N,
-POL-1559,Rafael,Reyes,rreyes74@altura.mx,6172778561,84880,10/11/2026,"5,750",4,LAPSED,"medical,dental,disability",FALSE,
-POL-1566,Felix,Ueda,fueda75@juniperhq.com,(303) 963-8016,59392,6 Aug 2026,$8600,3.0,Active,"life,vision,medical",no,priority
-POL-1573,Mateo,Lindqvist,mlindqvist76@altura.mx,206-828-2636,21069,01/06/2027,9400.00,2,terminated,"disability,life",1,
-,Kwame,Shah,kshah77@northwind.io,512.465.5401,12355,02/28/2027,"$ 2,750",5,pendding,"medical,disability,dental",true,
-POL-1587,Tessa,Ortiz,tortiz78@brightline.org,(512) 562-4968,17421,05/13/2027,"$5,600.00",1,cancelled,"vision,life",No,
-POL-1594,Kwame,Lindqvist,klindqvist79@lumenyoga.co,6173948542,57091,09/12/2026,5800,0.0,expired,medical,N,call back
-POL-1601,Sofia,Zamora,szamora80@fieldstone.com,(303) 378-9509,79666,08/08/2026,"2,400",5,ACTIVE,"viision,DISABILITY,liife",FALSE,call back
-POL-1608,Hugo,Marsh,hmarsh81@kestrel.dev,303-378-4188,32452,09/09/2026,$5750,6,Active,,yes,
+POL-1545,Vera,Vance,vvance72@juniperhq.com,617.993.2333,8474,2027-01-06,"$6,550.00",0,pending,,No,per Dana
+POL-1552,Ivan,Moreau,imoreau73@kestrel.dev,(512) 312-1655,31624,2026-12-14,9050,5,expired,"LIFE,disabilitty",N,
+POL-1559,Rafael,Reyes,rreyes74@altura.mx,6172778561,84880,2026-10-11,"5,750",4,LAPSED,"medical,dental,disability",FALSE,
+POL-1566,Felix,Ueda,fueda75@juniperhq.com,(303) 963-8016,59392,2026-08-06,$8600,3.0,Active,"life,vision,medical",no,priority
+POL-1573,Mateo,Lindqvist,mlindqvist76@altura.mx,206-828-2636,21069,2027-01-06,9400.00,2,terminated,"disability,life",1,
+,Kwame,Shah,kshah77@northwind.io,512.465.5401,12355,2027-02-28,"$ 2,750",5,pendding,"medical,disability,dental",true,
+POL-1587,Tessa,Ortiz,tortiz78@brightline.org,(512) 562-4968,17421,2027-05-13,"$5,600.00",1,cancelled,"vision,life",No,
+POL-1594,Kwame,Lindqvist,klindqvist79@lumenyoga.co,6173948542,57091,2026-09-12,5800,0.0,expired,medical,N,call back
+POL-1601,Sofia,Zamora,szamora80@fieldstone.com,(303) 378-9509,79666,2026-08-08,"2,400",5,ACTIVE,"viision,DISABILITY,liife",FALSE,call back
+POL-1608,Hugo,Marsh,hmarsh81@kestrel.dev,303-378-4188,32452,2026-09-09,$5750,6,Active,,yes,
 POL-1615,Kwame,Rossi,krossi82@harborfreight.co,512.877.1135,18160,2026-09-08,1250.00,5,terminated,"medical,dental,life",1,check w/ ops
-POL-1622,Maya,Moreau,mmoreau83@harborfreight.co,(415) 694-7410,73947,09/01/2026,"$ 6,950",2.0,pendnig,"life,disability",,
-POL-1629,Emil,Zamora,ezamora84@lumenyoga.co,7026064135,6378,08/23/2026,"$7,250.00",2,cancelled,"life,dental,medical",Yes,call back
-POL-1636,Jasper,Hale,jhale85@northwind.io,(303) 270-5764,16170,07/05/2026,900,4,canceled,"medical,dental",N,per Dana
-POL-1643,Priya,Petrov,ppetrov86@altura.mx,303-771-9429,85931,19 Dec 2026,"7,450",2,ACTIVE,,FALSE,
-POL-1650,Paloma,Lund,plund87@juniperhq.com,702.696.9776,889628,03/27/2027,$8500,4.0,Pending,"disability,LIFE",no,priority
-POL-1657,Hugo,Reyes,hreyes88@lumenyoga.co,(702) 650-9435,66066,11/03/2026,6200.00,6,terminated,"dental,vision",0,priority
-POL-1664,Carmen,Kovac,ckovac89@lumenyoga.co,3032257415,33695,12/19/2026,"$ 8,750",2,CANCELLED,"medical,vision",,priority
-POL-1671,Aiko,Wolfe,awolfe90@brightline.org,(512) 580-4839,83419,11/26/2026,"$8,250.00",1,lapsed,,Yes,priority
-POL-1678,Oscar,Osei,oosei91@kestrel.dev,702-911-9782,39797,12/22/2026,6850,2.0,in underwriting,disability,Y,check w/ ops
-POL-1685,Ruth,Lund,rlund92@altura.mx,702.223.4179,28546,07/13/2026,"3,950",6,CANCELLED,"dental,vision",FALSE,check w/ ops
+POL-1622,Maya,Moreau,mmoreau83@harborfreight.co,(415) 694-7410,73947,2026-09-01,"$ 6,950",2.0,pendnig,"life,disability",,
+POL-1629,Emil,Zamora,ezamora84@lumenyoga.co,7026064135,6378,2026-08-23,"$7,250.00",2,cancelled,"life,dental,medical",Yes,call back
+POL-1636,Jasper,Hale,jhale85@northwind.io,(303) 270-5764,16170,2026-07-05,900,4,canceled,"medical,dental",N,per Dana
+POL-1643,Priya,Petrov,ppetrov86@altura.mx,303-771-9429,85931,2026-12-19,"7,450",2,ACTIVE,,FALSE,
+POL-1650,Paloma,Lund,plund87@juniperhq.com,702.696.9776,889628,2027-03-27,$8500,4.0,Pending,"disability,LIFE",no,priority
+POL-1657,Hugo,Reyes,hreyes88@lumenyoga.co,(702) 650-9435,66066,2026-11-03,6200.00,6,terminated,"dental,vision",0,priority
+POL-1664,Carmen,Kovac,ckovac89@lumenyoga.co,3032257415,33695,2026-12-19,"$ 8,750",2,CANCELLED,"medical,vision",,priority
+POL-1671,Aiko,Wolfe,awolfe90@brightline.org,(512) 580-4839,83419,2026-11-26,"$8,250.00",1,lapsed,,Yes,priority
+POL-1678,Oscar,Osei,oosei91@kestrel.dev,702-911-9782,39797,2026-12-22,6850,2.0,in underwriting,disability,Y,check w/ ops
+POL-1685,Ruth,Lund,rlund92@altura.mx,702.223.4179,28546,2026-07-13,"3,950",6,CANCELLED,"dental,vision",FALSE,check w/ ops
 POL-1692,Tomas,Tanaka,ttanaka93@altura.mx,(415) 909-2280,9658,2027-01-02,$2050,0,Lapsed,"medical,dental",yes,
-POL-1699,Omar,Vance,,2066555289,54091,08/13/2026,8250.00,5,quoted,dissability,1,call back
-POL-1706,Maya,Ibarra,mibarra95@lumenyoga.co,(206) 252-6294,19449259,07/05/2026,"$ 5,250",0.0,CANCELLED,"disability,vision",,priority
-POL-1713,Dmitri,Almeida,dalmeida96@brightline.org,415-883-4485,84905,05/21/2027,"$7,400.00",4,lapsed,"medical,disability",No,
-POL-1720,Tomas,Hale,thale97@harborfreight.co,512.606.4194,95509,22 Apr 2027,6500,4,expired,,N,check w/ ops
-POL-1727,Yara,Almeida,yalmeida98@fieldstone.com,(206) 559-8825,91237,07/29/2026,"1,000",2,LAPSED,"medical,life",FALSE,call back
-POL-1734,Bianca,Thorne,bthorne99@altura.mx,2064021418,3389,10/18/2026,$4750,2.0,Pending,,yes,call back
+POL-1699,Omar,Vance,,2066555289,54091,2026-08-13,8250.00,5,quoted,dissability,1,call back
+POL-1706,Maya,Ibarra,mibarra95@lumenyoga.co,(206) 252-6294,19449259,2026-07-05,"$ 5,250",0.0,CANCELLED,"disability,vision",,priority
+POL-1713,Dmitri,Almeida,dalmeida96@brightline.org,415-883-4485,84905,2027-05-21,"$7,400.00",4,lapsed,"medical,disability",No,
+POL-1720,Tomas,Hale,thale97@harborfreight.co,512.606.4194,95509,2027-04-22,6500,4,expired,,N,check w/ ops
+POL-1727,Yara,Almeida,yalmeida98@fieldstone.com,(206) 559-8825,91237,2026-07-29,"1,000",2,LAPSED,"medical,life",FALSE,call back
+POL-1734,Bianca,Thorne,bthorne99@altura.mx,2064021418,3389,2026-10-18,$4750,2.0,Pending,,yes,call back

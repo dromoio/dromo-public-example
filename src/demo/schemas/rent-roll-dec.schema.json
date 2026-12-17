@@ -5,6 +5,9 @@
     {
       "label": "Unit ID",
       "key": "unit_id",
+      "alternateMatches": [
+        "Unit"
+      ],
       "validators": [
         {
           "validate": "required"
@@ -16,15 +19,24 @@
     },
     {
       "label": "Tenant first name",
-      "key": "tenant_first_name"
+      "key": "tenant_first_name",
+      "alternateMatches": [
+        "First"
+      ]
     },
     {
       "label": "Tenant last name",
-      "key": "tenant_last_name"
+      "key": "tenant_last_name",
+      "alternateMatches": [
+        "Last"
+      ]
     },
     {
       "label": "Tenant email",
       "key": "tenant_email",
+      "alternateMatches": [
+        "E-mail"
+      ],
       "type": "email",
       "validators": [
         {
@@ -35,6 +47,9 @@
     {
       "label": "Tenant phone",
       "key": "tenant_phone",
+      "alternateMatches": [
+        "Phone"
+      ],
       "type": [
         "phone-number",
         {
@@ -46,6 +61,9 @@
     {
       "label": "Property ZIP code",
       "key": "property_zip",
+      "alternateMatches": [
+        "Prop ZIP"
+      ],
       "type": "us-zip-code"
     },
     {
@@ -56,6 +74,9 @@
     {
       "label": "Monthly rent",
       "key": "monthly_rent",
+      "alternateMatches": [
+        "Rent"
+      ],
       "type": [
         "number",
         "usd"
@@ -64,6 +85,9 @@
     {
       "label": "Square feet",
       "key": "square_feet",
+      "alternateMatches": [
+        "Sq Ft"
+      ],
       "type": [
         "number",
         {
@@ -75,6 +99,9 @@
     {
       "label": "Lease status",
       "key": "lease_status",
+      "alternateMatches": [
+        "Status"
+      ],
       "type": "select",
       "validators": [
         {

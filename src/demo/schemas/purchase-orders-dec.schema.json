@@ -5,6 +5,9 @@
     {
       "label": "PO number",
       "key": "po_number",
+      "alternateMatches": [
+        "PO #"
+      ],
       "validators": [
         {
           "validate": "required"
@@ -20,11 +23,17 @@
     },
     {
       "label": "Item code",
-      "key": "item_code"
+      "key": "item_code",
+      "alternateMatches": [
+        "Item"
+      ]
     },
     {
       "label": "Buyer email",
       "key": "buyer_email",
+      "alternateMatches": [
+        "Buyer E-mail"
+      ],
       "type": "email",
       "validators": [
         {
@@ -35,6 +44,9 @@
     {
       "label": "Supplier phone",
       "key": "supplier_phone",
+      "alternateMatches": [
+        "Supplier Ph"
+      ],
       "type": [
         "phone-number",
         {
@@ -46,11 +58,17 @@
     {
       "label": "Ship-to ZIP code",
       "key": "ship_to_zip",
+      "alternateMatches": [
+        "Ship-to ZIP"
+      ],
       "type": "us-zip-code"
     },
     {
       "label": "Need-by date",
       "key": "need_by_date",
+      "alternateMatches": [
+        "Need By"
+      ],
       "type": "date"
     },
     {
@@ -64,6 +82,9 @@
     {
       "label": "Quantity",
       "key": "quantity",
+      "alternateMatches": [
+        "Qty"
+      ],
       "type": [
         "number",
         {
@@ -119,6 +140,9 @@
     {
       "label": "Cost centers",
       "key": "cost_centers",
+      "alternateMatches": [
+        "Cost Ctr"
+      ],
       "type": "multi-select",
       "selectOptions": [
         {
@@ -146,6 +170,9 @@
     {
       "label": "Rush order",
       "key": "rush_order",
+      "alternateMatches": [
+        "Rush"
+      ],
       "type": "checkbox"
     }
   ],

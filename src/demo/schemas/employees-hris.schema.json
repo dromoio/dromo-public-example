@@ -5,6 +5,9 @@
     {
       "label": "Employee ID",
       "key": "employee_id",
+      "alternateMatches": [
+        "Emp #"
+      ],
       "validators": [
         {
           "validate": "required"
@@ -16,15 +19,24 @@
     },
     {
       "label": "First name",
-      "key": "first_name"
+      "key": "first_name",
+      "alternateMatches": [
+        "First"
+      ]
     },
     {
       "label": "Last name",
-      "key": "last_name"
+      "key": "last_name",
+      "alternateMatches": [
+        "Last"
+      ]
     },
     {
       "label": "Work email",
       "key": "work_email",
+      "alternateMatches": [
+        "Work E-mail"
+      ],
       "type": "email",
       "validators": [
         {
@@ -35,6 +47,9 @@
     {
       "label": "Mobile phone",
       "key": "mobile_phone",
+      "alternateMatches": [
+        "Mobile"
+      ],
       "type": [
         "phone-number",
         {
@@ -46,16 +61,25 @@
     {
       "label": "Home ZIP code",
       "key": "home_zip",
+      "alternateMatches": [
+        "Home ZIP"
+      ],
       "type": "us-zip-code"
     },
     {
       "label": "Start date",
       "key": "start_date",
+      "alternateMatches": [
+        "Start Dt"
+      ],
       "type": "date"
     },
     {
       "label": "Annual salary",
       "key": "annual_salary",
+      "alternateMatches": [
+        "Salary"
+      ],
       "type": [
         "number",
         "usd"
@@ -64,6 +88,9 @@
     {
       "label": "PTO days",
       "key": "pto_days",
+      "alternateMatches": [
+        "PTO"
+      ],
       "type": [
         "number",
         {
@@ -75,6 +102,9 @@
     {
       "label": "Employment type",
       "key": "employment_type",
+      "alternateMatches": [
+        "Type"
+      ],
       "type": "select",
       "validators": [
         {

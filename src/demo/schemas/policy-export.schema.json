@@ -5,6 +5,9 @@
     {
       "label": "Policy number",
       "key": "policy_number",
+      "alternateMatches": [
+        "Policy No"
+      ],
       "validators": [
         {
           "validate": "required"
@@ -16,15 +19,24 @@
     },
     {
       "label": "Holder first name",
-      "key": "holder_first_name"
+      "key": "holder_first_name",
+      "alternateMatches": [
+        "First"
+      ]
     },
     {
       "label": "Holder last name",
-      "key": "holder_last_name"
+      "key": "holder_last_name",
+      "alternateMatches": [
+        "Last"
+      ]
     },
     {
       "label": "Holder email",
       "key": "holder_email",
+      "alternateMatches": [
+        "E-mail"
+      ],
       "type": "email",
       "validators": [
         {
@@ -35,6 +47,9 @@
     {
       "label": "Holder phone",
       "key": "holder_phone",
+      "alternateMatches": [
+        "Phone"
+      ],
       "type": [
         "phone-number",
         {
@@ -46,16 +61,25 @@
     {
       "label": "ZIP code",
       "key": "zip_code",
+      "alternateMatches": [
+        "ZIP"
+      ],
       "type": "us-zip-code"
     },
     {
       "label": "Effective date",
       "key": "effective_date",
+      "alternateMatches": [
+        "Effective"
+      ],
       "type": "date"
     },
     {
       "label": "Annual premium",
       "key": "annual_premium",
+      "alternateMatches": [
+        "Premium"
+      ],
       "type": [
         "number",
         "usd"
@@ -75,6 +99,9 @@
     {
       "label": "Policy status",
       "key": "policy_status",
+      "alternateMatches": [
+        "Status"
+      ],
       "type": "select",
       "validators": [
         {
@@ -119,6 +146,9 @@
     {
       "label": "Coverages",
       "key": "coverages",
+      "alternateMatches": [
+        "Coverage"
+      ],
       "type": "multi-select",
       "selectOptions": [
         {

@@ -5,6 +5,9 @@
     {
       "label": "Medical record number",
       "key": "mrn",
+      "alternateMatches": [
+        "MRN"
+      ],
       "validators": [
         {
           "validate": "required"
@@ -16,15 +19,24 @@
     },
     {
       "label": "First name",
-      "key": "first_name"
+      "key": "first_name",
+      "alternateMatches": [
+        "First"
+      ]
     },
     {
       "label": "Last name",
-      "key": "last_name"
+      "key": "last_name",
+      "alternateMatches": [
+        "Last"
+      ]
     },
     {
       "label": "Email",
       "key": "email",
+      "alternateMatches": [
+        "E-mail"
+      ],
       "type": "email",
       "validators": [
         {
@@ -35,6 +47,9 @@
     {
       "label": "Phone number",
       "key": "phone_number",
+      "alternateMatches": [
+        "Phone"
+      ],
       "type": [
         "phone-number",
         {
@@ -46,16 +61,25 @@
     {
       "label": "ZIP code",
       "key": "zip_code",
+      "alternateMatches": [
+        "ZIP"
+      ],
       "type": "us-zip-code"
     },
     {
       "label": "Next appointment",
       "key": "next_appointment",
+      "alternateMatches": [
+        "Next Appt"
+      ],
       "type": "date"
     },
     {
       "label": "Balance due",
       "key": "balance_due",
+      "alternateMatches": [
+        "Balance"
+      ],
       "type": [
         "number",
         "usd"
@@ -64,6 +88,9 @@
     {
       "label": "Visits this year",
       "key": "visits_this_year",
+      "alternateMatches": [
+        "Visits YTD"
+      ],
       "type": [
         "number",
         {
@@ -75,6 +102,9 @@
     {
       "label": "Insurance plan",
       "key": "insurance_plan",
+      "alternateMatches": [
+        "Plan"
+      ],
       "type": "select",
       "validators": [
         {
@@ -143,6 +173,9 @@
     {
       "label": "Portal active",
       "key": "portal_active",
+      "alternateMatches": [
+        "Portal"
+      ],
       "type": "checkbox"
     }
   ],

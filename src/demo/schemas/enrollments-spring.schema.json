@@ -5,6 +5,9 @@
     {
       "label": "Student number",
       "key": "student_number",
+      "alternateMatches": [
+        "Student #"
+      ],
       "validators": [
         {
           "validate": "required"
@@ -16,15 +19,24 @@
     },
     {
       "label": "First name",
-      "key": "first_name"
+      "key": "first_name",
+      "alternateMatches": [
+        "First"
+      ]
     },
     {
       "label": "Last name",
-      "key": "last_name"
+      "key": "last_name",
+      "alternateMatches": [
+        "Last"
+      ]
     },
     {
       "label": "Guardian email",
       "key": "guardian_email",
+      "alternateMatches": [
+        "Guardian E-mail"
+      ],
       "type": "email",
       "validators": [
         {
@@ -35,6 +47,9 @@
     {
       "label": "Guardian phone",
       "key": "guardian_phone",
+      "alternateMatches": [
+        "Guardian Ph"
+      ],
       "type": [
         "phone-number",
         {
@@ -46,11 +61,17 @@
     {
       "label": "ZIP code",
       "key": "zip_code",
+      "alternateMatches": [
+        "ZIP"
+      ],
       "type": "us-zip-code"
     },
     {
       "label": "Start date",
       "key": "start_date",
+      "alternateMatches": [
+        "Start"
+      ],
       "type": "date"
     },
     {
@@ -75,6 +96,9 @@
     {
       "label": "Enrollment status",
       "key": "enrollment_status",
+      "alternateMatches": [
+        "Status"
+      ],
       "type": "select",
       "validators": [
         {
@@ -145,6 +169,9 @@
     {
       "label": "Financial aid",
       "key": "financial_aid",
+      "alternateMatches": [
+        "Aid"
+      ],
       "type": "checkbox"
     }
   ],

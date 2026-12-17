@@ -503,8 +503,6 @@ export const DemoPage = () => {
                     <div className="dmrn m">1</div>
                     <div className="dmtl">{v.dmTitle}</div>
                     <div className="dmrn m">2</div>
-                    <div className="dmtl"> </div>
-                    <div className="dmrn m">3</div>
                     <div className="dmhr" style={cols(v.dmCols)}>
                       {v.dmHead.map((h: any, i: number) => (
                         <div className="dmc hd" key={i}>
@@ -513,11 +511,11 @@ export const DemoPage = () => {
                       ))}
                     </div>
                     <div className="dmrn m dmrns">
+                      <span>3</span>
                       <span>4</span>
                       <span>5</span>
                       <span>6</span>
                       <span>7</span>
-                      <span>8</span>
                     </div>
                     <div className="dmg" style={cols(v.dmCols)}>
                       <Cells cells={v.dmGrid} />

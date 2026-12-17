@@ -1,103 +1,102 @@
 "Purchase orders, December (ERP export)",,,,,,,,,,,,
-,,,,,,,,,,,,
 PO #,Supplier,Item,Buyer E-mail,Supplier Ph,Ship-to ZIP,Need By,Unit Cost,Qty,Status,Cost Ctr,Rush,Buyer notes
-PO-1041,Summit Partners,CX-3794,elindqvist0@harborfreight.co,(512) 529-3660,28316-9281,7-Sep-2026,$880.00,568,sent,,Yes,
-PO-1048,Silverline Labs,FX-5851,trossi1@lumenyoga.co,512-882-3140,31158,8-May-2027,1290,285,delivered,"facilities,r&d",Y,
-PO-1055,Brightline Labs,CS-4951,jhaddad2@ northwind.io,702.880.2569,17615,28-Nov-2026,TBD,504,SENT,,TRUE,see email
-PO-1048,Altura Labs,BT-2628,fvarga3@fieldstone.com,(303) 580-6732,92601,23-Sep-2026,$375,616.0,Received,"r&d,OPERATIONS",yes,
-PO-1069,Juniper Logistics,AN-9218,fpryce4@northwind.io,6176368490,5442,1-Jul-2026,750.00,780,signed off,marketing,0,
-PO-1076,Ironbridge Logistics,DL-2968,yueda5@fieldstone.com,(415) 414-8233,98456,2026-09-03,"$ 1,210",207,sent,"it,operations",true,priority
-PO-1083,Stonegate Works,BR-4845,ktanaka6@northwind.io,303-753-3464,99088,3-Mar-2027,"$1,180.00",700,draft,"operations,facilities",No,see email
-PO-1090,Oakhaven Partners,GP-5753,apetrov7@kestrel.dev,512.346.1287,3454,2-Sep-2026,180,715.0,new,"marketing,it",N,check w/ ops
-PO-1097,Oakhaven Partners,GX-9278,ozamora8@fieldstone.com,(206) 731-7606x99,15947,15-Sep-2026,180,745,APPROVED,r&d,TRUE,
-PO-1104,Altura Partners,DR-8178,dduarte9@juniperhq.com,(4152) 210-8711,27476,25 Jan 2027,$1100,771,Sent,,yes,per Dana
-PO-1111,Fieldstone Logistics,HL-4167,tpryce10@lumenyoga.co,(702) 649-8391,79722,18-Dec-2026,155.00,732,with supplier,,1,see email
-PO-1118,Harbor Health,CR-4675,yjansen11@fieldstone.com,206-329-5434,37064,9-Mar-2027,"$ 1,300",812.0,DRAFT,"marketing,r&d",,check w/ ops
-PO-1125,Lumen Works,ES-4517,otanaka12@fieldstone.com,(512) 313-161,78293,8-Feb-2027,$945.00,256,draft,"it,facilities",No,priority
-PO-1132,Stonegate Logistics,DT-7832,aosei13@brightline.org,(702) 208-9760,54550,21-Mar-2027,1210,235,,"it,operations",N,check w/ ops
-PO-1139,Ironbridge Supply,BR-9122,tnovak14@fieldstone.com,6177479033,9024,17-Oct-2026,265,318,RECEIVED,,TRUE,see email
-PO-1146,Larkspur Group,GP-4717,lquint15@harborfreight.co,(617) 977-1272,28818,25-Feb-2027,$645,191.0,Draft,it,no,per Dana
-PO-1153,Stonegate Supply,BM-5217,pmarsh16@kestrel.dev.,206-792-8710,42307,2027-02-11,615.00,826,signed off,it,1,
-PO-1160,Stonegate Logistics,FS-6684,mhale17@northwind.io,303.601.2143,51942,13-Aug-2026,"$ 1,165",625,appproved,"OPERATIONS,r&d,mraketing",true,see email
-PO-1167,Oakhaven Co.,HT-4523,palmeida18@juniperhq.com,(702) 368-2093,48553,19-May-2027,$765.00,589,approved,,No,
-PO-1174,Altura Health,HN-5244,bsato19@brightline.org,7022464032,72375,24-Oct-2026,485,204.0,issued,"it,marketing",Y,per Dana
-PO-1181,Meridian Health,FS-5601,equint20@kestrel.dev,(617) 614-1763,78411,25 Mar 2027,880,44,,"it,marketing",FALSE,see email
+PO-1041,Summit Partners,CX-3794,elindqvist0@harborfreight.co,(512) 529-3660,28316-9281,9/7/26,$880.00,568,sent,,Yes,
+PO-1048,Silverline Labs,FX-5851,trossi1@lumenyoga.co,512-882-3140,31158,5/8/27,1290,285,delivered,"facilities,r&d",Y,
+PO-1055,Brightline Labs,CS-4951,jhaddad2@ northwind.io,702.880.2569,17615,11/28/26,TBD,504,SENT,,TRUE,see email
+PO-1048,Altura Labs,BT-2628,fvarga3@fieldstone.com,(303) 580-6732,92601,9/23/26,$375,616.0,Received,"r&d,OPERATIONS",yes,
+PO-1069,Juniper Logistics,AN-9218,fpryce4@northwind.io,6176368490,5442,7/1/26,750.00,780,signed off,marketing,0,
+PO-1076,Ironbridge Logistics,DL-2968,yueda5@fieldstone.com,(415) 414-8233,98456,9/3/26,"$ 1,210",207,sent,"it,operations",true,priority
+PO-1083,Stonegate Works,BR-4845,ktanaka6@northwind.io,303-753-3464,99088,3/3/27,"$1,180.00",700,draft,"operations,facilities",No,see email
+PO-1090,Oakhaven Partners,GP-5753,apetrov7@kestrel.dev,512.346.1287,3454,9/2/26,180,715.0,new,"marketing,it",N,check w/ ops
+PO-1097,Oakhaven Partners,GX-9278,ozamora8@fieldstone.com,(206) 731-7606x99,15947,9/15/26,180,745,APPROVED,r&d,TRUE,
+PO-1104,Altura Partners,DR-8178,dduarte9@juniperhq.com,(4152) 210-8711,27476,1/25/27,$1100,771,Sent,,yes,per Dana
+PO-1111,Fieldstone Logistics,HL-4167,tpryce10@lumenyoga.co,(702) 649-8391,79722,12/18/26,155.00,732,with supplier,,1,see email
+PO-1118,Harbor Health,CR-4675,yjansen11@fieldstone.com,206-329-5434,37064,3/9/27,"$ 1,300",812.0,DRAFT,"marketing,r&d",,check w/ ops
+PO-1125,Lumen Works,ES-4517,otanaka12@fieldstone.com,(512) 313-161,78293,2/8/27,$945.00,256,draft,"it,facilities",No,priority
+PO-1132,Stonegate Logistics,DT-7832,aosei13@brightline.org,(702) 208-9760,54550,3/21/27,1210,235,,"it,operations",N,check w/ ops
+PO-1139,Ironbridge Supply,BR-9122,tnovak14@fieldstone.com,6177479033,9024,10/17/26,265,318,RECEIVED,,TRUE,see email
+PO-1146,Larkspur Group,GP-4717,lquint15@harborfreight.co,(617) 977-1272,28818,2/25/27,$645,191.0,Draft,it,no,per Dana
+PO-1153,Stonegate Supply,BM-5217,pmarsh16@kestrel.dev.,206-792-8710,42307,2/11/27,615.00,826,signed off,it,1,
+PO-1160,Stonegate Logistics,FS-6684,mhale17@northwind.io,303.601.2143,51942,8/13/26,"$ 1,165",625,appproved,"OPERATIONS,r&d,mraketing",true,see email
+PO-1167,Oakhaven Co.,HT-4523,palmeida18@juniperhq.com,(702) 368-2093,48553,5/19/27,$765.00,589,approved,,No,
+PO-1174,Altura Health,HN-5244,bsato19@brightline.org,7022464032,72375,10/24/26,485,204.0,issued,"it,marketing",Y,per Dana
+PO-1181,Meridian Health,FS-5601,equint20@kestrel.dev,(617) 614-1763,78411,3/25/27,880,44,,"it,marketing",FALSE,see email
 PO-1188,Meridian Health,HR-3169,bokafor21@lumenyoga.co,415-208-6554,21448,TBD,$610,258,Approved,"r&d,operations,facilities",no,check w/ ops
-PO-1195,Ironbridge Group,KX-4123,rtanaka22@altura.mx,303.299.9770,1532,9-Sep-2026,765.00,122,with supplier,,0,
-PO-1202,Redwood Logistics,GS-2556,tortiz23@brightline.org,(303) 332-6330,16345,11-Sep-2026,$ 315,334.0,drafft,"r&d,it",true,priority
-PO-1209,Meridian Supply,BT-6279,lokafor24@harborfreight.co,5123889477,56988,27-Aug-2026,$625.00,101,sent,markketing,No,priority
-PO-1216,Bluepeak Group,GS-9168,ppetrov25@harborfreight.co,(415) 784-7987,37569,9-Dec-2026,1295,688,issued,"marketing,operations",Y,per Dana
-PO-1223,Summit Works,HT-7444,plarsen26@kestrel.dev,702-835-6165,57954,4-Apr-2027,395,573,APPROVED,"operations,facilities,r&d",FALSE,call back
-PO-1230,Oakhaven Supply,DN-1280,ebrandt27@brightline.org,206.721.7425,35564,2026-10-10,$930,7.0,Approved,,no,
-PO-1237,Bluepeak Works,BL-3316,htanaka28@lumenyoga.co,(702) 257-2977,80254,15-Oct-2026,45.00,118,not sent,,1,
-PO-1244,Redwood Group,CN-6123,eueda29@fieldstone.com,4159818399,77795,4-Jul-2026,"$ 1,395",854,DRAFT,"facilities,r&d",true,check w/ ops
-PO-1251,Juniper Group,CM-1480,hokafor30@brightline.org,(415) 537-5919,19213-1213,19-May-2027,"$1,395.00",868,received,"operations,marketing",Yes,
-PO-1258,Crestview Supply,CN-4092,cpryce31@northwind.io,303-449-9531,13219,28 Nov 2026,585,892.0,ok,"marketing,operations,IT",N,per Dana
-PO-1265,Clearwater Labs,FR-1878,enguyen32@northwind.io,512.921.6343,28604,9-Sep-2026,835,506,RECEIVED,"facilities,it",TRUE,per Dana
-PO-1272,Oakhaven Health,CM-2535,eibarra33@juniperhq.com,(702) 876-6229,65490,20-Aug-2026,$1000,n/a,Approved,"facilities,it",no,per Dana
-PO-1279,Northwind Co.,DS-5697,smoreau34@fieldstone.com,3036845891,8599,2-Dec-2026,755.00,173,with supplier,"facilities,r&d,operations",0,
-PO-1286,Silverline Works,AN-9115,mhaddad35@altura.mx,(415) 594-6881,33137,22-Jul-2026,"$ 1,100",848.0,drafft,r&d,,priority
-PO-1293,Clearwater Group,EX-7549,cpryce36@northwind.io,303-381-1485,62485,9-Feb-2027,$295.00,293,draft,,Yes,call back
-PO-1300,Northwind Partners,BM-6329,rhaddad37@brightline.org,702.987.2609,32845,20-Mar-2027,870,498,issued,"r&d,facilities",Y,priority
-PO-1307,Pinecrest Partners,AS-3668,vmoreau38@altura.mx,(617) 392-8565,69699,2026-12-19,565,574,APPROVED,"facilities,r&d",FALSE,check w/ ops
-PO-1314,Oakhaven Co.,DL-4814,athorne39@fieldstone.com,7026067496,42843,21-May-2027,$715,547.0,Approved,it,yes,priority
-PO-1321,Pinecrest Partners,CX-5467,tnavarro40@fieldstone.com,(206) 496-9676,26650,15-Apr-2027,1005.00,186,closed,"facilities,operations",0,
-PO-1328,Harbor Group,HN-1935,smbeki41@fieldstone.com,702-568-3275,69220,2-Jan-2027,$ 575,479,RECEIVED,"operations,facilities,it",,see email
-PO-1335,Silverline Co.,FR-7420,lnovak42@altura.mx,617.830.7413,13489,21 Nov 2026,$500.00,154,draft,"facilities,r&d,operations",No,per Dana
-PO-1342,Clearwater Partners,KN-7278,mnavarro43@altura.mx,(415) 500-7141,98168,25-Aug-2026,170,218.0,new,it,Y,
-PO-1349,Altura Group,BM-1321,r[kovac44@brightline.org,5127005738,59755,24-Oct-2026,365,627,SENT,"r&d,it,facilities",TRUE,
-PO-1356,Ironbridge Works,FM-6661,pnavarro45@kestrel.dev,(415) 790-3588,7053,18-Nov-2026,$1055,268,Draft,,no,see email
-PO-1363,Fieldstone Partners,EN-9782,efischer46@fieldstone.com,617-915-7606,97724,9-Jul-2026,375.00,760,not sent,marketing,1,
-PO-1370,Silverline Health,FS-5863,vhaddad47@harborfreight.co,617.780.4819,32192,13-Dec-2026,$ 140,779.0,sent,marketing,,call back
-PO-1377,Crestview Logistics,AP-1226,icastillo48@harborfreight.co,(617) 491-9668,53352,20-Jul-2026,$200.00,761,received,"marketing,it",Yes,
-PO-1384,Northwind Group,CS-1629,lfischer49@brightline.org,3034024777,96182,2027-04-04,630,122,new,"marketing,operations",N,priority
-PO-1391,Redwood Labs,CN-5711,akaplan50@fieldstone.com,(702) 784-9362,10414,18-Dec-2026,"1,135",75,DRAFT,it,TRUE,call back
-PO-1398,Northwind Logistics,KX-1373,kmoreau51@fieldstone.com,702-325-9988,14091,18-Jul-2026,$195,139.0,Approved,,yes,call back
-PO-1405,Larkspur Co.,GX-7396,mokafor52@altura.mx,415.716.3306,4470,2-Nov-2026,820.00,11,not sent,facilitiees,0,call back
-PO-1412,Redwood Health,DM-8998,mokafor53@harborfreight.co,(415) 893-8518,57812,11 Nov 2026,$ 135,60,sent,,true,see email
-PO-1419,Redwood Group,ES-9647,cpetrov54@harborfreight.co,4154677433,60438,1-Nov-2026,"$1,175.00",369,received,,Yes,call back
-PO-1426,Silverline Works,HN-2276,tsato55@juniperhq.com,(206) 296-3165,45589,12-Apr-2027,TBD,85.0,issued,"marketing,facilities",Y,priority
-PO-1433,Bluepeak Labs,HL-7346,ljansen56@northwind.io,702-201-8544,63974,27-Jan-2027,380,474,DRAFT,"marketing,facilities,r&d",TRUE,priority
-PO-1440,Larkspur Co.,DT-3051,okaplan57@harborfreight.co,415.596.3831,64185,31-Mar-2027,$870,677,Received,"operations,it,facilities",no,call back
-PO-1447,Altura Labs,BX-8182,vmarsh58@lumenyoga.co,(206) 613-7983,84520-8616,3-Mar-2027,115.00,347,not sent,"r&d,it",0,
-PO-1454,Larkspur Supply,KT-3874,lfischer59@lumenyoga.co,7027123899,4332,12-Dec-2026,$ 730,105.0,drraft,,true,call back
-PO-1321,Crestview Supply,AM-7678,yueda60@lumenyoga.co,(617) 510-7681,79442,2026-07-05,$195.00,232,draft,"facilities,marketing",Yes,
-PO-1468,Brightline Partners,FM-5631,snguyen61@altura.mx,702-779-2011,86920,19-Nov-2026,400,717,issued,"marketing,facilities,r&d",Y,check w/ ops
-PO-1475,Summit Partners,HM-2831,kokafor62@altura.mx,415.237.1418,75118,22-Nov-2026,"1,375",389,APPROVED,it,TRUE,
-PO-1482,Juniper Group,AP-4136,mibarra63@lumenyoga.co,(512) 552-9496,23335,29-Sep-2026,$265,370.0,Sent,,yes,
-PO-1489,Bluepeak Works,EP-2130,hpryce64@harborfreight.co,6173424495,25664,3 May 2027,550.00,165,not sent,"operations,it",0,priority
-PO-1496,Harbor Partners,GX-7993,athorne65@juniperhq.com,(415) 256-5242,58335,31-Oct-2026,"$ 1,340",581,received,it,,check w/ ops
-PO-1503,Lumen Co.,CS-4195,tthorne66@fieldstone.com,415-335-9313,4326,3-Sep-2026,$360.00,592,approved,operations,No,call back
-PO-1510,Northwind Logistics,KS-8841,gsoto67@brightline.org..,512.291.3302,59243,29-Apr-2027,415,124.0,ok,"r&d,it,facilities",N,per Dana
-PO-1517,Ironbridge Co.,HM-7099,mjansen68@juniperhq.com,(512) 278-2793,45939,25-Nov-2026,380,811,APPROVED,"it,facilities,marketing",FALSE,per Dana
-PO-1524,Northwind Partners,GM-8575,ysato69@altura.mx,4152449495,97899,23-Aug-2026,$105,80,Received,it,yes,
-PO-1531,Oakhaven Supply,GL-3273,itanaka70@harborfreight.co,(206) 821-9711,68007,23-Apr-2027,5.00,-4,with supplier,facilities,0,call back
-PO-1538,Bluepeak Works,GL-7734,dfischer71@altura.mx,206-967-8649,19406,2026-10-04,$ 205,287.0,draaft,it,,per Dana
-PO-1545,Stonegate Co.,FP-6326,mbrandt72@kestrel.dev,512.993.6349,7598,8-Apr-2027,"$1,085.00",429,received,,No,
-PO-1552,Northwind Co.,FL-1405,pmbeki73@altura.mx,(512) 914-4283,97230,12-Oct-2026,610,87,issued,"r&d,it",Y,see email
-PO-1559,Silverline Works,EL-2775,sreyes74@kestrel.dev,4155566088,62489,2-Nov-2026,885,364,RECEIVED,r&d,TRUE,call back
-PO-1566,Lumen Supply,GM-6117,ohale75@altura.mx,(206) 731-8086,35506,4 Sep 2026,$310,615.0,Sent,marketing,yes,
-PO-1573,Ironbridge Supply,BM-7138,nmarsh76@altura.mx,617-575-8388,63039,11-Oct-2026,400.00,126,not sent,,0,see email
-,Clearwater Partners,AP-4244,evarga77@fieldstone.com,415.703.6172,13183,7-Sep-2026,"$ 1,235",769,SENT,operations,,
-PO-1587,Ironbridge Supply,BS-6430,jokafor78@kestrel.dev,(415) 943-2264,90508,24-May-2027,$615.00,736,received,,Yes,see email
-PO-1594,Larkspur Group,EM-4317,olund79@lumenyoga.co,6176779035,58301,1-Mar-2027,770,888.0,new,"it,r&d,operations",Y,
-PO-1601,Silverline Labs,ES-2236,rwolfe80@juniperhq.com,(415) 585-5917,56020,16-Jan-2027,75,102,DRAFT,"FACILITIES,r&d",TRUE,priority
-PO-1608,Meridian Labs,AT-7410,ashah81@altura.mx,512-610-8631,84494,16-May-2027,$805,397,Sent,,no,
-PO-1615,Pinecrest Logistics,HR-6859,okaplan82@kestrel.dev,303.866.4476,87576,2027-05-14,1095.00,778,not sent,it,0,per Dana
-PO-1622,Meridian Logistics,BS-7237,bjansen83@lumenyoga.co,(702) 405-3901,54330,26-May-2027,"$ 1,000",676.0,RECEIVED,"marketing,r&d",true,per Dana
-PO-1629,Kestrel Partners,KM-8048,nmarsh84@northwind.io,3033449590,8220,15-Jan-2027,$720.00,234,draft,"it,marketing,r&d",Yes,priority
-PO-1636,Altura Logistics,CM-2529,yzamora85@fieldstone.com,(617) 310-2873,10602,27-Nov-2026,1195,635,issued,,N,
-PO-1643,Stonegate Works,CR-9974,jtanaka86@northwind.io,415-575-1544,23498,31 Jul 2026,"1,080",177,RECEIVED,,FALSE,see email
-PO-1650,Juniper Labs,HS-5503,jfischer87@juniperhq.com,512.751.8142,302352,30-Jul-2026,$150,787.0,Draft,"OPERATIONS,r&d",yes,
-PO-1657,Silverline Supply,BL-4728,elund88@harborfreight.co,(512) 892-5764,67715,6-Nov-2026,365.00,101,with supplier,r&d,0,call back
-PO-1664,Meridian Labs,AP-5177,hmbeki89@altura.mx,6174547540,96783,27-Aug-2026,"$ 1,185",653,draaft,"it,facilities",,per Dana
-PO-1671,Brightline Co.,CT-1445,trossi90@juniperhq.com,(206) 980-9027,67776,21-May-2027,$815.00,492,received,,Yes,
-PO-1678,Crestview Works,BN-8864,vquint91@brightline.org,303-743-9878,97766,23-Aug-2026,1215,282.0,delivered,,N,check w/ ops
-PO-1685,Kestrel Supply,GT-7218,vcoelho92@juniperhq.com,303.804.6428,41945,26-Sep-2026,685,250,DRAFT,,TRUE,check w/ ops
-PO-1692,Summit Group,GS-6185,slund93@juniperhq.com,(303) 913-7170,8699,2026-11-16,$350,535,Sent,"operations,r&d,it",yes,
-PO-1699,Clearwater Group,HM-2021,,2065802858,71567,30-Jul-2026,850.00,75,closed,makreting,1,
-PO-1706,Bluepeak Co.,GS-3769,osoto95@northwind.io,(206) 896-5265,79061344,6-Jul-2026,$ 175,817.0,draaft,,,
-PO-1713,Stonegate Works,KT-8583,lrossi96@lumenyoga.co,702-979-9357,69501,19-Aug-2026,$610.00,286,sent,"marketing,facilities",No,call back
-PO-1720,Meridian Partners,AS-4902,jlarsen97@juniperhq.com,303.765.3037,25888,24 Feb 2027,470,167,issued,"facilities,operations,marketing",N,see email
-PO-1727,Oakhaven Group,CP-1400,clarsen98@brightline.org,(206) 937-1121,43386,26-Dec-2026,625,294,SENT,"it,marketing",FALSE,call back
-PO-1734,Brightline Partners,CR-9122,okaplan99@northwind.io,3035279721,1150,18-Nov-2026,$945,202.0,Approved,,no,check w/ ops
+PO-1195,Ironbridge Group,KX-4123,rtanaka22@altura.mx,303.299.9770,1532,9/9/26,765.00,122,with supplier,,0,
+PO-1202,Redwood Logistics,GS-2556,tortiz23@brightline.org,(303) 332-6330,16345,9/11/26,$ 315,334.0,drafft,"r&d,it",true,priority
+PO-1209,Meridian Supply,BT-6279,lokafor24@harborfreight.co,5123889477,56988,8/27/26,$625.00,101,sent,markketing,No,priority
+PO-1216,Bluepeak Group,GS-9168,ppetrov25@harborfreight.co,(415) 784-7987,37569,12/9/26,1295,688,issued,"marketing,operations",Y,per Dana
+PO-1223,Summit Works,HT-7444,plarsen26@kestrel.dev,702-835-6165,57954,4/4/27,395,573,APPROVED,"operations,facilities,r&d",FALSE,call back
+PO-1230,Oakhaven Supply,DN-1280,ebrandt27@brightline.org,206.721.7425,35564,10/10/26,$930,7.0,Approved,,no,
+PO-1237,Bluepeak Works,BL-3316,htanaka28@lumenyoga.co,(702) 257-2977,80254,10/15/26,45.00,118,not sent,,1,
+PO-1244,Redwood Group,CN-6123,eueda29@fieldstone.com,4159818399,77795,7/4/26,"$ 1,395",854,DRAFT,"facilities,r&d",true,check w/ ops
+PO-1251,Juniper Group,CM-1480,hokafor30@brightline.org,(415) 537-5919,19213-1213,5/19/27,"$1,395.00",868,received,"operations,marketing",Yes,
+PO-1258,Crestview Supply,CN-4092,cpryce31@northwind.io,303-449-9531,13219,11/28/26,585,892.0,ok,"marketing,operations,IT",N,per Dana
+PO-1265,Clearwater Labs,FR-1878,enguyen32@northwind.io,512.921.6343,28604,9/9/26,835,506,RECEIVED,"facilities,it",TRUE,per Dana
+PO-1272,Oakhaven Health,CM-2535,eibarra33@juniperhq.com,(702) 876-6229,65490,8/20/26,$1000,n/a,Approved,"facilities,it",no,per Dana
+PO-1279,Northwind Co.,DS-5697,smoreau34@fieldstone.com,3036845891,8599,12/2/26,755.00,173,with supplier,"facilities,r&d,operations",0,
+PO-1286,Silverline Works,AN-9115,mhaddad35@altura.mx,(415) 594-6881,33137,7/22/26,"$ 1,100",848.0,drafft,r&d,,priority
+PO-1293,Clearwater Group,EX-7549,cpryce36@northwind.io,303-381-1485,62485,2/9/27,$295.00,293,draft,,Yes,call back
+PO-1300,Northwind Partners,BM-6329,rhaddad37@brightline.org,702.987.2609,32845,3/20/27,870,498,issued,"r&d,facilities",Y,priority
+PO-1307,Pinecrest Partners,AS-3668,vmoreau38@altura.mx,(617) 392-8565,69699,12/19/26,565,574,APPROVED,"facilities,r&d",FALSE,check w/ ops
+PO-1314,Oakhaven Co.,DL-4814,athorne39@fieldstone.com,7026067496,42843,5/21/27,$715,547.0,Approved,it,yes,priority
+PO-1321,Pinecrest Partners,CX-5467,tnavarro40@fieldstone.com,(206) 496-9676,26650,4/15/27,1005.00,186,closed,"facilities,operations",0,
+PO-1328,Harbor Group,HN-1935,smbeki41@fieldstone.com,702-568-3275,69220,1/2/27,$ 575,479,RECEIVED,"operations,facilities,it",,see email
+PO-1335,Silverline Co.,FR-7420,lnovak42@altura.mx,617.830.7413,13489,11/21/26,$500.00,154,draft,"facilities,r&d,operations",No,per Dana
+PO-1342,Clearwater Partners,KN-7278,mnavarro43@altura.mx,(415) 500-7141,98168,8/25/26,170,218.0,new,it,Y,
+PO-1349,Altura Group,BM-1321,r[kovac44@brightline.org,5127005738,59755,10/24/26,365,627,SENT,"r&d,it,facilities",TRUE,
+PO-1356,Ironbridge Works,FM-6661,pnavarro45@kestrel.dev,(415) 790-3588,7053,11/18/26,$1055,268,Draft,,no,see email
+PO-1363,Fieldstone Partners,EN-9782,efischer46@fieldstone.com,617-915-7606,97724,7/9/26,375.00,760,not sent,marketing,1,
+PO-1370,Silverline Health,FS-5863,vhaddad47@harborfreight.co,617.780.4819,32192,12/13/26,$ 140,779.0,sent,marketing,,call back
+PO-1377,Crestview Logistics,AP-1226,icastillo48@harborfreight.co,(617) 491-9668,53352,7/20/26,$200.00,761,received,"marketing,it",Yes,
+PO-1384,Northwind Group,CS-1629,lfischer49@brightline.org,3034024777,96182,4/4/27,630,122,new,"marketing,operations",N,priority
+PO-1391,Redwood Labs,CN-5711,akaplan50@fieldstone.com,(702) 784-9362,10414,12/18/26,"1,135",75,DRAFT,it,TRUE,call back
+PO-1398,Northwind Logistics,KX-1373,kmoreau51@fieldstone.com,702-325-9988,14091,7/18/26,$195,139.0,Approved,,yes,call back
+PO-1405,Larkspur Co.,GX-7396,mokafor52@altura.mx,415.716.3306,4470,11/2/26,820.00,11,not sent,facilitiees,0,call back
+PO-1412,Redwood Health,DM-8998,mokafor53@harborfreight.co,(415) 893-8518,57812,11/11/26,$ 135,60,sent,,true,see email
+PO-1419,Redwood Group,ES-9647,cpetrov54@harborfreight.co,4154677433,60438,11/1/26,"$1,175.00",369,received,,Yes,call back
+PO-1426,Silverline Works,HN-2276,tsato55@juniperhq.com,(206) 296-3165,45589,4/12/27,TBD,85.0,issued,"marketing,facilities",Y,priority
+PO-1433,Bluepeak Labs,HL-7346,ljansen56@northwind.io,702-201-8544,63974,1/27/27,380,474,DRAFT,"marketing,facilities,r&d",TRUE,priority
+PO-1440,Larkspur Co.,DT-3051,okaplan57@harborfreight.co,415.596.3831,64185,3/31/27,$870,677,Received,"operations,it,facilities",no,call back
+PO-1447,Altura Labs,BX-8182,vmarsh58@lumenyoga.co,(206) 613-7983,84520-8616,3/3/27,115.00,347,not sent,"r&d,it",0,
+PO-1454,Larkspur Supply,KT-3874,lfischer59@lumenyoga.co,7027123899,4332,12/12/26,$ 730,105.0,drraft,,true,call back
+PO-1321,Crestview Supply,AM-7678,yueda60@lumenyoga.co,(617) 510-7681,79442,7/5/26,$195.00,232,draft,"facilities,marketing",Yes,
+PO-1468,Brightline Partners,FM-5631,snguyen61@altura.mx,702-779-2011,86920,11/19/26,400,717,issued,"marketing,facilities,r&d",Y,check w/ ops
+PO-1475,Summit Partners,HM-2831,kokafor62@altura.mx,415.237.1418,75118,11/22/26,"1,375",389,APPROVED,it,TRUE,
+PO-1482,Juniper Group,AP-4136,mibarra63@lumenyoga.co,(512) 552-9496,23335,9/29/26,$265,370.0,Sent,,yes,
+PO-1489,Bluepeak Works,EP-2130,hpryce64@harborfreight.co,6173424495,25664,5/3/27,550.00,165,not sent,"operations,it",0,priority
+PO-1496,Harbor Partners,GX-7993,athorne65@juniperhq.com,(415) 256-5242,58335,10/31/26,"$ 1,340",581,received,it,,check w/ ops
+PO-1503,Lumen Co.,CS-4195,tthorne66@fieldstone.com,415-335-9313,4326,9/3/26,$360.00,592,approved,operations,No,call back
+PO-1510,Northwind Logistics,KS-8841,gsoto67@brightline.org..,512.291.3302,59243,4/29/27,415,124.0,ok,"r&d,it,facilities",N,per Dana
+PO-1517,Ironbridge Co.,HM-7099,mjansen68@juniperhq.com,(512) 278-2793,45939,11/25/26,380,811,APPROVED,"it,facilities,marketing",FALSE,per Dana
+PO-1524,Northwind Partners,GM-8575,ysato69@altura.mx,4152449495,97899,8/23/26,$105,80,Received,it,yes,
+PO-1531,Oakhaven Supply,GL-3273,itanaka70@harborfreight.co,(206) 821-9711,68007,4/23/27,5.00,-4,with supplier,facilities,0,call back
+PO-1538,Bluepeak Works,GL-7734,dfischer71@altura.mx,206-967-8649,19406,10/4/26,$ 205,287.0,draaft,it,,per Dana
+PO-1545,Stonegate Co.,FP-6326,mbrandt72@kestrel.dev,512.993.6349,7598,4/8/27,"$1,085.00",429,received,,No,
+PO-1552,Northwind Co.,FL-1405,pmbeki73@altura.mx,(512) 914-4283,97230,10/12/26,610,87,issued,"r&d,it",Y,see email
+PO-1559,Silverline Works,EL-2775,sreyes74@kestrel.dev,4155566088,62489,11/2/26,885,364,RECEIVED,r&d,TRUE,call back
+PO-1566,Lumen Supply,GM-6117,ohale75@altura.mx,(206) 731-8086,35506,9/4/26,$310,615.0,Sent,marketing,yes,
+PO-1573,Ironbridge Supply,BM-7138,nmarsh76@altura.mx,617-575-8388,63039,10/11/26,400.00,126,not sent,,0,see email
+,Clearwater Partners,AP-4244,evarga77@fieldstone.com,415.703.6172,13183,9/7/26,"$ 1,235",769,SENT,operations,,
+PO-1587,Ironbridge Supply,BS-6430,jokafor78@kestrel.dev,(415) 943-2264,90508,5/24/27,$615.00,736,received,,Yes,see email
+PO-1594,Larkspur Group,EM-4317,olund79@lumenyoga.co,6176779035,58301,3/1/27,770,888.0,new,"it,r&d,operations",Y,
+PO-1601,Silverline Labs,ES-2236,rwolfe80@juniperhq.com,(415) 585-5917,56020,1/16/27,75,102,DRAFT,"FACILITIES,r&d",TRUE,priority
+PO-1608,Meridian Labs,AT-7410,ashah81@altura.mx,512-610-8631,84494,5/16/27,$805,397,Sent,,no,
+PO-1615,Pinecrest Logistics,HR-6859,okaplan82@kestrel.dev,303.866.4476,87576,5/14/27,1095.00,778,not sent,it,0,per Dana
+PO-1622,Meridian Logistics,BS-7237,bjansen83@lumenyoga.co,(702) 405-3901,54330,5/26/27,"$ 1,000",676.0,RECEIVED,"marketing,r&d",true,per Dana
+PO-1629,Kestrel Partners,KM-8048,nmarsh84@northwind.io,3033449590,8220,1/15/27,$720.00,234,draft,"it,marketing,r&d",Yes,priority
+PO-1636,Altura Logistics,CM-2529,yzamora85@fieldstone.com,(617) 310-2873,10602,11/27/26,1195,635,issued,,N,
+PO-1643,Stonegate Works,CR-9974,jtanaka86@northwind.io,415-575-1544,23498,7/31/26,"1,080",177,RECEIVED,,FALSE,see email
+PO-1650,Juniper Labs,HS-5503,jfischer87@juniperhq.com,512.751.8142,302352,7/30/26,$150,787.0,Draft,"OPERATIONS,r&d",yes,
+PO-1657,Silverline Supply,BL-4728,elund88@harborfreight.co,(512) 892-5764,67715,11/6/26,365.00,101,with supplier,r&d,0,call back
+PO-1664,Meridian Labs,AP-5177,hmbeki89@altura.mx,6174547540,96783,8/27/26,"$ 1,185",653,draaft,"it,facilities",,per Dana
+PO-1671,Brightline Co.,CT-1445,trossi90@juniperhq.com,(206) 980-9027,67776,5/21/27,$815.00,492,received,,Yes,
+PO-1678,Crestview Works,BN-8864,vquint91@brightline.org,303-743-9878,97766,8/23/26,1215,282.0,delivered,,N,check w/ ops
+PO-1685,Kestrel Supply,GT-7218,vcoelho92@juniperhq.com,303.804.6428,41945,9/26/26,685,250,DRAFT,,TRUE,check w/ ops
+PO-1692,Summit Group,GS-6185,slund93@juniperhq.com,(303) 913-7170,8699,11/16/26,$350,535,Sent,"operations,r&d,it",yes,
+PO-1699,Clearwater Group,HM-2021,,2065802858,71567,7/30/26,850.00,75,closed,makreting,1,
+PO-1706,Bluepeak Co.,GS-3769,osoto95@northwind.io,(206) 896-5265,79061344,7/6/26,$ 175,817.0,draaft,,,
+PO-1713,Stonegate Works,KT-8583,lrossi96@lumenyoga.co,702-979-9357,69501,8/19/26,$610.00,286,sent,"marketing,facilities",No,call back
+PO-1720,Meridian Partners,AS-4902,jlarsen97@juniperhq.com,303.765.3037,25888,2/24/27,470,167,issued,"facilities,operations,marketing",N,see email
+PO-1727,Oakhaven Group,CP-1400,clarsen98@brightline.org,(206) 937-1121,43386,12/26/26,625,294,SENT,"it,marketing",FALSE,call back
+PO-1734,Brightline Partners,CR-9122,okaplan99@northwind.io,3035279721,1150,11/18/26,$945,202.0,Approved,,no,check w/ ops

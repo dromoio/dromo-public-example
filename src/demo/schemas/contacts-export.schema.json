@@ -16,15 +16,24 @@
     },
     {
       "label": "First name",
-      "key": "first_name"
+      "key": "first_name",
+      "alternateMatches": [
+        "First"
+      ]
     },
     {
       "label": "Last name",
-      "key": "last_name"
+      "key": "last_name",
+      "alternateMatches": [
+        "Last"
+      ]
     },
     {
       "label": "Email",
       "key": "email",
+      "alternateMatches": [
+        "E-mail"
+      ],
       "type": "email",
       "validators": [
         {
@@ -35,6 +44,9 @@
     {
       "label": "Phone number",
       "key": "phone_number",
+      "alternateMatches": [
+        "Phone"
+      ],
       "type": [
         "phone-number",
         {
@@ -46,16 +58,25 @@
     {
       "label": "ZIP code",
       "key": "zip_code",
+      "alternateMatches": [
+        "Zip"
+      ],
       "type": "us-zip-code"
     },
     {
       "label": "Customer since",
       "key": "customer_since",
+      "alternateMatches": [
+        "Date Activated"
+      ],
       "type": "date"
     },
     {
       "label": "Deal value",
       "key": "deal_value",
+      "alternateMatches": [
+        "Deal Amt"
+      ],
       "type": [
         "number",
         "usd"
@@ -147,6 +168,9 @@
     {
       "label": "Marketing opt-in",
       "key": "marketing_opt_in",
+      "alternateMatches": [
+        "Opt in"
+      ],
       "type": "checkbox"
     }
   ],

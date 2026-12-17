@@ -1,103 +1,102 @@
 "Contacts export, Q4 trade show",,,,,,,,,,,,
-,,,,,,,,,,,,
 Contact ID,First,Last,E-mail,Phone,Zip,Date Activated,Deal Amt,Seats,Deal Stage,Tags,Opt in,Booth notes
-C-1041,Tessa,Nguyen,tnguyen0@lumenyoga.co,(617) 874-7406,84458-2477,10.7.2026,"$26,000.00",113,proposal,,No,check w/ ops
-C-1048,Priya,Haddad,phaddad1@lumenyoga.co,303-783-5902,40708,31.12.2026,24100,208,demonstration,"enterprise,partner",Y,
-C-1055,Amir,Pryce,apryce2@ juniperhq.com,702.424.8489,51897,8.12.2026,TBD,205,PROPOSAL,"enterprise,churned",TRUE,call back
-C-1048,Sofia,Kovac,skovac3@lumenyoga.co,(303) 248-2240,45440,26.2.2027,$4700,7.0,Proposal,parnter,no,check w/ ops
-C-1069,Dmitri,Almeida,dalmeida4@harborfreight.co,7026059392,9165,10.12.2026,46750.00,212,live demo,vip,1,see email
-C-1076,Bianca,Soto,bsoto5@kestrel.dev,(512) 445-9455,49651,2027-02-13,"$ 8,300",168,prooposal,"vip,startup",,see email
-C-1083,Jon,Kovac,jkovac6@northwind.io,303-611-8149,98070,23.3.2027,"$37,850.00",306,proposal,"startup,partner",No,check w/ ops
-C-1090,Sofia,Osei,sosei7@juniperhq.com,702.657.5829,7064,24.1.2027,45900,55.0,proposed terms,vip,N,
-C-1097,Omar,Shah,oshah8@brightline.org,(512) 802-5564x99,31755,10.2.2027,"25,950",314,QUALIFIED,"enterprise,churned",TRUE,priority
-C-1104,Jasper,Wolfe,jwolfe9@northwind.io,(5122) 601-1822,83460,29 Oct 2026,$12650,313,Closed,,no,
-C-1111,Diego,Novak,dnovak10@northwind.io,(702) 523-6505,96848,12.8.2026,40100.00,290,won,"PARTNER,STARTUP",0,see email
-C-1118,Vera,Lund,vlund11@altura.mx,702-756-7233,49665,10.5.2027,"$ 20,200",378.0,PROPOSAL,"partner,churned",,
-C-1125,Nadia,Kaplan,nkaplan12@kestrel.dev,(617) 806-268,59409,28.12.2026,"$36,550.00",327,qualified,"partner,churned",Yes,see email
-C-1132,Jasper,Moreau,jmoreau13@northwind.io,(303) 803-9493,91330,26.4.2027,20750,220,,"vip,startup",N,check w/ ops
-C-1139,Ingrid,Fischer,ifischer14@northwind.io,6175918454,5451,17.11.2026,"18,400",393,PROPOSAL,"vip,churned",TRUE,call back
-C-1146,Felix,Kaplan,fkaplan15@lumenyoga.co,(617) 708-6695,95682,18.5.2027,$18550,26.0,Demo,vip,no,
-C-1153,Victor,Fischer,vfischer16@harborfreight.co.,617-813-9229,29217,2026-11-17,3050.00,389,live demo,"vip,startup",0,
-C-1160,Hana,Nguyen,hnguyen17@brightline.org,617.836.6598,61571,11.1.2027,"$ 22,200",34,qualiffied,"chuurned,startup,enterrprise",,priority
-C-1167,Ruth,Kovac,rkovac18@brightline.org,(512) 917-4725,21632,19.3.2027,"$37,250.00",19,qualified,,Yes,per Dana
-C-1174,Chloe,Varga,cvarga19@harborfreight.co,5122523283,77140,30.1.2027,41850,369.0,demonstration,partner,N,see email
-C-1181,Amir,Thorne,athorne20@northwind.io,(617) 778-7073,80920,30 Apr 2027,"3,000",389,,"enterprise,churned",FALSE,
+C-1041,Tessa,Nguyen,tnguyen0@lumenyoga.co,(617) 874-7406,84458-2477,7/10/26,"$26,000.00",113,proposal,,No,check w/ ops
+C-1048,Priya,Haddad,phaddad1@lumenyoga.co,303-783-5902,40708,12/31/26,24100,208,demonstration,"enterprise,partner",Y,
+C-1055,Amir,Pryce,apryce2@ juniperhq.com,702.424.8489,51897,12/8/26,TBD,205,PROPOSAL,"enterprise,churned",TRUE,call back
+C-1048,Sofia,Kovac,skovac3@lumenyoga.co,(303) 248-2240,45440,2/26/27,$4700,7.0,Proposal,parnter,no,check w/ ops
+C-1069,Dmitri,Almeida,dalmeida4@harborfreight.co,7026059392,9165,12/10/26,46750.00,212,live demo,vip,1,see email
+C-1076,Bianca,Soto,bsoto5@kestrel.dev,(512) 445-9455,49651,2/13/27,"$ 8,300",168,prooposal,"vip,startup",,see email
+C-1083,Jon,Kovac,jkovac6@northwind.io,303-611-8149,98070,3/23/27,"$37,850.00",306,proposal,"startup,partner",No,check w/ ops
+C-1090,Sofia,Osei,sosei7@juniperhq.com,702.657.5829,7064,1/24/27,45900,55.0,proposed terms,vip,N,
+C-1097,Omar,Shah,oshah8@brightline.org,(512) 802-5564x99,31755,2/10/27,"25,950",314,QUALIFIED,"enterprise,churned",TRUE,priority
+C-1104,Jasper,Wolfe,jwolfe9@northwind.io,(5122) 601-1822,83460,10/29/26,$12650,313,Closed,,no,
+C-1111,Diego,Novak,dnovak10@northwind.io,(702) 523-6505,96848,8/12/26,40100.00,290,won,"PARTNER,STARTUP",0,see email
+C-1118,Vera,Lund,vlund11@altura.mx,702-756-7233,49665,5/10/27,"$ 20,200",378.0,PROPOSAL,"partner,churned",,
+C-1125,Nadia,Kaplan,nkaplan12@kestrel.dev,(617) 806-268,59409,12/28/26,"$36,550.00",327,qualified,"partner,churned",Yes,see email
+C-1132,Jasper,Moreau,jmoreau13@northwind.io,(303) 803-9493,91330,4/26/27,20750,220,,"vip,startup",N,check w/ ops
+C-1139,Ingrid,Fischer,ifischer14@northwind.io,6175918454,5451,11/17/26,"18,400",393,PROPOSAL,"vip,churned",TRUE,call back
+C-1146,Felix,Kaplan,fkaplan15@lumenyoga.co,(617) 708-6695,95682,5/18/27,$18550,26.0,Demo,vip,no,
+C-1153,Victor,Fischer,vfischer16@harborfreight.co.,617-813-9229,29217,11/17/26,3050.00,389,live demo,"vip,startup",0,
+C-1160,Hana,Nguyen,hnguyen17@brightline.org,617.836.6598,61571,1/11/27,"$ 22,200",34,qualiffied,"chuurned,startup,enterrprise",,priority
+C-1167,Ruth,Kovac,rkovac18@brightline.org,(512) 917-4725,21632,3/19/27,"$37,250.00",19,qualified,,Yes,per Dana
+C-1174,Chloe,Varga,cvarga19@harborfreight.co,5122523283,77140,1/30/27,41850,369.0,demonstration,partner,N,see email
+C-1181,Amir,Thorne,athorne20@northwind.io,(617) 778-7073,80920,4/30/27,"3,000",389,,"enterprise,churned",FALSE,
 C-1188,Ruth,Soto,rsoto21@harborfreight.co,303-911-2332,51736,TBD,$40500,334,Qualified,"enterprise,startup,vip",yes,see email
-C-1195,Mateo,Ibarra,mibarra22@northwind.io,702.598.9939,6859,25.4.2027,18000.00,299,new lead,,0,
-C-1202,Leila,Haddad,lhaddad23@fieldstone.com,(303) 427-6596,54402,11.10.2026,"$ 33,750",386.0,qualified,churned,true,priority
-C-1209,Oscar,Jansen,ojansen24@lumenyoga.co,7023114587,91507,17.3.2027,"$38,650.00",164,closed,"vip,enterrprise",Yes,see email
-C-1216,Vera,Varga,vvarga25@altura.mx,(206) 577-6002,14403,17.2.2027,27750,274,qualifying lead,startup,N,priority
-C-1223,Emil,Soto,esoto26@harborfreight.co,415-267-4615,81243,28.2.2027,"19,650",19,DEMO,"partner,churned",TRUE,per Dana
-C-1230,Samir,Tanaka,stanaka27@harborfreight.co,702.674.5163,77906,2026-12-20,$6300,127.0,Demo,,yes,check w/ ops
-C-1237,Paloma,Nguyen,pnguyen28@lumenyoga.co,(303) 832-4561,32102,13.1.2027,23000.00,175,live demo,vip,0,see email
-C-1244,Jon,Fischer,jfischer29@brightline.org,6177237149,42055,3.9.2026,"$ 45,300",108,QUALIFIED,"startup,enterprise",true,
-C-1251,Elena,Lindqvist,elindqvist30@juniperhq.com,(303) 340-2984,69176-5902,4.7.2026,"$28,850.00",276,closed,startup,Yes,
-C-1258,Yara,Ueda,yueda31@kestrel.dev,303-316-8292,68790,5 May 2027,10800,313.0,under contract,VIP,N,see email
-C-1265,Ingrid,Quint,iquint32@altura.mx,512.979.9894,44878,11.9.2026,"25,550",127,CLOSED,"partner,startup",TRUE,check w/ ops
-C-1272,Elena,Sato,esato33@lumenyoga.co,(206) 371-4155,71173,4.3.2027,$19300,n/a,Proposal,enterprise,yes,check w/ ops
-C-1279,Ruth,Petrov,rpetrov34@northwind.io,4159979454,7856,9.3.2027,22900.00,333,new lead,vip,0,priority
-C-1286,Hugo,Shah,hshah35@kestrel.dev,(617) 767-5029,51340,12.4.2027,"$ 36,700",258.0,demo,"vip,partner,churned",,call back
-C-1293,Maya,Almeida,malmeida36@lumenyoga.co,303-255-3859,37095,2.12.2026,"$12,300.00",182,proposal,,No,
-C-1300,Victor,Reyes,vreyes37@lumenyoga.co,415.599.9033,16990,24.3.2027,20750,260,demonstration,"enterprise,startup",Y,see email
-C-1307,Tobias,Ibarra,tibarra38@northwind.io,(303) 417-2738,40018,2026-12-29,"39,400",316,DEMO,"churrned,STARTUP",TRUE,per Dana
-C-1314,Bianca,Lund,blund39@juniperhq.com,5127419495,52679,25.4.2027,$2850,258.0,Qualified,vip,yes,per Dana
-C-1321,Bianca,Shah,bshah40@juniperhq.com,(702) 627-5773,29057,13.9.2026,11350.00,28,live demo,partner,1,priority
-C-1328,Nadia,Okafor,nokafor41@harborfreight.co,415-681-5517,22558,28.12.2026,"$ 37,700",206,proposaal,"enterprise,partner",,call back
-C-1335,Tobias,Mbeki,tmbeki42@harborfreight.co,206.967.6250,48847,2 Mar 2027,"$42,000.00",295,closed,"enterprise,churned",No,
-C-1342,Oscar,Fischer,ofischer43@kestrel.dev,(512) 503-1255,72890,20.12.2026,20400,252.0,under contract,"vip,startup",N,per Dana
-C-1349,Noor,Sato,n[sato44@kestrel.dev,6177278538,86662,1.9.2026,"22,300",60,CLOSED,"churned,partner",FALSE,call back
-C-1356,Ana,Wolfe,awolfe45@lumenyoga.co,(303) 371-2347,3863,8.1.2027,$41500,164,Proposal,,no,
-C-1363,Paloma,Coelho,pcoelho46@altura.mx,206-238-4612,51594,24.7.2026,39100.00,195,new lead,"churned,enterprise",0,check w/ ops
-C-1370,Rafael,Navarro,rnavarro47@harborfreight.co,512.340.5298,71264,8.2.2027,"$ 14,600",187.0,closed,partner,,
-C-1377,Bianca,Rossi,brossi48@lumenyoga.co,(303) 649-4843,16353,23.4.2027,"$14,700.00",329,closed,"startup,partner",Yes,see email
-C-1384,Priya,Coelho,pcoelho49@brightline.org,7024744814,76342,2026-07-15,21950,139,proposed terms,,Y,
-C-1391,Elena,Wolfe,ewolfe50@juniperhq.com,(512) 870-6710,72380,26.4.2027,"31,800",283,CLOSED,"partner,enterprise",TRUE,priority
-C-1398,Ruth,Duarte,rduarte51@lumenyoga.co,206-841-9516,25080,15.5.2027,$36850,367.0,Proposal,"enterprise,startup",yes,
-C-1405,Lena,Reyes,lreyes52@altura.mx,617.211.7495,7442,19.9.2026,21400.00,224,live demo,enterprise,0,
-C-1412,Hugo,Thorne,hthorne53@harborfreight.co,(512) 315-6500,18073,10 Apr 2027,"$ 36,600",392,colsed,,,see email
-C-1419,Hana,Tanaka,htanaka54@lumenyoga.co,5124793195,82318,17.8.2026,"$38,300.00",44,demo,,No,see email
-C-1426,Chloe,Ibarra,cibarra55@kestrel.dev,(702) 734-7849,99167,30.8.2026,TBD,120.0,qualifying lead,"vip,startup",Y,
-C-1433,Bianca,Fischer,bfischer56@lumenyoga.co,206-654-1701,32421,27.11.2026,"26,950",135,DEMO,churned,FALSE,see email
-C-1440,Elena,Kovac,ekovac57@lumenyoga.co,512.630.9980,98638,24.2.2027,$36500,335,Proposal,"startup,partner",no,per Dana
-C-1447,Ana,Jansen,ajansen58@kestrel.dev,(303) 315-2487,52241-2773,2.7.2026,34250.00,399,live demo,"partner,vip",0,see email
-C-1454,Tessa,Rahman,trahman59@altura.mx,7028672131,5129,17.8.2026,"$ 36,650",105.0,closed,vip,,
-C-1321,Ana,Moreau,amoreau60@lumenyoga.co,(303) 380-5482,79454,2027-03-11,"$46,800.00",155,demo,"enterprise,startup,partner",No,check w/ ops
-C-1468,Vera,Lund,vlund61@northwind.io,512-439-5822,17379,9.9.2026,20600,173,under contract,"startup,partner",N,priority
-C-1475,Lena,Nguyen,lnguyen62@altura.mx,617.701.2848,83489,5.5.2027,"9,400",364,QUALIFIED,"vip,partner,churned",TRUE,
-C-1482,Yara,Rahman,yrahman63@fieldstone.com,(617) 837-1319,82791,28.3.2027,$29200,49.0,Proposal,,no,call back
-C-1489,Carmen,Sato,csato64@juniperhq.com,3034729367,51184,25 Mar 2027,13300.00,91,new lead,"partner,vip",0,per Dana
-C-1496,Rafael,Tanaka,rtanaka65@brightline.org,(206) 939-9637,30305,15.3.2027,"$ 16,400",230,DEMO,"startup,vip",,
-C-1503,Leila,Shah,lshah66@juniperhq.com,512-899-6572,7949,20.3.2027,"$47,800.00",47,qualified,"CHURNED,startuup",No,
-C-1510,Maya,Shah,mshah67@northwind.io..,415.731.5676,39516,9.9.2026,7350,198.0,qualifying lead,,Y,
-C-1517,Vera,Duarte,vduarte68@juniperhq.com,(415) 905-3156,71223,4.7.2026,"34,050",260,PROPOSAL,churned,TRUE,call back
-C-1524,Emil,Ueda,eueda69@fieldstone.com,2065108853,26665,9.5.2027,$23950,397,Qualified,enterprise,no,see email
-C-1531,Felix,Moreau,fmoreau70@kestrel.dev,(206) 931-1182,78536,15.11.2026,39850.00,-4,live demo,"vip,enterprise",1,check w/ ops
-C-1538,Amir,Ueda,aueda71@northwind.io,303-291-2464,34791,2026-11-08,"$ 17,600",297.0,proposal,"vip,churned",,per Dana
-C-1545,Kwame,Vance,kvance72@altura.mx,617.426.1218,9098,8.4.2027,"$4,400.00",206,demo,,No,
-C-1552,Jasper,Vance,jvance73@harborfreight.co,(303) 899-5091,82848,29.12.2026,45200,319,demonstration,satrtup,N,per Dana
-C-1559,Samir,Wolfe,swolfe74@fieldstone.com,3034133650,52587,10.11.2026,"44,050",309,CLOSED,,FALSE,check w/ ops
-C-1566,Bianca,Osei,bosei75@fieldstone.com,(702) 257-8252,73792,29 Jan 2027,$14450,334.0,Proposal,partner,yes,priority
-C-1573,Felix,Nguyen,fnguyen76@altura.mx,206-543-7844,10838,1.10.2026,7900.00,236,quote sent,"churned,startup",0,
-,Dmitri,Duarte,dduarte77@brightline.org,415.307.2137,94975,8.8.2026,"$ 7,100",190,colsed,"enterprise,churned,vip",true,check w/ ops
-C-1587,Leila,Nguyen,lnguyen78@lumenyoga.co,(206) 755-3453,53663,24.1.2027,"$23,450.00",310,proposal,,No,
-C-1594,Oscar,Duarte,oduarte79@altura.mx,6175449489,87122,11.11.2026,21450,64.0,proposed terms,churned,Y,per Dana
-C-1601,Sofia,Zamora,szamora80@juniperhq.com,(206) 917-5846,95465,23.2.2027,"16,850",104,DEMO,"STARTUP,parnter",FALSE,
-C-1608,Oscar,Castillo,ocastillo81@fieldstone.com,617-456-5744,92648,12.12.2026,$32100,299,Demo,,no,call back
-C-1615,Marcus,Novak,mnovak82@altura.mx,512.804.6252,87120,2026-08-01,20100.00,146,live demo,"churned,partner",1,
-C-1622,Samir,Zamora,szamora83@northwind.io,(702) 540-5788,37841,17.5.2027,"$ 31,800",7.0,deemo,partner,true,check w/ ops
-C-1629,Victor,Lund,vlund84@northwind.io,2067416691,4101,14.9.2026,"$42,400.00",17,demo,vip,No,
-C-1636,Ingrid,Lindqvist,ilindqvist85@altura.mx,(702) 787-3999,27084,28.2.2027,11900,379,demonstration,enterprise,Y,priority
-C-1643,Oscar,Zamora,ozamora86@kestrel.dev,303-606-8954,69258,10 Jan 2027,"40,000",144,PROPOSAL,vip,FALSE,
-C-1650,Vera,Marsh,vmarsh87@northwind.io,415.608.9396,372826,23.10.2026,$14450,42.0,Proposal,chhurned,yes,
-C-1657,Jon,Osei,josei88@northwind.io,(206) 431-6574,65755,21.7.2026,12550.00,246,quote sent,,1,see email
-C-1664,Tobias,Mbeki,tmbeki89@juniperhq.com,7026057021,26209,28.11.2026,"$ 3,250",37,qualifiied,"enterprise,churned,partner",,
-C-1671,Tessa,Shah,tshah90@kestrel.dev,(617) 740-3839,18061,14.9.2026,"$37,950.00",128,closed,,No,per Dana
-C-1678,Leila,Jansen,ljansen91@brightline.org,617-302-8270,53417,6.8.2026,20400,344.0,qualifying lead,,Y,
-C-1685,Kwame,Hale,khale92@fieldstone.com,415.435.9862,38004,15.5.2027,"27,750",108,PROPOSAL,"partner,enterprise",TRUE,see email
-C-1692,Tessa,Hale,thale93@juniperhq.com,(617) 703-9314,7270,2026-10-03,$39900,263,Qualified,"vip,churned",yes,
-C-1699,Lena,Lund,,5123495456,85909,27.2.2027,4700.00,320,quote sent,"enetrprise,vip,partenr",0,
-C-1706,Jon,Castillo,jcastillo95@kestrel.dev,(617) 276-7171,95800433,23.7.2026,"$ 36,850",117.0,demo,"enterprise,startup",,per Dana
-C-1713,Elena,Larsen,elarsen96@juniperhq.com,617-630-4738,90990,6.1.2027,"$36,900.00",316,demo,startup,No,
-C-1720,Tobias,Zamora,tzamora97@brightline.org,206.749.8937,17005,12 May 2027,26350,125,proposed terms,enterprise,Y,
-C-1727,Elena,Haddad,ehaddad98@altura.mx,(702) 561-9539,31485,12.1.2027,"2,100",296,DEMO,"enterprise,vip,startup",FALSE,see email
-C-1734,Bianca,Rossi,brossi99@fieldstone.com,2063211781,3934,8.4.2027,$27850,192.0,Closed,,yes,see email
+C-1195,Mateo,Ibarra,mibarra22@northwind.io,702.598.9939,6859,4/25/27,18000.00,299,new lead,,0,
+C-1202,Leila,Haddad,lhaddad23@fieldstone.com,(303) 427-6596,54402,10/11/26,"$ 33,750",386.0,qualified,churned,true,priority
+C-1209,Oscar,Jansen,ojansen24@lumenyoga.co,7023114587,91507,3/17/27,"$38,650.00",164,closed,"vip,enterrprise",Yes,see email
+C-1216,Vera,Varga,vvarga25@altura.mx,(206) 577-6002,14403,2/17/27,27750,274,qualifying lead,startup,N,priority
+C-1223,Emil,Soto,esoto26@harborfreight.co,415-267-4615,81243,2/28/27,"19,650",19,DEMO,"partner,churned",TRUE,per Dana
+C-1230,Samir,Tanaka,stanaka27@harborfreight.co,702.674.5163,77906,12/20/26,$6300,127.0,Demo,,yes,check w/ ops
+C-1237,Paloma,Nguyen,pnguyen28@lumenyoga.co,(303) 832-4561,32102,1/13/27,23000.00,175,live demo,vip,0,see email
+C-1244,Jon,Fischer,jfischer29@brightline.org,6177237149,42055,9/3/26,"$ 45,300",108,QUALIFIED,"startup,enterprise",true,
+C-1251,Elena,Lindqvist,elindqvist30@juniperhq.com,(303) 340-2984,69176-5902,7/4/26,"$28,850.00",276,closed,startup,Yes,
+C-1258,Yara,Ueda,yueda31@kestrel.dev,303-316-8292,68790,5/5/27,10800,313.0,under contract,VIP,N,see email
+C-1265,Ingrid,Quint,iquint32@altura.mx,512.979.9894,44878,9/11/26,"25,550",127,CLOSED,"partner,startup",TRUE,check w/ ops
+C-1272,Elena,Sato,esato33@lumenyoga.co,(206) 371-4155,71173,3/4/27,$19300,n/a,Proposal,enterprise,yes,check w/ ops
+C-1279,Ruth,Petrov,rpetrov34@northwind.io,4159979454,7856,3/9/27,22900.00,333,new lead,vip,0,priority
+C-1286,Hugo,Shah,hshah35@kestrel.dev,(617) 767-5029,51340,4/12/27,"$ 36,700",258.0,demo,"vip,partner,churned",,call back
+C-1293,Maya,Almeida,malmeida36@lumenyoga.co,303-255-3859,37095,12/2/26,"$12,300.00",182,proposal,,No,
+C-1300,Victor,Reyes,vreyes37@lumenyoga.co,415.599.9033,16990,3/24/27,20750,260,demonstration,"enterprise,startup",Y,see email
+C-1307,Tobias,Ibarra,tibarra38@northwind.io,(303) 417-2738,40018,12/29/26,"39,400",316,DEMO,"churrned,STARTUP",TRUE,per Dana
+C-1314,Bianca,Lund,blund39@juniperhq.com,5127419495,52679,4/25/27,$2850,258.0,Qualified,vip,yes,per Dana
+C-1321,Bianca,Shah,bshah40@juniperhq.com,(702) 627-5773,29057,9/13/26,11350.00,28,live demo,partner,1,priority
+C-1328,Nadia,Okafor,nokafor41@harborfreight.co,415-681-5517,22558,12/28/26,"$ 37,700",206,proposaal,"enterprise,partner",,call back
+C-1335,Tobias,Mbeki,tmbeki42@harborfreight.co,206.967.6250,48847,3/2/27,"$42,000.00",295,closed,"enterprise,churned",No,
+C-1342,Oscar,Fischer,ofischer43@kestrel.dev,(512) 503-1255,72890,12/20/26,20400,252.0,under contract,"vip,startup",N,per Dana
+C-1349,Noor,Sato,n[sato44@kestrel.dev,6177278538,86662,9/1/26,"22,300",60,CLOSED,"churned,partner",FALSE,call back
+C-1356,Ana,Wolfe,awolfe45@lumenyoga.co,(303) 371-2347,3863,1/8/27,$41500,164,Proposal,,no,
+C-1363,Paloma,Coelho,pcoelho46@altura.mx,206-238-4612,51594,7/24/26,39100.00,195,new lead,"churned,enterprise",0,check w/ ops
+C-1370,Rafael,Navarro,rnavarro47@harborfreight.co,512.340.5298,71264,2/8/27,"$ 14,600",187.0,closed,partner,,
+C-1377,Bianca,Rossi,brossi48@lumenyoga.co,(303) 649-4843,16353,4/23/27,"$14,700.00",329,closed,"startup,partner",Yes,see email
+C-1384,Priya,Coelho,pcoelho49@brightline.org,7024744814,76342,7/15/26,21950,139,proposed terms,,Y,
+C-1391,Elena,Wolfe,ewolfe50@juniperhq.com,(512) 870-6710,72380,4/26/27,"31,800",283,CLOSED,"partner,enterprise",TRUE,priority
+C-1398,Ruth,Duarte,rduarte51@lumenyoga.co,206-841-9516,25080,5/15/27,$36850,367.0,Proposal,"enterprise,startup",yes,
+C-1405,Lena,Reyes,lreyes52@altura.mx,617.211.7495,7442,9/19/26,21400.00,224,live demo,enterprise,0,
+C-1412,Hugo,Thorne,hthorne53@harborfreight.co,(512) 315-6500,18073,4/10/27,"$ 36,600",392,colsed,,,see email
+C-1419,Hana,Tanaka,htanaka54@lumenyoga.co,5124793195,82318,8/17/26,"$38,300.00",44,demo,,No,see email
+C-1426,Chloe,Ibarra,cibarra55@kestrel.dev,(702) 734-7849,99167,8/30/26,TBD,120.0,qualifying lead,"vip,startup",Y,
+C-1433,Bianca,Fischer,bfischer56@lumenyoga.co,206-654-1701,32421,11/27/26,"26,950",135,DEMO,churned,FALSE,see email
+C-1440,Elena,Kovac,ekovac57@lumenyoga.co,512.630.9980,98638,2/24/27,$36500,335,Proposal,"startup,partner",no,per Dana
+C-1447,Ana,Jansen,ajansen58@kestrel.dev,(303) 315-2487,52241-2773,7/2/26,34250.00,399,live demo,"partner,vip",0,see email
+C-1454,Tessa,Rahman,trahman59@altura.mx,7028672131,5129,8/17/26,"$ 36,650",105.0,closed,vip,,
+C-1321,Ana,Moreau,amoreau60@lumenyoga.co,(303) 380-5482,79454,3/11/27,"$46,800.00",155,demo,"enterprise,startup,partner",No,check w/ ops
+C-1468,Vera,Lund,vlund61@northwind.io,512-439-5822,17379,9/9/26,20600,173,under contract,"startup,partner",N,priority
+C-1475,Lena,Nguyen,lnguyen62@altura.mx,617.701.2848,83489,5/5/27,"9,400",364,QUALIFIED,"vip,partner,churned",TRUE,
+C-1482,Yara,Rahman,yrahman63@fieldstone.com,(617) 837-1319,82791,3/28/27,$29200,49.0,Proposal,,no,call back
+C-1489,Carmen,Sato,csato64@juniperhq.com,3034729367,51184,3/25/27,13300.00,91,new lead,"partner,vip",0,per Dana
+C-1496,Rafael,Tanaka,rtanaka65@brightline.org,(206) 939-9637,30305,3/15/27,"$ 16,400",230,DEMO,"startup,vip",,
+C-1503,Leila,Shah,lshah66@juniperhq.com,512-899-6572,7949,3/20/27,"$47,800.00",47,qualified,"CHURNED,startuup",No,
+C-1510,Maya,Shah,mshah67@northwind.io..,415.731.5676,39516,9/9/26,7350,198.0,qualifying lead,,Y,
+C-1517,Vera,Duarte,vduarte68@juniperhq.com,(415) 905-3156,71223,7/4/26,"34,050",260,PROPOSAL,churned,TRUE,call back
+C-1524,Emil,Ueda,eueda69@fieldstone.com,2065108853,26665,5/9/27,$23950,397,Qualified,enterprise,no,see email
+C-1531,Felix,Moreau,fmoreau70@kestrel.dev,(206) 931-1182,78536,11/15/26,39850.00,-4,live demo,"vip,enterprise",1,check w/ ops
+C-1538,Amir,Ueda,aueda71@northwind.io,303-291-2464,34791,11/8/26,"$ 17,600",297.0,proposal,"vip,churned",,per Dana
+C-1545,Kwame,Vance,kvance72@altura.mx,617.426.1218,9098,4/8/27,"$4,400.00",206,demo,,No,
+C-1552,Jasper,Vance,jvance73@harborfreight.co,(303) 899-5091,82848,12/29/26,45200,319,demonstration,satrtup,N,per Dana
+C-1559,Samir,Wolfe,swolfe74@fieldstone.com,3034133650,52587,11/10/26,"44,050",309,CLOSED,,FALSE,check w/ ops
+C-1566,Bianca,Osei,bosei75@fieldstone.com,(702) 257-8252,73792,1/29/27,$14450,334.0,Proposal,partner,yes,priority
+C-1573,Felix,Nguyen,fnguyen76@altura.mx,206-543-7844,10838,10/1/26,7900.00,236,quote sent,"churned,startup",0,
+,Dmitri,Duarte,dduarte77@brightline.org,415.307.2137,94975,8/8/26,"$ 7,100",190,colsed,"enterprise,churned,vip",true,check w/ ops
+C-1587,Leila,Nguyen,lnguyen78@lumenyoga.co,(206) 755-3453,53663,1/24/27,"$23,450.00",310,proposal,,No,
+C-1594,Oscar,Duarte,oduarte79@altura.mx,6175449489,87122,11/11/26,21450,64.0,proposed terms,churned,Y,per Dana
+C-1601,Sofia,Zamora,szamora80@juniperhq.com,(206) 917-5846,95465,2/23/27,"16,850",104,DEMO,"STARTUP,parnter",FALSE,
+C-1608,Oscar,Castillo,ocastillo81@fieldstone.com,617-456-5744,92648,12/12/26,$32100,299,Demo,,no,call back
+C-1615,Marcus,Novak,mnovak82@altura.mx,512.804.6252,87120,8/1/26,20100.00,146,live demo,"churned,partner",1,
+C-1622,Samir,Zamora,szamora83@northwind.io,(702) 540-5788,37841,5/17/27,"$ 31,800",7.0,deemo,partner,true,check w/ ops
+C-1629,Victor,Lund,vlund84@northwind.io,2067416691,4101,9/14/26,"$42,400.00",17,demo,vip,No,
+C-1636,Ingrid,Lindqvist,ilindqvist85@altura.mx,(702) 787-3999,27084,2/28/27,11900,379,demonstration,enterprise,Y,priority
+C-1643,Oscar,Zamora,ozamora86@kestrel.dev,303-606-8954,69258,1/10/27,"40,000",144,PROPOSAL,vip,FALSE,
+C-1650,Vera,Marsh,vmarsh87@northwind.io,415.608.9396,372826,10/23/26,$14450,42.0,Proposal,chhurned,yes,
+C-1657,Jon,Osei,josei88@northwind.io,(206) 431-6574,65755,7/21/26,12550.00,246,quote sent,,1,see email
+C-1664,Tobias,Mbeki,tmbeki89@juniperhq.com,7026057021,26209,11/28/26,"$ 3,250",37,qualifiied,"enterprise,churned,partner",,
+C-1671,Tessa,Shah,tshah90@kestrel.dev,(617) 740-3839,18061,9/14/26,"$37,950.00",128,closed,,No,per Dana
+C-1678,Leila,Jansen,ljansen91@brightline.org,617-302-8270,53417,8/6/26,20400,344.0,qualifying lead,,Y,
+C-1685,Kwame,Hale,khale92@fieldstone.com,415.435.9862,38004,5/15/27,"27,750",108,PROPOSAL,"partner,enterprise",TRUE,see email
+C-1692,Tessa,Hale,thale93@juniperhq.com,(617) 703-9314,7270,10/3/26,$39900,263,Qualified,"vip,churned",yes,
+C-1699,Lena,Lund,,5123495456,85909,2/27/27,4700.00,320,quote sent,"enetrprise,vip,partenr",0,
+C-1706,Jon,Castillo,jcastillo95@kestrel.dev,(617) 276-7171,95800433,7/23/26,"$ 36,850",117.0,demo,"enterprise,startup",,per Dana
+C-1713,Elena,Larsen,elarsen96@juniperhq.com,617-630-4738,90990,1/6/27,"$36,900.00",316,demo,startup,No,
+C-1720,Tobias,Zamora,tzamora97@brightline.org,206.749.8937,17005,5/12/27,26350,125,proposed terms,enterprise,Y,
+C-1727,Elena,Haddad,ehaddad98@altura.mx,(702) 561-9539,31485,1/12/27,"2,100",296,DEMO,"enterprise,vip,startup",FALSE,see email
+C-1734,Bianca,Rossi,brossi99@fieldstone.com,2063211781,3934,4/8/27,$27850,192.0,Closed,,yes,see email
