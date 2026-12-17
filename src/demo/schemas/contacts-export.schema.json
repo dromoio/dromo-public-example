@@ -5,12 +5,19 @@
     {
       "label": "Contact ID",
       "key": "contact_id",
+      "description": "Must be unique. Format C-1234.",
+      "requireMapping": true,
       "validators": [
         {
           "validate": "required"
         },
         {
           "validate": "unique"
+        },
+        {
+          "validate": "regex_match",
+          "regex": "^C-\\d{4}$",
+          "errorMessage": "Use the format C-1234."
         }
       ]
     },
@@ -35,9 +42,13 @@
         "E-mail"
       ],
       "type": "email",
+      "description": "One address per row. Repeats are flagged.",
       "validators": [
         {
           "validate": "required"
+        },
+        {
+          "validate": "unique_case_insensitive"
         }
       ]
     },
@@ -53,7 +64,8 @@
           "country": "US",
           "format": "national"
         }
-      ]
+      ],
+      "description": "US numbers in any common format."
     },
     {
       "label": "ZIP code",
@@ -61,7 +73,8 @@
       "alternateMatches": [
         "Zip"
       ],
-      "type": "us-zip-code"
+      "type": "us-zip-code",
+      "description": "Five digits. A lost leading zero is put back."
     },
     {
       "label": "Customer since",
@@ -69,7 +82,8 @@
       "alternateMatches": [
         "Date Activated"
       ],
-      "type": "date"
+      "type": "date",
+      "description": "Dates like 7/10/26 or 2026-07-10."
     },
     {
       "label": "Deal value",
@@ -80,7 +94,8 @@
       "type": [
         "number",
         "usd"
-      ]
+      ],
+      "description": "Numbers with or without $ and commas."
     },
     {
       "label": "Seats",
@@ -91,12 +106,14 @@
           "preset": "integer",
           "min": 0
         }
-      ]
+      ],
+      "description": "A whole number, 0 or more."
     },
     {
       "label": "Deal stage",
       "key": "deal_stage",
       "type": "select",
+      "description": "One of: Qualified, Demo, Proposal, Closed.",
       "validators": [
         {
           "validate": "required"
@@ -142,6 +159,7 @@
       "label": "Tags",
       "key": "tags",
       "type": "multi-select",
+      "description": "One or more, separated by commas.",
       "selectOptions": [
         {
           "label": "VIP",
@@ -171,7 +189,8 @@
       "alternateMatches": [
         "Opt in"
       ],
-      "type": "checkbox"
+      "type": "checkbox",
+      "description": "Yes or no."
     }
   ],
   "computedField": {

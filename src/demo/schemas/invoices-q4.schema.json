@@ -8,12 +8,19 @@
       "alternateMatches": [
         "Invoice"
       ],
+      "description": "Must be unique. Format INV-1234.",
+      "requireMapping": true,
       "validators": [
         {
           "validate": "required"
         },
         {
           "validate": "unique"
+        },
+        {
+          "validate": "regex_match",
+          "regex": "^INV-\\d{4}$",
+          "errorMessage": "Use the format INV-1234."
         }
       ]
     },
@@ -35,9 +42,13 @@
         "AP E-mail"
       ],
       "type": "email",
+      "description": "One address per row. Repeats are flagged.",
       "validators": [
         {
           "validate": "required"
+        },
+        {
+          "validate": "unique_case_insensitive"
         }
       ]
     },
@@ -53,7 +64,8 @@
           "country": "US",
           "format": "national"
         }
-      ]
+      ],
+      "description": "US numbers in any common format."
     },
     {
       "label": "Billing ZIP code",
@@ -61,7 +73,8 @@
       "alternateMatches": [
         "Bill ZIP"
       ],
-      "type": "us-zip-code"
+      "type": "us-zip-code",
+      "description": "Five digits. A lost leading zero is put back."
     },
     {
       "label": "Due date",
@@ -69,7 +82,8 @@
       "alternateMatches": [
         "Due"
       ],
-      "type": "date"
+      "type": "date",
+      "description": "Dates like 7/10/26 or 2026-07-10."
     },
     {
       "label": "Unit price",
@@ -80,7 +94,8 @@
       "type": [
         "number",
         "usd"
-      ]
+      ],
+      "description": "Numbers with or without $ and commas."
     },
     {
       "label": "Quantity",
@@ -94,12 +109,14 @@
           "preset": "integer",
           "min": 0
         }
-      ]
+      ],
+      "description": "A whole number, 0 or more."
     },
     {
       "label": "Status",
       "key": "status",
       "type": "select",
+      "description": "One of: Paid, Pending, Overdue, Disputed.",
       "validators": [
         {
           "validate": "required"
@@ -146,6 +163,7 @@
         "Terms"
       ],
       "type": "multi-select",
+      "description": "One or more, separated by commas.",
       "selectOptions": [
         {
           "label": "ACH",
@@ -168,7 +186,8 @@
     {
       "label": "Tax exempt",
       "key": "tax_exempt",
-      "type": "checkbox"
+      "type": "checkbox",
+      "description": "Yes or no."
     }
   ],
   "computedField": {
