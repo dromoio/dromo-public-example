@@ -113,7 +113,7 @@ export default class DemoLogic {
     const d = [X.name, X.short, X.noun, X.file, X.title], SX = X.stats, IDN = X.idn;
     const fx1 = (kind) => F.findIndex((f) => f.kind === kind), iID = fx1('id'), iNU = fx1('money'), iDT = fx1('date'), iSE = fx1('select'), iEM = fx1('email'), iIN = fx1('int'), iMU = fx1('multi'), iPH = fx1('phone'), iZP = fx1('zip'), iBO = fx1('bool');
     const role = (i) => [F[i].h, F[i].l, F[i].k];
-    const ID = role(iID), NU = role(iNU), DT = role(iDT), EM = role(iEM), SE = role(iSE).concat([F[iSE].opts.map((o) => o[0]), X.pairs.map((p) => p[0])]);
+    const ID = role(iID), NU = role(iNU), EM = role(iEM), SE = role(iSE).concat([F[iSE].opts.map((o) => o[0]), X.pairs.map((p) => p[0])]);
     // an example of a cell Dromo changed in a column, from the rows on screen
     const exLof = (cs) => cs.find((c) => c.r.indexOf(',') > -1) || cs[0];
     const ex = (i) => { const c = R5.map((r) => r[i]).filter((c) => c.s === 'fix'); return c.length ? c : [{ r: '', d: '' }]; };
