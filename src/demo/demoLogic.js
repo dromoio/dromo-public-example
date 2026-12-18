@@ -39,7 +39,7 @@ export const BRAND_DEFAULT = '#0F766E';
 const hex6 = (c) => (/^#?[0-9a-fA-F]{6}$/.test(String(c || '')) ? '#' + String(c).replace('#', '').toUpperCase() : null);
 
 // Field types the page offers under Your fields: [type, label in the editor].
-export const TYPES = [['string', 'string'], ['email', 'email'], ['phone-number', 'phone number (US)'], ['us-zip-code', 'US ZIP code'], ['date', 'date'], ['usd', 'number (usd)'], ['integer', 'number (whole, 0 or more)'], ['number', 'number'], ['url', 'url'], ['checkbox', 'checkbox'], ['select', 'select'], ['multi-select', 'multi-select']];
+export const TYPES = [['string', 'string'], ['email', 'email'], ['phone-number', 'phone number (US)'], ['us-zip-code', 'US ZIP code'], ['date', 'date'], ['usd', 'number (USD)'], ['integer', 'number (whole, 0 or more)'], ['number', 'number'], ['url', 'URL'], ['checkbox', 'checkbox'], ['select', 'select'], ['multi-select', 'multi-select']];
 // The type each kind of column in the sample files is imported as.
 const KT = { id: 'string', text: 'string', email: 'email', phone: 'phone-number', zip: 'us-zip-code', date: 'date', money: 'usd', int: 'integer', select: 'select', multi: 'multi-select', bool: 'checkbox' };
 // What each type is on the real importer, and how the code sample writes it.
@@ -115,7 +115,10 @@ export default class DemoLogic {
     const role = (i) => [F[i].h, F[i].l, F[i].k];
     const ID = role(iID), NU = role(iNU), DT = role(iDT), EM = role(iEM), SE = role(iSE).concat([F[iSE].opts.map((o) => o[0]), X.pairs.map((p) => p[0])]);
     // an example of a cell Dromo changed in a column, from the rows on screen
+    const exLof = (cs) => cs.find((c) => c.r.indexOf(',') > -1) || cs[0];
     const ex = (i) => { const c = R5.map((r) => r[i]).filter((c) => c.s === 'fix'); return c.length ? c : [{ r: '', d: '' }]; };
+    const exL = exLof(ex(iMU));
+    const MC = (() => { const pref = [iNU, iDT, iPH].map((k) => F[k]); const diff = F.filter((f) => f.h.toLowerCase() !== f.l.toLowerCase()); const out = pref.filter((f) => diff.indexOf(f) > -1); diff.forEach((f) => { if (out.length < 3 && out.indexOf(f) < 0) out.push(f); }); return out.length ? out : pref; })();
     const CP = X.comp, P2 = [X.pairs[0]].concat(X.pairs.filter((p) => p[1] !== X.pairs[0][1]).slice(0, 1));
     const TPL = slug(d[2]).replace(/_/g, '-');
     const hl = s.dmode === 1, own = !!s.dmo && !hl;
@@ -132,7 +135,7 @@ export default class DemoLogic {
         ['idata', 'Start from rows in your app', 'initialData', 'Open the importer on data you already hold, with no file at all.', 'top', 'initialData: rowsFromYourApp, // objects keyed by your field keys', false],
         ['sheet', 'Pick the sheet for them', 'uploadStep.sheetOverride', 'A workbook with several sheets opens on the one you name.', 'up', 'sheetOverride: "Data",', false],
         ['delim', 'Set the delimiter', 'delimiter', 'Dromo detects the delimiter. Set it when you already know it, such as a pipe.', 'top', 'delimiter: "|",', false],
-        ['xml', 'Shape XML files', 'xmlParsingOptions', 'Say which XML tags repeat and what each one is called as a column.', 'top', ['xmlParsingOptions: {', '  forceArrayTags: ["' + slug(d[2]).replace(/s$/, '') + '"],', '  headerAlias: { ' + EM[2] + ': "' + EM[1] + '" },', '},'], false]]],
+        ['xml', 'Shape XML files', 'xmlParsingOptions', 'Say which XML tags repeat and what each one is called as a column.', 'top', ['xmlParsingOptions: {', '  forceArrayTags: ["' + slug(d[2]).replace(/ies$/, 'y').replace(/s$/, '') + '"],', '  headerAlias: { ' + EM[2] + ': "' + EM[1] + '" },', '},'], false]]],
       ['Column matching', [
         ['fuzzy', 'Suggested matches', 'matchingStep.fuzzyMatchHeaders', 'Dromo suggests a match for each column. Off means exact names only.', 'ma', 'fuzzyMatchHeaders: false,', true],
         ['map', 'Remember column matches', 'autoMapHeaders', 'Later files for the same import map themselves. AI match suggestions need this on too.', 'top', 'autoMapHeaders: true,', false],
@@ -166,12 +169,12 @@ export default class DemoLogic {
         ['confirm', 'Your own confirm message', 'stepHooks: REVIEW_STEP_PRE_SUBMIT', 'Say what the import will do before your user confirms, with your own button text.', 'prop', '', false],
         ['bfin', 'Stop an import at the end', 'beforeFinish', 'Your code gets the last word. Return a message and the user stays on review.', 'prop', '', false],
         ['cstep', 'Add your own step', 'customSteps', 'Your own screen inside the importer, after any of three steps.', 'prop', '', false],
-        ['parser', 'PDF and other formats', 'fileParsers', 'CSV, TSV, Excel and XML work as is. Your parser opens it to anything else.', 'prop', '', false],
+        ['parser', 'PDF and other formats', 'fileParsers', 'CSV, TSV, Excel and XML work as is. Your parser opens the importer to anything else.', 'prop', '', false],
         ['uev', 'Hear every button click', 'onUserEvent', 'Send importer clicks to your own analytics.', 'prop', '', false]]],
       ['Words and labels', [
         ['title', 'Your own title', 'title', 'Replace "Add ' + IDN + '" at the top of the importer.', 'top', 'title: "Import your ' + d[2] + '",', true],
         ['textui', 'Rename the steps', 'textOverrides.ui', 'Your own step names, titles and subtitles.', 'txt', '', false],
-        ['helpall', 'Help text on every step', 'matchingStep.helpText, reviewStep.helpText', 'Guidance on matching, bulk fix and review, not only on upload.', 'hlp', '', false],
+        ['helpall', 'Help text on every step', 'matchingStep.helpText, matchValuesStep.helpText, reviewStep.helpText', 'Guidance on matching, bulk fix and review, not only on upload.', 'hlp', '', false],
         ['proc', 'A message while your checks run', 'reviewStep.processingText', 'Shown while your hooks run before review.', 're', 'processingText: "Checking your ' + d[2] + ' against your account.",', false]]],
       ['Data and delivery', [
         ['full', 'Keep imports in your Dromo dashboard', 'backendSyncMode: "FULL_DATA"', 'Private Mode is the default. Turn this on in your own app to see each import and its file in the dashboard.', 'sync', '', false],
@@ -461,12 +464,12 @@ export default class DemoLogic {
       dmHead: F.map((f) => f.h).concat([X.extra]).map((h) => ({ t: h })),
       dmGrid: [].concat.apply([], R5.map((r, ri) => r.map((c) => ({ t: c.r, cls: 'dmc' + (c.s === 'bad' ? ' bad' : c.s === 'fix' ? ' fix' : '') })).concat([{ t: X.notes5[ri], cls: 'dmc' }]))),
       dmSteps: [['Finds the header row', hl ? 'A title line sits above the header. Dromo works out that the header is on row 2.' : 'A title line sits above the header. Dromo pre-selects row 2 and your user confirms it.'],
-        ['Matches your columns', q(NU[0]) + ' to ' + NU[1] + ', ' + q(DT[0]) + ' to ' + DT[1] + ', ' + q(F[iPH].h) + ' to ' + F[iPH].l + '. The schema lists the names this file uses.' + (hl ? '' : ' For any other name Dromo suggests a match and your user confirms it.')],
+        ['Matches your columns', MC.map((f) => q(f.h) + ' to ' + f.l).join(', ') + '. The schema lists the names this file uses.' + (hl ? '' : ' For any other name Dromo suggests a match and your user confirms it.')],
         ['Sets aside what you did not ask for', 'The ' + q(X.extra) + ' column is not in your schema, so it is not imported.'],
         ['Reads numbers as people type them', q(ex(iNU)[0].r) + ' becomes ' + ex(iNU)[0].d + '. ' + q(ex(iIN)[0].r) + ' becomes ' + ex(iIN)[0].d + '.'],
         ['Turns every date into one format', R5.filter((r) => r[iDT].s === 'fix').slice(0, 2).map((r) => q(r[iDT].r)).join(' and ') + ' become ' + R5.filter((r) => r[iDT].s === 'fix').slice(0, 2).map((r) => r[iDT].d).join(' and ') + '.'],
         ['Maps values to your options', P2.map((p) => q(p[0]) + ' becomes ' + p[1]).join(' and ') + ', across the whole column at once.'],
-        ['Splits lists into separate values', q(ex(iMU)[0].r) + ' becomes ' + ex(iMU)[0].d + ', each one checked against your options.'],
+        ['Splits lists into separate values', q(exL.r) + ' becomes ' + exL.d + ', each one checked against your options.'],
         ['Turns yes and no into true and false', '"Y", "TRUE" and "1" all become a ticked box in ' + F[iBO].l + '.'],
         ['Formats phone numbers', q(ex(iPH)[0].r) + ' becomes ' + ex(iPH)[0].d + '.'],
         ['Repairs ZIP codes', R5.filter((r) => r[iZP].s === 'fix').slice(0, 2).map((r) => q(r[iZP].r) + ' becomes ' + r[iZP].d).join(' and ') + '.'],
@@ -496,11 +499,11 @@ export default class DemoLogic {
       dmFields: curF, dmImportId: IDN, dmIndustry: LK[di], dmIndustryName: d[0],
       dmBFFrom: s.dmcf ? 'Your fields, started from the ' + d[1] + ' fields' : 'Starting from the ' + d[1] + ' fields', dmBAdd: () => { const n = curF.filter((f) => /^new_field_\d+$/.test(f.key)).length + 1; this.setState({ dmcf: curF.concat([{ label: 'New field ' + n, key: 'new_field_' + n, type: 'string', required: false, unique: false }]), res: null }); }, dmBRun: () => { this.setState({ dmode: 0, dmr: false, dmhs: 0, dmfx: false, dmrt: undefined, res: null }); this.hooks.open('your fields'); }, dmBShare: () => { this.hooks.share(curF); this.setState({ dmbs: true }); setTimeout(() => this.setState({ dmbs: false }), 2000); }, dmBShareL: s.dmbs ? 'Link copied' : 'Copy share link', dmBReset: s.dmcf ? () => this.setState({ dmcf: null, res: null }) : null,
       dmMore: [['Hooks', 'Your own rules, in your own code. Check a value against your database, fill a field from two others, or warn on anything over a limit.', D + '/reference/hooks'],
-        ['Custom steps', 'Add your own screen inside the import, after header selection or column matching.', D + '/guides/custom-steps'],
+        ['Custom steps', 'Add your own screen inside the import, after header selection, column matching or value matching.', D + '/guides/custom-steps'],
         ['PDF and other files', 'CSV, TSV, Excel and XML work out of the box. A custom file parser opens the importer to PDF or any other format.', D + '/reference/custom-file-parsers'],
         ['Check against your own data', 'Validate a value against your database while your user is still on the review screen.', D + '/guides/validate-external-data'],
         ['Rules across rows', 'Catch what a single cell cannot show, such as a total that does not add up across rows.', D + '/guides/validate-multiple-rows'],
-        ['Bring your own AI', 'Run column matching and transformations on your own OpenAI, Anthropic, Amazon Bedrock or Google Gemini key, or turn AI off.', D + '/guides/bring-your-own-ai'],
+        ['Bring your own AI', 'Run column matching and transformations on your own OpenAI, Azure OpenAI, Anthropic, Amazon Bedrock or Google Gemini key, or turn AI off.', D + '/guides/bring-your-own-ai'],
         ['Bring your own storage', 'Keep imported files in your own bucket.', D + '/guides/bring-your-own-storage'],
         ['Webhooks', 'Your systems hear about every finished import.', D + '/reference/webhooks'],
         ['User events', 'Know when your user clicks a button inside the importer, and react in your own app.', D + '/reference/on-user-event'],
