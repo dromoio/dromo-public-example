@@ -198,8 +198,8 @@
       empty.style.display = pendingFields.length ? 'none' : 'block';
       pendingFields.forEach((f, i) => {
         const detail = f.type === 'select'
-          ? ` — select (${f.selectOptions.length} option${f.selectOptions.length !== 1 ? 's' : ''})`
-          : ' — string';
+          ? `, select (${f.selectOptions.length} option${f.selectOptions.length !== 1 ? 's' : ''})`
+          : ', string';
         const li = document.createElement('li');
         li.innerHTML = `<span><strong>${f.label}</strong>${detail}</span>
           <button onclick="removeField(${i})">×</button>`;

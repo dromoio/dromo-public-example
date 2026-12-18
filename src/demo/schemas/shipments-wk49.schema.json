@@ -8,12 +8,19 @@
       "alternateMatches": [
         "Order"
       ],
+      "description": "Must be unique. Format SO-1234.",
+      "requireMapping": true,
       "validators": [
         {
           "validate": "required"
         },
         {
           "validate": "unique"
+        },
+        {
+          "validate": "regex_match",
+          "regex": "^SO-\\d{4}$",
+          "errorMessage": "Use the format SO-1234."
         }
       ]
     },
@@ -32,9 +39,13 @@
         "Contact E-mail"
       ],
       "type": "email",
+      "description": "One address per row. Repeats are flagged.",
       "validators": [
         {
           "validate": "required"
+        },
+        {
+          "validate": "unique_case_insensitive"
         }
       ]
     },
@@ -50,7 +61,8 @@
           "country": "US",
           "format": "national"
         }
-      ]
+      ],
+      "description": "US numbers in any common format."
     },
     {
       "label": "Destination ZIP code",
@@ -58,12 +70,14 @@
       "alternateMatches": [
         "Dest ZIP"
       ],
-      "type": "us-zip-code"
+      "type": "us-zip-code",
+      "description": "Five digits. A lost leading zero is put back."
     },
     {
       "label": "Ship date",
       "key": "ship_date",
-      "type": "date"
+      "type": "date",
+      "description": "Dates like 7/10/26 or 2026-07-10."
     },
     {
       "label": "Unit value",
@@ -71,7 +85,8 @@
       "type": [
         "number",
         "usd"
-      ]
+      ],
+      "description": "Numbers with or without $ and commas."
     },
     {
       "label": "Units",
@@ -82,12 +97,14 @@
           "preset": "integer",
           "min": 0
         }
-      ]
+      ],
+      "description": "A whole number, 0 or more."
     },
     {
       "label": "Carrier",
       "key": "carrier",
       "type": "select",
+      "description": "One of: UPS, FedEx, DHL, Freight.",
       "validators": [
         {
           "validate": "required"
@@ -131,6 +148,7 @@
       "label": "Handling",
       "key": "handling",
       "type": "multi-select",
+      "description": "One or more, separated by commas.",
       "selectOptions": [
         {
           "label": "Fragile",
@@ -157,7 +175,8 @@
     {
       "label": "Insured",
       "key": "insured",
-      "type": "checkbox"
+      "type": "checkbox",
+      "description": "Yes or no."
     }
   ],
   "computedField": {

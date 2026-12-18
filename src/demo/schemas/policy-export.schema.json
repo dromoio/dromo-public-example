@@ -8,12 +8,19 @@
       "alternateMatches": [
         "Policy No"
       ],
+      "description": "Must be unique. Format POL-1234.",
+      "requireMapping": true,
       "validators": [
         {
           "validate": "required"
         },
         {
           "validate": "unique"
+        },
+        {
+          "validate": "regex_match",
+          "regex": "^POL-\\d{4}$",
+          "errorMessage": "Use the format POL-1234."
         }
       ]
     },
@@ -38,9 +45,13 @@
         "E-mail"
       ],
       "type": "email",
+      "description": "One address per row. Repeats are flagged.",
       "validators": [
         {
           "validate": "required"
+        },
+        {
+          "validate": "unique_case_insensitive"
         }
       ]
     },
@@ -56,7 +67,8 @@
           "country": "US",
           "format": "national"
         }
-      ]
+      ],
+      "description": "US numbers in any common format."
     },
     {
       "label": "ZIP code",
@@ -64,7 +76,8 @@
       "alternateMatches": [
         "ZIP"
       ],
-      "type": "us-zip-code"
+      "type": "us-zip-code",
+      "description": "Five digits. A lost leading zero is put back."
     },
     {
       "label": "Effective date",
@@ -72,7 +85,8 @@
       "alternateMatches": [
         "Effective"
       ],
-      "type": "date"
+      "type": "date",
+      "description": "Dates like 7/10/26 or 2026-07-10."
     },
     {
       "label": "Annual premium",
@@ -83,7 +97,8 @@
       "type": [
         "number",
         "usd"
-      ]
+      ],
+      "description": "Numbers with or without $ and commas."
     },
     {
       "label": "Dependents",
@@ -94,7 +109,8 @@
           "preset": "integer",
           "min": 0
         }
-      ]
+      ],
+      "description": "A whole number, 0 or more."
     },
     {
       "label": "Policy status",
@@ -103,6 +119,7 @@
         "Status"
       ],
       "type": "select",
+      "description": "One of: Active, Pending, Lapsed, Cancelled.",
       "validators": [
         {
           "validate": "required"
@@ -150,6 +167,7 @@
         "Coverage"
       ],
       "type": "multi-select",
+      "description": "One or more, separated by commas.",
       "selectOptions": [
         {
           "label": "Medical",
@@ -176,7 +194,8 @@
     {
       "label": "Auto-renew",
       "key": "auto_renew",
-      "type": "checkbox"
+      "type": "checkbox",
+      "description": "Yes or no."
     }
   ],
   "computedField": {

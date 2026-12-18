@@ -8,12 +8,19 @@
       "alternateMatches": [
         "MRN"
       ],
+      "description": "Must be unique. Format MRN-1234.",
+      "requireMapping": true,
       "validators": [
         {
           "validate": "required"
         },
         {
           "validate": "unique"
+        },
+        {
+          "validate": "regex_match",
+          "regex": "^MRN-\\d{4}$",
+          "errorMessage": "Use the format MRN-1234."
         }
       ]
     },
@@ -38,9 +45,13 @@
         "E-mail"
       ],
       "type": "email",
+      "description": "One address per row. Repeats are flagged.",
       "validators": [
         {
           "validate": "required"
+        },
+        {
+          "validate": "unique_case_insensitive"
         }
       ]
     },
@@ -56,7 +67,8 @@
           "country": "US",
           "format": "national"
         }
-      ]
+      ],
+      "description": "US numbers in any common format."
     },
     {
       "label": "ZIP code",
@@ -64,7 +76,8 @@
       "alternateMatches": [
         "ZIP"
       ],
-      "type": "us-zip-code"
+      "type": "us-zip-code",
+      "description": "Five digits. A lost leading zero is put back."
     },
     {
       "label": "Next appointment",
@@ -72,7 +85,8 @@
       "alternateMatches": [
         "Next Appt"
       ],
-      "type": "date"
+      "type": "date",
+      "description": "Dates like 7/10/26 or 2026-07-10."
     },
     {
       "label": "Balance due",
@@ -83,7 +97,8 @@
       "type": [
         "number",
         "usd"
-      ]
+      ],
+      "description": "Numbers with or without $ and commas."
     },
     {
       "label": "Visits this year",
@@ -97,7 +112,8 @@
           "preset": "integer",
           "min": 0
         }
-      ]
+      ],
+      "description": "A whole number, 0 or more."
     },
     {
       "label": "Insurance plan",
@@ -106,6 +122,7 @@
         "Plan"
       ],
       "type": "select",
+      "description": "One of: PPO, HMO, Medicare, Self-pay.",
       "validators": [
         {
           "validate": "required"
@@ -147,6 +164,7 @@
       "label": "Services",
       "key": "services",
       "type": "multi-select",
+      "description": "One or more, separated by commas.",
       "selectOptions": [
         {
           "label": "Primary care",
@@ -176,7 +194,8 @@
       "alternateMatches": [
         "Portal"
       ],
-      "type": "checkbox"
+      "type": "checkbox",
+      "description": "Yes or no."
     }
   ],
   "computedField": {

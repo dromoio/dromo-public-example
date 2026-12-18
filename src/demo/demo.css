@@ -165,7 +165,7 @@
 /* From the design, second version. The mock importer's rules (.dmmod) are left out: the real one is used. */
 .dmpre{padding:0 18px 14px}.dmpre .lab{font-size:11px;margin-bottom:8px}.dmpre>p{margin:8px 0 0;font-size:12.5px;line-height:18px;color:#4B5565}
 .dmlink{margin-top:0;border:1px solid #D3D8DF;border-radius:8px;background:#fff;padding:10px 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 10px;align-items:center}.dmlink .lab{grid-column:1/-1;margin:0;font-size:11px}
-.dmlink code{font-size:11px;line-height:16px;color:#0B1220;overflow-wrap:anywhere;word-break:break-all}.dmlink button{border:1px solid #C5CBD5;background:#fff;border-radius:6px;padding:5px 10px;font:500 12px/16px Inter,sans-serif;color:#0B1220;cursor:pointer;white-space:nowrap;align-self:start}
+.dmlink code{font-size:11px;line-height:16px;color:#0B1220;overflow-wrap:anywhere}.dmlink button{border:1px solid #C5CBD5;background:#fff;border-radius:6px;padding:5px 10px;font:500 12px/16px Inter,sans-serif;color:#0B1220;cursor:pointer;white-space:nowrap;align-self:start}
 .dmsws{display:flex;align-items:center;gap:8px;margin-top:10px}.dmsws span{font-size:12px;color:#4B5565}
 .dmsws input[type="color"]{width:30px;height:30px;padding:0;border:1px solid #C5CBD5;border-radius:6px;background:#fff;cursor:pointer}
 .dmsws code{font-size:11px;color:#0B1220}

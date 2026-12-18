@@ -830,7 +830,7 @@ export const DemoPage = () => {
                 </>
               )}
             </span>
-            <span>Required and Unique: click to switch. The code above follows.</span>
+            <span>Required and Unique: click to switch.{s.dmode === 1 ? "" : " The code above follows."}</span>
           </div>
           <div className="dmbfr dmbfhd lab">
             <span>#</span>
